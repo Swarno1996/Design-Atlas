@@ -1,79 +1,71 @@
 # Design Atlas
 
-One web and UI design skill for Claude, built by mapping seven popular design skill repos, finding where they overlap and contradict, and rebuilding the knowledge with exactly one owner per topic.
+A web and UI design skill for Claude. It helps Claude design and build websites, landing pages, dashboards, app screens and components that look made for their subject instead of generated from a template.
 
-## Why it exists
+It combines the best practice of several respected design skills into one, with exactly one rule per topic, so Claude never has to choose between competing instructions.
 
-Installing several design skills at once gives an agent several design brains. They repeat each other (the same motion values appear in two repos, the same accessibility rules in three) and contradict each other in at least 18 places: eyebrow labels banned in one and allowed in another, Title Case against sentence case, hover lift on every card against never moving the hovered element, random "dealing" of directions against reasoned selection. The agent then picks whichever rule it read last.
+## What it does
 
-Design Atlas fixes this with structure rather than more advice:
-
-- **One owner per concept.** Typography lives in one module, motion in one, and so on. Other modules point, they never restate.
-- **A conflict register.** Every disagreement between sources is written down once with both positions, the resolution and the reason (`references/00-conflicts.md`).
-- **A precedence ladder.** Floor bans, then the user's words, then the project's system, then learned taste, then mode rules, then defaults, then catalog facts.
-- **Requirement based decisions.** Before choosing anything, the agent writes the probable default (the rut), then picks each value from a named requirement. No random rolls, no "most common for this category".
-- **A learning loop.** The user's corrections become `TASTE.md` rules that outrank the skill's own defaults next time.
-- **A lint.** `scripts/lint_skill.py` fails if a rule is defined twice, a reference points nowhere, or a conflict has no owner.
+- **Starts from the brief.** Claude writes down who the page is for, the one task it serves and how it should feel, before any visual choice.
+- **Decides from requirements, not habit.** Claude names the obvious default first, then picks each color, typeface and layout from a stated requirement.
+- **Adapts to the surface.** Marketing pages, product UI, docs and portfolios each get the right level of ambition, motion and density.
+- **Builds to a quality floor.** Accessibility, keyboard access, contrast, touch targets, states, performance.
+- **Checks its own work.** Screenshots at real widths, worst case data, design tests, a clear review format.
+- **Learns your taste.** Your corrections become rules in `TASTE.md` that beat the skill's defaults next time.
 
 ## Install
 
-Claude Code:
+**Claude Code**
 
 ```bash
-git clone https://github.com/<you>/design-atlas ~/.claude/skills/design-atlas
+git clone https://github.com/Swarno1996/Design-Atlas ~/.claude/skills/design-atlas
 ```
 
-Claude.ai: upload the folder as a skill (Settings, Capabilities, Skills), or zip it first.
+**Claude.ai and the Claude apps**
 
-Do not install the source skills alongside it for the same tasks; that reintroduces the conflicts.
+Download this repo as a ZIP (Code, Download ZIP), then upload it under Settings, Capabilities, Skills.
 
-## Structure
+## Use
+
+Just ask for design work. For example:
+
+- "Build a landing page for a ceramics studio in Hannover that runs weekend classes."
+- "Redesign the settings page of this app; it feels cluttered."
+- "Review this dashboard for hierarchy and accessibility."
+- "Add motion to the dropdowns and the drawer."
+- "Make a design system for this project and save it."
+
+For projects you return to, Claude keeps decisions in `DESIGN.md` and your corrections in `TASTE.md` in the project root. Templates are in `templates/`.
+
+## Contents
 
 ```
-SKILL.md                       router, precedence ladder, ownership table, working loop
+SKILL.md                       how Claude routes a request and works through it
 references/
-  00-conflicts.md              18 resolved disagreements between sources
-  01-direction.md              brief, domain exploration, rut line, requirement based selection
-  02-modes.md                  Persuade, Operate, Read, Experience; kinds of business
-  03-system.md                 token layers, spacing, radius, depth, dark mode, motion tokens
+  01-direction.md              brief, subject exploration, choosing a direction
+  02-modes.md                  marketing, product UI, reading, showcase surfaces
+  03-system.md                 tokens, spacing, radius, depth, dark mode
   04-typography.md
   05-color.md
-  06-layout.md                 hierarchy, density, rhythm, sections, responsive
+  06-layout.md                 hierarchy, density, sections, responsive
   07-motion.md
-  08-components.md             native, primitive, custom; libraries; states; forms; overlays
-  09-copy.md
-  10-floor.md                  accessibility, keyboard, touch, performance, bans
-  11-defaults-to-question.md   recognized AI defaults and how to handle them
-  12-review.md                 tests, critique, worst case data, report format
-  13-learning.md               DESIGN.md, TASTE.md, ingesting new sources
-  14-catalogs-and-tools.md     what databases may decide (facts only)
+  08-components.md             controls, libraries, states, forms, overlays
+  09-copy.md                   interface writing
+  10-floor.md                  accessibility, keyboard, touch, performance
+  11-defaults-to-question.md   patterns that make design look generated
+  12-review.md                 checks, critique, worst case data
+  13-learning.md               DESIGN.md, TASTE.md, learning from corrections
+  14-catalogs-and-tools.md     databases and tools worth using
 templates/                     DESIGN.md and TASTE.md
-data/charts.csv                chart selection table (from ui-ux-pro-max, MIT)
-atlas/                         generated concept graph: atlas.html, atlas.json, overlap.md
-scripts/build_atlas.py         rebuilds the graph from cloned sources
-scripts/lint_skill.py          structural lint
-SOURCES.md                     what was taken from each source, what was left, why
+data/charts.csv                chart selection table
 ```
 
-## Rebuild the atlas or add a source
+## Related
 
-```bash
-mkdir sources && cd sources
-git clone --depth 1 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill nextlevelbuilder_ui-ux-pro-max-skill
-# ... clone the others with the folder names used in scripts/build_atlas.py
-cd ..
-python3 scripts/build_atlas.py --sources sources --out atlas
-python3 scripts/lint_skill.py
-```
-
-To learn from a new skill, follow `references/13-learning.md`, LN-06: tag its rules as duplicate, new, conflict or out of scope; never add a module per source.
-
-## What it does not do
-
-It does not give a model intuition. It makes the reasoning explicit and checkable, and it lets the user's own corrections accumulate into rules, which is the closest practical substitute. The keyword based atlas shows where topics are discussed, not how good each source is on them.
+[Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper) is the skill that was used to map the sources behind Design Atlas. Use it to map any set of skills, documents or knowledge files and build one knowledge base from them.
 
 ## Credits and license
 
-Built on the work of Anthropic (anthropics/skills), Damola Akinleye (interface-design), Leonxlnx (taste-skill), Paul Bakaus (impeccable), Emil Kowalski (skills), Next Level Builder (ui-ux-pro-max-skill) and Vercel (agent-skills). Rules carry source tags so each one can be traced. See `SOURCES.md` and `THIRD_PARTY_NOTICES.md`.
+Built on the work of Anthropic (anthropics/skills), Damola Akinleye (interface-design), Leonxlnx (taste-skill), Paul Bakaus (impeccable), Emil Kowalski (skills), Next Level Builder (ui-ux-pro-max-skill) and Vercel (agent-skills). See `THIRD_PARTY_NOTICES.md`.
 
-Licensed under Apache 2.0. Source licenses are in `licenses/`.
+Apache 2.0. Source licenses are in `licenses/`.

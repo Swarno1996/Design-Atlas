@@ -2,7 +2,7 @@
 
 Owner of: how values are structured and named. Which colors and faces fill the structure is decided in 05 and 04.
 
-## SY-01 Three token layers [U] [IM] [ID]
+## SY-01 Three token layers
 
 ```
 primitive   raw values            --brass-500: oklch(0.72 0.11 75)
@@ -12,11 +12,11 @@ component   one component's need  --button-bg: var(--accent)
 
 Components read only semantic or component tokens. Theme changes remap semantic tokens, never component code. Every color in the codebase traces to a primitive; a raw hex or a raw Tailwind palette class inside a component is a missing token.
 
-## SY-02 Names describe the world and the purpose [ID]
+## SY-02 Names describe the world and the purpose
 
 Semantic names describe purpose (`--surface`, `--ink`, `--ink-muted`, `--rule`, `--accent`, `--danger`). Primitive names may evoke the product's world. Someone reading only the token file should be able to guess what the product is.
 
-## SY-03 Required semantic roles [ID] [IM]
+## SY-03 Required semantic roles
 
 - Surfaces: canvas, raised, overlay, inset (inputs).
 - Text: primary, secondary, tertiary, disabled. Two levels is too flat.
@@ -26,11 +26,11 @@ Semantic names describe purpose (`--surface`, `--ink`, `--ink-muted`, `--rule`, 
 - Controls: their own background, border and focus tokens, so inputs can be tuned without touching surfaces.
 - Selection and caret: theme them (see FL-12).
 
-## SY-04 Spacing unit and scale [ID] [U]
+## SY-04 Spacing unit and scale
 
 Pick a base of 4px or 8px and use multiples only. Name four contexts: micro (icon gaps), component (inside controls and cards), group (between related items), section (between areas). Padding is symmetrical unless content demands otherwise. Random one-off values are the clearest sign of no system. Density (how many px each context gets) is a layout decision owned by LY-04.
 
-## SY-05 Depth: choose one strategy and commit [ID] [IM, resolves C16]
+## SY-05 Depth: choose one strategy and commit
 
 | Strategy | Feels | Fits |
 |---|---|---|
@@ -46,18 +46,18 @@ Rules inside any strategy:
 - A colored zero-offset glow is decoration, not depth.
 - Hard offset block shadows (`4px 4px 0`) only in a world that chose neobrutalism.
 
-## SY-06 Radius is a scale [ID] [T]
+## SY-06 Radius is a scale
 
 Small for inputs and buttons, medium for cards, large for sheets and modals. Nested radii are concentric: outer radius equals inner radius plus the padding between them. Large radius on small elements and mixed sharp and soft corners without reason are both errors. Sharper scales suit finance and developer tools; rounder scales suit consumer apps; record the choice.
 
-## SY-07 Surface placement [ID] [IM, resolves C09]
+## SY-07 Surface placement
 
 - Dropdowns and popovers sit one level above their parent surface.
 - Inputs are inset: slightly darker than their surroundings in light mode, so they read as places to type.
 - Sidebars share the canvas surface with a subtle border by default. Use a tonal second layer only when the sidebar is a dense tool zone. One choice per project, recorded in DESIGN.md.
 - One hue across surfaces; shift lightness, not hue.
 
-## SY-08 Dark mode mechanics [ID] [IM] [V]
+## SY-08 Dark mode mechanics
 
 - Design dark surfaces deliberately; never invert the light theme.
 - Elevation rises in lightness as it rises in height.
@@ -66,7 +66,7 @@ Small for inputs and buttons, medium for cards, large for sheets and modals. Nes
 - Set `color-scheme` on the root and `<meta name="theme-color">` to the page ground. Give native selects an explicit background and color.
 - Which theme is the default is decided by use scene (CO-02), not here.
 
-## SY-09 Motion tokens [E] [IM, resolves C06]
+## SY-09 Motion tokens
 
 ```css
 --ease-out:        cubic-bezier(0.23, 1, 0.32, 1);   /* UI responses */
@@ -78,6 +78,6 @@ Small for inputs and buttons, medium for cards, large for sheets and modals. Nes
 
 When to use each is owned by 07-motion.
 
-## SY-10 Use the system that exists [ID] [IM]
+## SY-10 Use the system that exists
 
 If the project has tokens, a component library or a DESIGN.md, use them. Match the project's styling convention (Tailwind, CSS modules, CSS in JS) instead of introducing another. Extract a component or token on the second real reuse, not the first.

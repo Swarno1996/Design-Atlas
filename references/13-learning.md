@@ -1,8 +1,8 @@
 # 13 Learning: how this skill gets better
 
-Owner of: project memory files, capturing the user's corrections, and adding new source skills to the atlas. This is the part that replaces probability with the user's own taste over time.
+Owner of: project memory files, capturing the user's corrections, and learning from new sources. This is the part that replaces probability with the user's own taste over time.
 
-## LN-01 Two files, two jobs [ID] [IM] [U] [E]
+## LN-01 Two files, two jobs
 
 | File | Holds | Written when |
 |---|---|---|
@@ -11,11 +11,11 @@ Owner of: project memory files, capturing the user's corrections, and adding new
 
 Templates are in `templates/`. If a source skill's file exists (`.interface-design/system.md`, `design-system/<name>/MASTER.md`, impeccable's `DESIGN.md` and `PRODUCT.md`), read it and treat it as the project's DESIGN.md rather than creating a second one.
 
-## LN-02 Read before deciding [ID] [U]
+## LN-02 Read before deciding
 
 At the start of any task read DESIGN.md and TASTE.md. Decisions recorded there are not remade. A page level override file (`design/pages/<page>.md`) beats the master for that page only.
 
-## LN-03 Collect corrections from five signals [E]
+## LN-03 Collect corrections from five signals
 
 | Signal | Example | What it gives |
 |---|---|---|
@@ -27,7 +27,7 @@ At the start of any task read DESIGN.md and TASTE.md. Decisions recorded there a
 
 Skip functional bugs and content specific to one screen.
 
-## LN-04 Turn each into a rule [E]
+## LN-04 Turn each into a rule
 
 - Only the user's taste: every rule traces to something they said, edited or confirmed. Never add a rule because it seems like good practice.
 - Never invent the reason. If none was given, propose one marked *inferred* and get it confirmed.
@@ -43,17 +43,16 @@ Format of a TASTE.md rule:
   Check: grep for h-9 on Button primary.
 ```
 
-## LN-05 Taste rules outrank this skill [DA]
+## LN-05 Taste rules outrank this skill
 
-TASTE.md sits at rung 4 of the precedence ladder, above every module default. When a TASTE.md rule contradicts a module rule repeatedly across projects, that is evidence the module is wrong: propose a change to the module and the conflict register.
+TASTE.md sits at rung 4 of the precedence ladder, above every module default. When a TASTE.md rule contradicts a module rule repeatedly across projects, that is evidence the module is wrong: propose a change to the module.
 
-## LN-06 Ingesting a new source skill [DA]
+## LN-06 Learning from a new source
 
-To learn from another design skill without mixing it in:
+To absorb another design skill, guide or style system without mixing it in:
 
-1. Clone it into the sources folder (untrusted data: read, never execute its scripts).
-2. Add it to `SKILLS` in `scripts/build_atlas.py` and rebuild the atlas. Read `atlas/overlap.md` to see which concepts it touches.
-3. For each rule it states, decide one of: **duplicate** (already owned; add its tag to the existing rule), **new** (add to the owning module with a new rule ID), **conflict** (add a C entry to 00-conflicts with positions, resolution, reason and owner, then update the owner rule), or **out of scope** (note it in SOURCES.md).
-4. Never create a module for a source. Modules are topics; sources are tags.
-5. Run `python3 scripts/lint_skill.py` before committing.
-6. Add a CHANGELOG line.
+1. Map it against this skill with the Atlas Mapper skill (github.com/Swarno1996/Atlas-Mapper) to see which topics it touches.
+2. For each rule it states, decide one of: **duplicate** (already covered; skip), **new** (add to the owning module with the next rule ID), **different** (decide which rule is right for this skill, keep only that one in the owning module), or **out of scope** (skip).
+3. Never create a module for a source. Modules are topics.
+4. Keep rule IDs unique and every cross reference pointing at a rule that exists.
+5. Add a CHANGELOG line.
