@@ -2,8 +2,6 @@
 
 Owner of: accessibility, keyboard, touch, performance, browser surfaces, i18n and the hard bans. Load this immediately before any UI edit. Build to it without announcing it. Rules marked **BAN** are rung 1 of the precedence ladder: no brief overrides them. Everything else is the quality floor, overridable only by an explicit user instruction with a stated reason.
 
-Merged from [V] web interface guidelines, [IM] craft floor and audit, [U] priority rules and UX guidelines, [E] mobile native, [T] checklist, [A] quality floor.
-
 ## Accessibility
 
 - **FL-01 BAN** Text contrast at least 4.5:1, large text 3:1, focus indicator 3:1 (CO-06 owns tuning).

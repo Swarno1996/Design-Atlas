@@ -1,6 +1,6 @@
 # 02 Modes and kinds
 
-Owner of: what kind of surface this is and how much ambition, motion, density and imagery it allows. Mode framing from [IM]; kind rules for marketing sites distilled from [T]; product UI stance from [ID] and [IM operate].
+Owner of: what kind of surface this is and how much ambition, motion, density and imagery it allows. Mode framing from; kind rules for marketing sites distilled from; product UI stance from and.
 
 ## MD-01 Pick the mode from the surface
 
@@ -27,7 +27,7 @@ This table gives the stance only. The numbers live in the owner rule named in th
 | Density (LY-04) | air between sections | chosen and stated in px | measure first | sparse |
 | Imagery (MD-03) | real product, people, place | the product's own data and UI | diagrams that explain | the work itself |
 
-## MD-03 Kinds within Persuade [T]
+## MD-03 Kinds within Persuade
 
 Kind decides imagery and effects. Write it on the first plan line.
 
@@ -42,7 +42,7 @@ Kind decides imagery and effects. Write it on the first plan line.
 
 A maker that also opens its door (a bakery with a web shop) is a place.
 
-## MD-04 Marketing page rules that follow from kind [T] [A]
+## MD-04 Marketing page rules that follow from kind
 
 - The first viewport says what is sold, for whom or where, with one hard fact, and holds the main action.
 - Every headline promise is pictured somewhere on the page.
@@ -50,14 +50,14 @@ A maker that also opens its door (a bakery with a web shop) is a place.
 - A product without photographs is shown in licensed stand-in photographs of the same kind of thing, each listed for the client to replace, never in drawings or mood stock passed off as theirs.
 - Software shows the product doing the job it is sold for (a review tool shows a diff with its accept action).
 
-## MD-05 Operate rules [ID] [IM]
+## MD-05 Operate rules
 
 - Navigation is part of the product: where you are, where you can go. A page floating without it is a component demo.
 - Every data view designs loading, empty and error before the happy path is called done.
 - Brand lives in precise details (focus rings, selection color, numerals), not in decoration.
 - Familiar patterns earn their place here; novelty in an Operate surface is a cost the user pays every day.
 
-## MD-06 Read rules [IM]
+## MD-06 Read rules
 
 - Structure for comprehension first: headings that can be scanned, a table of contents for long pages, anchor links with scroll margin.
 - Then make reading worth staying for: measure, leading and a text face chosen for long sessions (04).

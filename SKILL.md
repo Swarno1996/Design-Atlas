@@ -1,12 +1,12 @@
 ---
 name: design-atlas
-description: Unified web and UI design skill built from seven leading design skill repos with one owner per topic and a written conflict register. Use for any website, landing page, dashboard, app UI, component, redesign, design review, motion or design system work.
+description: Web and UI design skill with one clear rule per topic, requirement based decisions and a learning loop. Use for any website, landing page, dashboard, app UI, component, redesign, design review, motion or design system work.
 license: Apache-2.0
 ---
 
 # Design Atlas
 
-One design brain instead of seven competing ones. Every topic below has exactly one owner module. When two source skills disagreed, the disagreement was resolved once, in `references/00-conflicts.md`, and the module carries only the resolved rule. Never load a source skill next to this one for the same task: that reintroduces the conflicts this skill exists to remove.
+One design brain for websites and interfaces. Every topic has exactly one owner module, so there is one answer per question. Use this skill instead of, not alongside, other general design skills for the same task.
 
 ## The core idea: decide from requirements, not from probability
 
@@ -72,7 +72,6 @@ Each concept is owned by one module. Other modules may point to it but never res
 | Critique, audit, worst-case data, visual verification, review format | 12-review |
 | DESIGN.md, TASTE.md, capturing corrections, adding new sources | 13-learning |
 | Databases, stack guides, external tools | 14-catalogs-and-tools |
-| Every resolved disagreement between sources | 00-conflicts |
 
 ## The working loop
 
@@ -91,6 +90,3 @@ Each concept is owned by one module. Other modules may point to it but never res
 - No information about the subject: propose one concrete subject, audience and primary job as an assumption, state it in one line, proceed.
 - A rule here fights the user's explicit request: the user wins unless it is a floor ban; then explain the ban in one sentence and offer the closest compliant option.
 
-## Provenance
-
-Rules carry source tags so every rule can be traced and challenged: [A] Anthropic frontend-design and web-artifacts-builder, [ID] interface-design, [T] taste-skill, [IM] impeccable, [E] Emil Kowalski skills, [U] ui-ux-pro-max and sibling nextlevel skills, [V] Vercel agent skills. [DA] marks a rule this skill adds to resolve a gap or conflict. Full map in `SOURCES.md`.

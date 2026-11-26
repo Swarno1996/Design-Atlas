@@ -1,6 +1,6 @@
 # Third party notices
 
-Design Atlas is an original synthesis. Its rules are rewritten in its own words and reorganized by topic; specific values (easing curves, durations, contrast ratios, sizes) and structural ideas come from the projects below, as marked by the source tags in each rule. One data file is copied unchanged (`data/charts.csv`).
+Design Atlas is an original synthesis. Its rules are rewritten in its own words and reorganized by topic; specific values (easing curves, durations, contrast ratios, sizes) and structural ideas come from the projects below. One data file is copied unchanged (`data/charts.csv`).
 
 | Project | Copyright | License | Copy of license |
 |---|---|---|---|
@@ -12,4 +12,4 @@ Design Atlas is an original synthesis. Its rules are rewritten in its own words 
 | nextlevelbuilder/ui-ux-pro-max-skill | Copyright (c) 2024 Next Level Builder | MIT | `licenses/ui-ux-pro-max-skill.MIT.txt` |
 | vercel-labs/agent-skills | Vercel | MIT (stated in its README) | upstream repository |
 
-Modifications: content was condensed, paraphrased, deduplicated, merged across sources, and in 18 places changed to resolve conflicts between sources, as documented in `references/00-conflicts.md`.
+Modifications: content was condensed, paraphrased, deduplicated, merged across sources and reorganized by topic.
