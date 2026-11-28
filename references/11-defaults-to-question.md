@@ -11,6 +11,10 @@ Owner of: the catalog of patterns that recur in generated design regardless of s
 - **DQ-05** Broadsheet look by reflex: hairline rules, zero radius, dense newspaper columns; tinted near black (#0B0B0B, #111) standing in for black.
 - **DQ-06** Light or dark chosen by category instead of use scene (CO-02).
 
+- **DQ-23** Dark luxury editorial: near black ground, a light serif display (Fraunces, Instrument Serif, Playfair, Cormorant), a brass or gold accent, thin rules. It reads as premium to a model and as generic to a person.
+- **DQ-24** A glowing node network, particle field, globe of dots or gradient orb as the hero picture of anything involving AI, data or connection.
+- **DQ-25** Full width hairlines between every section and a rule under every list row (LY-13, SG-06).
+
 ## Type and labels
 
 - **DQ-07** Tracked all caps eyebrow or kicker above headings; tracked capitals for labels.
@@ -41,7 +45,7 @@ Owner of: the catalog of patterns that recur in generated design regardless of s
 
 ## How to use this list
 
-1. After writing the plan (01, DR-06), scan it against this list.
+1. After writing the plan (01, DR-06), scan it against this list, then run the replication test (SG-01). Passing this list is not enough: a page can avoid every item here and still have no signature.
 2. For each hit, write either the requirement that earns it or the replacement.
 3. Do not swing into the opposite cliche: removing every card and every accent is also a default. Replace with what the subject's world suggests.
 4. Defaults the user corrects in a session go to `TASTE.md`, not here (13). This list changes only when a new source is ingested or a pattern is seen across many projects.

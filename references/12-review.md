@@ -10,7 +10,7 @@ Render the result at the widths it ships at (at least 1440, 1024, 768, 390, plus
 
 - **Swap test:** swap your typeface for the usual one and your layout for a standard template. Where nothing would change, you defaulted.
 - **Squint test:** blur your eyes. Hierarchy reads, nothing jumps out harshly (LY-03).
-- **Signature test:** point to five specific places where the signature appears. "The overall feel" does not count.
+- **Signature test:** point to five specific places where the signature appears. "The overall feel" does not count. Then the replication test (SG-01).
 - **Token test:** read the CSS variables aloud. Do they belong to this product or to any project?
 
 ## RV-03 The name test
@@ -50,3 +50,35 @@ When the user says a design is bland, make it bolder by committing harder to the
 ## RV-10 Review the next day
 
 When possible, revisit work after a break or with fresh context. Details that seemed fine in the flow often look wrong later.
+
+## RV-11 Verify in a real browser with Playwright
+
+Use Playwright CLI (`npm install -g @playwright/cli@latest`; inside a project with Playwright, `npx playwright cli`). It drives a real browser and returns compact snapshots with element refs.
+
+```bash
+playwright-cli open http://localhost:5173/
+playwright-cli resize 1440 900 && playwright-cli screenshot --filename=shots/1440.png
+playwright-cli resize 390 844  && playwright-cli screenshot --filename=shots/390.png
+playwright-cli set-reduced-motion reduce   # everything rests, nothing stays hidden
+playwright-cli set-color-scheme dark       # and light
+playwright-cli set-forced-colors active    # controls stay visible
+playwright-cli set-contrast more
+playwright-cli console warning             # no errors or warnings left
+playwright-cli snapshot                    # names, roles and heading order as a screen reader sees them
+playwright-cli press Tab                   # walk the focus order
+```
+
+Screenshots at 1440, 1024, 768, 390 and 320 are read against the checklist in RV-12, not glanced at. To ask the user for feedback on the live page, `playwright-cli show --annotate` lets them draw on it and returns their marks and notes. For flows worth keeping, `playwright-cli recording-start` and `recording-stop` turn the session into a Playwright test.
+
+## RV-12 The finish gate
+
+Do not present until every line holds, each checked in the browser:
+
+- **Signature:** the replication test passes on the built page (SG-01); the signature appears where `DESIGN.md` says.
+- **First screen:** says what this is and for whom with one hard fact, the main action inside it, the hero alone.
+- **Sections:** one idea per screen, heading first, separated by composition (LY-13), equal edges, nothing sideways at 320.
+- **Visuals:** every visual draws at every width with a still fallback; real photographs and real icons, no captions under pictures.
+- **Motion:** hero entrance once, the moments allowed by MO-13, a hover answer on everything clickable, all of it resting under reduced motion.
+- **Floor:** contrast, focus, names, tap sizes, console clean (10).
+
+A check you could not run is reported as not verified, never as passed.
