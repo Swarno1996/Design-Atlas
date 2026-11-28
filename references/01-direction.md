@@ -25,7 +25,7 @@ Produce all four before proposing a direction:
 
 - **Domain:** at least five concepts, objects, rituals or vocabulary from the subject's world. Territory, not features.
 - **Color world:** at least five colors that exist physically in that world (the patina of a brass fitting, the blue of a surgical drape), not adjectives.
-- **Signature:** one element that could only belong to this product: a visual, structural or interaction idea. If you cannot name one, keep exploring.
+- **Signature:** one element that could only belong to this product, with the data, process, material, place or language it comes from (15, SG-02). If you cannot name one, keep exploring.
 - **Graphic tradition:** the publications, signage, notation, packaging or interfaces this audience already knows by heart. Their traditions are material too.
 
 ## DR-03 Write the rut line
@@ -64,7 +64,7 @@ Before code, write:
 
 ## DR-07 Review the plan against the brief, then build
 
-Ask of every line: would this come out the same for any similar brief? Revise each line where the answer is yes, and state what changed and why. Only then write code. Confirm with the user when the direction is ambiguous or costly to change; otherwise proceed and show it.
+Run the replication test (SG-01). Ask of every line: would this come out the same for any similar brief? Revise each line where the answer is yes, and state what changed and why. Only then write code. Confirm with the user when the direction is ambiguous or costly to change; otherwise proceed and show it.
 
 ## DR-08 Spend boldness in one place
 

@@ -32,7 +32,7 @@ Every block sits on the container lines or the grid's columns; left and right co
 
 ## LY-08 Sections on marketing pages
 
-- The hero owns the first viewport alone, with the main action inside it.
+- The hero owns the first viewport alone, with the main action inside it. One idea per screen: each section is one or two screens tall at 1440 by 900, and no neighbouring heading peeks into its screen.
 - A section is one idea, with its heading first. A long page alternates compositions; never the same structure twice in a row.
 - No section is half empty or sparse. Rough guide: 60 to 80 words per screen outside product mockups.
 - Numbered markers (01, 02, 03) only when the content is a real sequence.
@@ -53,3 +53,7 @@ Check at least 1440, 1024, 768, 390 and 320 wide. At 390, one column, full width
 ## LY-12 Infinite expressions
 
 Every pattern has many expressions. A metric, a nav, a pricing block can each take several forms; pick the one that fits this content rather than the one you used last time.
+
+## LY-13 Moving between sections
+
+Separate sections by composition: a change of ground, scale, alignment, density or a deliberate break in the grid (SG-06). Not by a full width hairline between each, and not by a border under every list row. A list reads through spacing and alignment; a rule appears only where it means something (a total, a signature line, a fold).

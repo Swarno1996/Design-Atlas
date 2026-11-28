@@ -2,6 +2,14 @@
 
 Decisions for this project. Read before every design task; change only on purpose.
 
+## Signature
+
+- What it is:
+- What it is made from (data, process, material, place or language only this subject owns):
+- Where it appears:
+- The rule that protects it:
+- Replication test: last run on (date), result:
+
 ## Surfaces
 
 | Surface | Mode | Kind (Persuade only) |

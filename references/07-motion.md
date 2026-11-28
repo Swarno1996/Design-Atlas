@@ -74,7 +74,8 @@ Under `prefers-reduced-motion: reduce`, remove movement and keep opacity and col
 ## MO-13 Page level limits
 
 - Operate and Read: no load sequences, no scroll driven motion.
-- Persuade and Experience: at most one load moment and at most one scroll driven moment per page, each in its own section.
+- Persuade and Experience: the hero enters once on load; then one composed moment per page, two on a long page, each inside its own section and built from the subject (SG-02), not picked from a library because it is impressive.
+- A hover layer answers the pointer everywhere it can be clicked: a linked card lifts about 2px, a photograph zooms 1.02 to 1.03 inside its frame, buttons step on hover and press on click, underlines draw. No tilt.
 - Never: a fade in on every section or card on scroll, parallax on text, scroll hijacking, random blinking.
 
 ## MO-14 Tilt and 3D

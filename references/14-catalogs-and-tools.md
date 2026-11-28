@@ -34,7 +34,8 @@ python3 ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/search.py "real
 ## CT-05 Toolchains
 
 - Single file React artifacts with shadcn: Anthropic's web-artifacts-builder scripts (init, bundle).
-- Browser checks: Playwright or any headless Chrome to shoot screenshots at the widths in LY-11 (Anthropic's webapp-testing shows the pattern).
+- Browser checks: Playwright CLI, commands in 12 (RV-11). Playwright component testing with a story gallery for states (08, CM-11). Playwright test agents (planner, generator, healer) when the project keeps an end to end suite.
+- Effect and moment libraries (taste-skill's `assets/effects` and `assets/moments`): vocabulary for executing a signature that 15 has already chosen, never a source of one.
 - Detectors: impeccable's `detect` and taste-skill's gate scripts can run as extra linters on a finished page. Treat their findings as input to review (12); where they disagree with this skill, this skill wins.
 
 ## CT-06 Brand, logo and marketing assets

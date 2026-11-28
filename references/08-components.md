@@ -65,4 +65,8 @@ Concentric radii (SY-06), tabular numbers (TY-07), optical alignment (icons and 
 
 ## CM-10 Icons
 
-One icon library or one authored set, one stroke width and weight. Never emoji or Unicode glyphs standing in for an icon system. Brand and product logos use their real marks. Icon only buttons have an accessible name; decorative icons are hidden from assistive technology.
+One icon library or one authored set, one stroke width and weight. Never emoji or Unicode glyphs standing in for an icon system. Brand and product logos use their real marks in their own colours, never a drawn look alike. Icon only buttons have an accessible name; decorative icons are hidden from assistive technology.
+
+## CM-11 States in a gallery
+
+For a component with several states, build a small story gallery: one story per state (default, hover, focus, loading, empty, error, disabled, long content), rendered on one page from the app's own dev server, and test it with Playwright's `mount(storyId, props)` fixture. Reviewers see every state at once and regressions show up as a diff, not a surprise.
