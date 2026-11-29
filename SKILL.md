@@ -1,6 +1,6 @@
 ---
 name: design-atlas
-description: Web and UI design skill with one clear rule per topic, requirement based decisions and a learning loop. Use for any website, landing page, dashboard, app UI, component, redesign, design review, motion or design system work.
+description: Web and UI design skill that starts every design from a reference point, with one clear rule per topic, requirement based decisions and a learning loop. Use for any website, landing page, dashboard, app UI, component, redesign, design review, motion or design system work.
 license: Apache-2.0
 ---
 
@@ -10,15 +10,13 @@ One design brain for websites and interfaces. Every topic has exactly one owner 
 
 ## The core idea: human creativity, not inference
 
-Design is a human act. Value comes from difference and from being impossible to replicate: a page is worth looking at because it could only have been made for this subject. A model's first idea is the most probable output for briefs like it, which is why generated sites look alike. This skill works against that pull on every decision.
+Design is a human act. Value comes from difference and from being impossible to replicate: a page is worth looking at because it could only have been made for this subject. A model's first idea is the most probable output for briefs like it, which is why generated sites look alike. A human designer works from references they carry (things seen, words, places, games, materials), from the specific person and task in front of them, and from what they were corrected on. This skill gives Claude those three things with five mechanisms:
 
-
-A model's first idea for a brief is the most probable output for briefs like it. That is why generated sites look alike. A human designer decides from the specific person, task, setting and material in front of them, and remembers what they were corrected on. This skill imitates both habits with four mechanisms:
-
-1. **Name the probable answer first.** Before choosing anything on a free axis (palette, type, layout, hero, motion), write down what you would produce by default. That line is the rut. You may still pick it, but only when a written requirement justifies it, never because it is common.
-2. **Every choice cites a requirement.** Each decision in the plan names the fact it came from: the user, their task, the setting, the content, the brand, a constraint. A choice with no requirement behind it is a default and gets replaced. No random rolls: divergence comes from the subject's own world, not from dice.
-3. **Every design carries a signature.** One element made from something only this subject owns (its data, process, material, place or language), hand-made in quality, and protected by the replication test: swap in a competitor's name and the design must stop working (`references/15-signature.md`).
-4. **Human taste outranks model taste.** Corrections the user makes are captured as rules in `TASTE.md` (see `references/13-learning.md`) and beat every default in this skill on the next run.
+1. **Start from a reference point.** No design begins without one: words that carry the feeling and works to study, given by the user, or the subject's own name and material. Claude reviews what exists, states what it is for, asks what to keep, studies each reference in a real browser and translates it into mechanisms on the page (`references/00-reference-point.md`). Without a reference, ask for one.
+2. **Name the probable answer first.** Before choosing anything on a free axis (palette, type, layout, hero, motion), write down what you would produce by default. That line is the rut. You may still pick it, but only when a written requirement justifies it, never because it is common.
+3. **Every choice cites a requirement or a reference.** Each decision names the fact it came from: the user, their task, the setting, the content, a reference, a constraint. A choice with neither behind it is a default and gets replaced. No random rolls.
+4. **Every design carries a signature.** One element that joins a reference to what the product does, hand-made in quality, and protected by the replication test: swap in a competitor's name and the design must stop working (`references/15-signature.md`).
+5. **Human taste outranks model taste.** What the user keeps, accepts, rejects and corrects is recorded in `TASTE.md` and `REFERENCES.md` (`references/13-learning.md`) and beats every default in this skill on the next run, in this account or any other.
 
 ## Precedence ladder
 
@@ -44,14 +42,15 @@ Classify on three axes, then load only the modules the route names.
 
 | Task | Load, in order |
 |---|---|
-| New surface or redesign | 01, 15, 02, 03, 04, 05, 06, then 07 to 09 as the build needs them, 10 before the first edit, 12 before presenting |
+| New surface or redesign | 00, 01, 15, 02, 03, 04, 05, 06, then 07 to 09 as the build needs them, 10 before the first edit, 12 and RP-09 before presenting |
+| "Make it look better", "more alive", "more beautiful" on an existing site | 00 (keep what is liked, get the reference point), then the modules the translation table touches, 12 and RP-09 |
 | Refine existing UI | 02, the module of the axis being refined, 10 before the edit, 12 before presenting |
 | Animate or fix motion | 07, 10 (motion section) |
 | Build a component | 08, 07 if it moves, 10 |
 | Review, critique, audit | 12, plus the modules its findings touch |
 | Copy and microcopy | 09 |
 | Design system or tokens | 03, 04, 05, 13 (to persist it) |
-| "It looks generic", "like every other site" | 15, then 11, then 01 to find a signature |
+| "It looks generic", "like every other site" | 00 to get a reference point, then 15, then 11 |
 | "Make it better" with no detail | 12 first to find what is actually wrong, then route by finding |
 | End of a session with corrections | 13 |
 
@@ -63,6 +62,7 @@ Each concept is owned by one module. Other modules may point to it but never res
 
 | Concept | Owner |
 |---|---|
+| The design conversation, what to keep, reference points, studying and translating references, reviewing against them | 00-reference-point |
 | Brief, audience, domain exploration, direction selection | 01-direction |
 | Modes, kinds, ambition level, what each mode allows | 02-modes |
 | Token layers, spacing unit, radius scale, depth strategy, dark mode mechanics | 03-system |
@@ -81,18 +81,20 @@ Each concept is owned by one module. Other modules may point to it but never res
 
 ## The working loop
 
-1. **Read what exists.** `DESIGN.md`, `TASTE.md`, tokens, components, the stack. Decisions already made are not remade.
-2. **Write the brief** (01): who, the one task, the felt quality in concrete words, the mode, the kind, the real material available.
-3. **Plan** (01, 15, 02 to 06): rut line, candidate directions from the subject's world, the signature and its source, the chosen one with a requirement behind each choice, a compact token plan (4 to 6 named colors, type roles, spacing unit, depth strategy, radius scale, motion stance).
-4. **Check the plan against the brief** before any code. Run the replication test (SG-01). If a part would come out the same for any similar brief, revise it and say what changed.
-5. **Build** with the floor loaded (10). Use what the project already has (08).
-6. **Look at the result** in a real browser at the widths it ships at (12, RV-11), fix everything one look reveals, then look again. Feed it worst-case data. Pass the finish gate (RV-12).
-7. **Present** briefly: the decision, the reason, what you could not verify. Do not narrate the process or announce modes.
-8. **Capture** corrections and durable decisions (13), with the user's approval.
+1. **Read what exists.** `DESIGN.md`, `TASTE.md`, `REFERENCES.md`, tokens, components, the stack, and the live site including pages behind sign-in. Decisions already made are not remade.
+2. **State the purpose** (00, RP-01): two or three lines on what it is for and for whom; the user confirms. Ask what must stay (RP-04).
+3. **Get the reference point** (RP-02): words and works from the user. Study each in a real browser and write the translation table (RP-03, RP-05).
+4. **Write the brief and plan** (01, 15, 02 to 06): the rut line, the signature anchored to what the product does (RP-06), a requirement or reference behind each choice, a compact token plan (4 to 6 named colors, type roles, spacing unit, depth strategy, radius scale, motion stance).
+5. **Check the plan** before any code. Run the replication test (SG-01). If a part would come out the same for any similar brief, revise it and say what changed.
+6. **Prototype the risky part alone** (RP-07), then **build** in a draft with the floor loaded (10, RP-08). Use what the project already has (08).
+7. **Look at the result** in a real browser at the widths it ships at, scrolling every section, then look again a minute later (12, RV-11, RP-09). Feed it worst-case data. Pass the finish gate (RV-12).
+8. **Present** briefly: the decision, the reason, which parts are unique and which are common, what you could not verify.
+9. **Record** what was accepted, rejected and corrected, with the user's approval (13, RP-10).
 
 ## Fallbacks
 
 - No visual check possible (headless, no browser): say so in the report and list what was not verified. Never claim a look you did not take.
 - No information about the subject: propose one concrete subject, audience and primary job as an assumption, state it in one line, proceed.
+- No reference point and nobody to ask (scheduled or unattended run): use the subject's own name and material as the reference (RP-02), say so at the top of the work, and keep any existing design that is not explicitly being replaced.
 - A rule here fights the user's explicit request: the user wins unless it is a floor ban; then explain the ban in one sentence and offer the closest compliant option.
 

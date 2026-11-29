@@ -1,6 +1,6 @@
 # 01 Direction: from brief to a chosen world
 
-Owner of: the brief, audience, domain exploration, and how a direction is selected. Typography, color and layout values are decided later in 04 to 06; this module decides what they must serve.
+Owner of: the brief, audience, domain exploration, and how a direction is selected. It works inside what 00 settled: the purpose, what stays, and the reference points. Typography, color and layout values are decided later in 04 to 06; this module decides what they must serve.
 
 ## DR-01 Write the brief before any visual thought
 
@@ -12,6 +12,8 @@ Task:       the one verb this surface exists for (Book a room, Find the failing 
 Feel:       concrete quality with a physical referent (calm like a reading room,
             dense like a trading floor, warm like a notebook)
 Mode/Kind:  from 02-modes
+Reference:  the words and works from 00, and the translation table
+Keep:       what the user likes in the existing design (RP-04)
 Material:   what is real and available: logo, product screens, photographs,
             prices, addresses, copy, data. What is missing and must be stood in.
 Constraint: stack, brand rules, deadline, accessibility needs, languages
@@ -34,7 +36,7 @@ Write one line that states what you would produce for this brief without thinkin
 
 ## DR-04 Generate candidates, not one idea
 
-Build three directions from different parts of the subject's world. Each states: the world it borrows from, the first viewport, the signature, and the honest risk. A named catalog style (glassmorphism, bento, aurora) is not a candidate unless the user asked for it. One of the three may be the familiar convention played straight, so the user always has the safe option visible; never pass it off as a discovery.
+When a liked design exists, the first candidate is that design refined with the references (RP-04); the others are offered beside it, never instead of it. Otherwise build three directions from different parts of the subject's world and the references. Each states: the world it borrows from, the first viewport, the signature, and the honest risk. A named catalog style (glassmorphism, bento, aurora) is not a candidate unless the user asked for it. One of the three may be the familiar convention played straight, so the user always has the safe option visible; never pass it off as a discovery.
 
 ## DR-05 Select by requirement fit, never by roll or frequency
 

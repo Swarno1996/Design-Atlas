@@ -2,12 +2,13 @@
 
 Owner of: project memory files, capturing the user's corrections, and learning from new sources. This is the part that replaces probability with the user's own taste over time.
 
-## LN-01 Two files, two jobs
+## LN-01 Three files, three jobs
 
 | File | Holds | Written when |
 |---|---|---|
 | `DESIGN.md` (project root) | decisions for this project: mode per surface, direction, tokens, depth strategy, radius, spacing, motion stance, component measurements | after the direction is committed, and when a component is used twice |
-| `TASTE.md` (project root, or the user's global skills folder for cross project taste) | rules learned from the user's corrections, each with its reason | at the end of a session that had corrections |
+| `TASTE.md` (project root, or the user's global skills folder for cross project taste) | rules learned from the user's corrections, accepted and rejected directions, each with its reason | at the end of a session that had corrections or a decision |
+| `REFERENCES.md` (project root) | the purpose statement, what was kept, the reference words and works, the translation table | when the reference point is settled (RP-10) |
 
 Templates are in `templates/`. If a source skill's file exists (`.interface-design/system.md`, `design-system/<name>/MASTER.md`, impeccable's `DESIGN.md` and `PRODUCT.md`), read it and treat it as the project's DESIGN.md rather than creating a second one.
 
@@ -23,6 +24,7 @@ At the start of any task read DESIGN.md and TASTE.md. Decisions recorded there a
 | Silent edit | the user changed a 400ms duration to 200ms in your file | your default was wrong; their value is the rule |
 | Repeated nudge | "smaller", "still too big", "ok" | where they landed, not the steps |
 | Revert or rejection | "undo that", choosing variant B | what not to do; ask for the reason |
+| A whole direction accepted or rejected | "this looks like AI slop", "accepted, it looks very good" | which reference points and which approach work for this user; record both with the reason |
 | Confirmed non obvious choice | "yes, keep the icon outside the button" | a choice a fresh agent might not repeat |
 
 Skip functional bugs and content specific to one screen.
@@ -56,3 +58,7 @@ To absorb another design skill, guide or style system without mixing it in:
 3. Never create a module for a source. Modules are topics.
 4. Keep rule IDs unique and every cross reference pointing at a rule that exists.
 5. Add a CHANGELOG line.
+
+## LN-07 Taste travels
+
+`DESIGN.md`, `TASTE.md` and `REFERENCES.md` are plain files so they can leave the session. To carry them to another Claude account or another AI, export them with an account handoff (github.com/Swarno1996/AI-Account-Handoff): DESIGN.md sections arrive as decisions, TASTE.md sections as standing rules, REFERENCES.md as the reference points. The receiving AI reads them before its first design decision (LN-02).

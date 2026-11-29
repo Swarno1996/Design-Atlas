@@ -11,6 +11,14 @@ Rules learned from this user's corrections. They outrank every default in Design
   Check: optional grep, lint or token restriction that finds violations
 ```
 
+## Directions accepted and rejected
+
+```
+- [accepted | rejected] One line on the direction, with the reference points it used.
+  Why: the user's words.
+  Date:
+```
+
 ## Rules
 
 - [scope: example] Replace this line with the first learned rule.
