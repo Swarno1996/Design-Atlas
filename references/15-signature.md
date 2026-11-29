@@ -16,22 +16,22 @@ Then ask the stricter version: could someone with the same tools and the same pr
 
 ## SG-02 Where a signature comes from
 
-Search in this order and stop at the first that yields a strong idea. Write the source next to the signature in the plan.
+A signature is where a reference point (00) meets what the product does (RP-06). Start from the references the user gave, then look in the subject's world for the place where they connect. Write both sources next to the signature in the plan.
 
 | Source | What to look for | Example |
 |---|---|---|
-| The subject's own data | records, counts, IDs, histories, live activity that only this business has | every project draws its own mark from its real reward, skill and contributors |
-| Its process | how the work is actually made, step by step | a print shop shows registration marks because that is how its work is checked |
-| Its material | physical surfaces, tools, residue of the trade | a bakery's flour dust, a tailor's chalk lines, a lab's sample labels |
-| Its place and people | the street, the light, the faces, the handwriting | a menu set from the owner's own chalkboard lettering |
+| The user's reference points | the words and works from RP-02, translated into mechanisms (RP-05) | "alive, nature, neural network" became a neuron grown like a plant |
+| The product's function | what the product actually does, step by step | every signal in that neuron arrives behind the "Accepted" seal of a commission |
+| Its name | the world the name already opens | the word Atlas opened sea charts, territories, a voyage |
+| Its data | records, counts, live activity only this business has | a mark drawn from each listing's own numbers |
+| Its material, place and people | surfaces, tools, the street, the handwriting | a menu set from the owner's chalkboard lettering |
 | Its language | the trade's vocabulary turned into structure | a law firm's page structured as clauses and schedules |
-| Its constraint | what it cannot do, made visible | a slow-fashion label whose page loads its collection one garment at a time |
 
-Never a source: a catalog style, an effect library, a trending site, or the model's memory of what "premium" looks like. Those are vocabulary for executing a signature (CT-01), not a signature.
+Never a source on its own: a catalog style, an effect library, a trending site, or the model's memory of what "premium" looks like. Those are vocabulary for executing a signature (CT-01).
 
-## SG-03 Generate from truth, not from chance
+## SG-03 Truth, not chance; refinement, not replacement
 
-The strongest non-replicable element is one generated from the subject's real data: deterministic, so the same input always gives the same form, and unique, because nobody else has the input. A marketplace whose every listing carries a mark drawn from its own numbers, a studio whose hero is drawn from its actual project archive, a cafe whose pattern is its real opening hours. The page changes as the business changes, which a copy never can.
+A signature drawn from the subject's real data or real function is non-replicable by construction, because nobody else has the input. Use it inside the design the user already likes; never as a reason to throw that design away (RP-04).
 
 Randomness is not originality. Dealing (choosing among equally good options with a seed and a history so projects never repeat) is allowed only to break a tie between options that already satisfy every requirement. It never replaces a signature.
 

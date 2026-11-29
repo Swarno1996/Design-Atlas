@@ -14,6 +14,8 @@ Owner of: the catalog of patterns that recur in generated design regardless of s
 - **DQ-23** Dark luxury editorial: near black ground, a light serif display (Fraunces, Instrument Serif, Playfair, Cormorant), a brass or gold accent, thin rules. It reads as premium to a model and as generic to a person.
 - **DQ-24** A glowing node network, particle field, globe of dots or gradient orb as the hero picture of anything involving AI, data or connection.
 - **DQ-25** Full width hairlines between every section and a rule under every list row (LY-13, SG-06).
+- **DQ-26** Answering "make it better" with a new concept that throws away what the user liked (RP-04).
+- **DQ-27** A design with no reference point: no words, no works, nothing from the subject's name or material behind it (RP-02).
 
 ## Type and labels
 

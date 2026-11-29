@@ -102,9 +102,24 @@ out.append(text(1410, 205, "SIGNATURE", "sc", 34, RED, "start", spacing=7))
 out.append(text(1410, 238, "keep the light: only this subject", "italic", 21, RED, "start"))
 out.append(text(1300, 112, "15", "italic", 24, RED, "middle"))
 
-land("modes", 430, 650, 150, 108, rough=0.24)
-label(430, 650, "Modes", "persuade, operate, read, show", 36, sub_size=21)
-out.append(text(430, 585, "02", "italic", 24, INK, "middle", opacity=0.8))
+ref = land("reference", 250, 480, 92, 60, rough=0.26, coast=RED, weight=3.0)
+# a flag on the reference point: every voyage starts here
+fx, fy = 262, 470
+out.append(stroke([(fx, fy + 22), (fx, fy - 30)], 2.2, "flagpole"))
+out.append('<path d="M%s,%s l34,9 l-34,9 Z" fill="%s"/>' % (fmt(fx), fmt(fy - 30), RED))
+out.append(text(250, 572, "REFERENCE POINT", "sc", 26, RED, "middle", spacing=5))
+out.append(text(250, 600, "where every voyage starts", "italic", 20, RED, "middle"))
+out.append(text(250, 398, "00", "italic", 22, RED, "middle"))
+way = catmull([(330, 470), (520, 430), (720, 360), (830, 300)], 16)
+for i, run in enumerate(dashed(way, 13, 9)):
+    out.append(stroke(run, 2.2, "way%d" % i, color=RED, taper=0.35))
+(x0, y0), (x1, y1) = way[-3], way[-1]
+a = math.atan2(y1 - y0, x1 - x0)
+out.append(stroke([(x1 - 13 * math.cos(a - 0.5), y1 - 13 * math.sin(a - 0.5)), (x1, y1), (x1 - 13 * math.cos(a + 0.5), y1 - 13 * math.sin(a + 0.5))], 2.4, "wayhead", color=RED, taper=0))
+
+land("modes", 470, 700, 140, 100, rough=0.24)
+label(470, 700, "Modes", "persuade, operate, read, show", 36, sub_size=21)
+out.append(text(470, 640, "02", "italic", 24, INK, "middle", opacity=0.8))
 
 cont = land("making", 1150, 790, 480, 255, rough=0.16, harm=9)
 # provinces by voronoi, clipped to the continent
@@ -240,7 +255,7 @@ out.append(text(x0, y0 - 18, "Scale of rules", "italic", 21, INK, "start"))
 for k in range(8):
     fill = INK if k % 2 == 0 else PAPER
     out.append('<rect x="%s" y="%s" width="40" height="9" fill="%s" stroke="%s" stroke-width="1.2"/>' % (x0 + k * 40, y0, fill, INK))
-for k, lab in [(0, "0"), (4, "86"), (8, "172")]:
+for k, lab in [(0, "0"), (4, "92"), (8, "185")]:
     out.append(text(x0 + k * 40, y0 + 34, lab, "roman", 20, INK, "middle"))
 
 # cartouche
@@ -250,7 +265,7 @@ out.append(stroke(jitter_line(rect_pts(cx0, cy0, cw, ch), 1, "cart"), 2.6, "cart
 out.append(stroke(jitter_line(rect_pts(cx0 + 9, cy0 + 9, cw - 18, ch - 18), 0.7, "cart2"), 1.0, "cart2", taper=0))
 out.append(text(cx0 + cw / 2, cy0 + 104, "DESIGN ATLAS", "sc", 62, INK, "middle", spacing=6))
 out.append(stroke(jitter_line([(cx0 + 150, cy0 + 130), (cx0 + cw - 150, cy0 + 130)], 1, "cdiv"), 1.6, "cdiv", color=RED))
-out.append(text(cx0 + cw / 2, cy0 + 170, "a chart of one design mind, in fifteen territories", "italic", 25, INK, "middle"))
+out.append(text(cx0 + cw / 2, cy0 + 170, "a chart of one design mind, in sixteen territories", "italic", 25, INK, "middle"))
 out.append(text(cx0 + cw / 2, cy0 + 210, "every rule has one home; the red line is the way through", "italic", 21, INK, "middle", opacity=0.85))
 
 out.append(frame(W, H, 34, "atlasframe"))

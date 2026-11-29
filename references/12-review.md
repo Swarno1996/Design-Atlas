@@ -74,11 +74,14 @@ Screenshots at 1440, 1024, 768, 390 and 320 are read against the checklist in RV
 
 Do not present until every line holds, each checked in the browser:
 
+- **References:** every line of the translation table is visible where it says (RP-05); what the user asked to keep is still there (RP-04).
 - **Signature:** the replication test passes on the built page (SG-01); the signature appears where `DESIGN.md` says.
 - **First screen:** says what this is and for whom with one hard fact, the main action inside it, the hero alone.
 - **Sections:** one idea per screen, heading first, separated by composition (LY-13), equal edges, nothing sideways at 320.
 - **Visuals:** every visual draws at every width with a still fallback; real photographs and real icons, no captions under pictures.
 - **Motion:** hero entrance once, the moments allowed by MO-13, a hover answer on everything clickable, all of it resting under reduced motion.
+- **Still alive:** after a minute on the page, animations still run and the console is clean; no hard edge where a background stops; nothing clipped.
+- **Honest verdict:** which parts are unique to this subject and which are common (often fonts and cards), said plainly (RP-09).
 - **Floor:** contrast, focus, names, tap sizes, console clean (10).
 
 A check you could not run is reported as not verified, never as passed.

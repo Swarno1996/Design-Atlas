@@ -1,22 +1,35 @@
 <p align="center">
-  <img src="assets/atlas-chart.jpg" alt="Design Atlas drawn as an old sea chart: fifteen territories, from Direction and the Signature lighthouse in the north to the Floor in the south, with the working loop marked as a red voyage line" width="100%" />
+  <img src="assets/atlas-chart.jpg" alt="Design Atlas drawn as an old sea chart: sixteen territories, from the Reference Point where every voyage starts, through Direction and the Signature lighthouse, to the Floor in the south, with the working loop marked as a red voyage line" width="100%" />
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2a2018?style=flat" alt="Apache 2.0" /></a>
   &nbsp;
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.3.0-9a2a1c?style=flat" alt="Version 0.3.0" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.4.0-9a2a1c?style=flat" alt="Version 0.3.0" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/for-Claude-2a2018?style=flat" alt="A skill for Claude" />
 </p>
 
-**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion and design systems, with one rule per topic and 172 rules in all, so Claude never has to choose between competing instructions.
+**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion and design systems, with one rule per topic and 185 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point.
 
 ## Why it exists
 
 Ask a model for a website and you get the average of every website it has seen. The fonts are the usual ones, the palette is the usual palette, and the page could belong to anyone. Design Atlas works against that pull.
 
-Design is treated as a human act. A page is worth looking at because it could only have been made for its subject. So before any colour or typeface is chosen, Claude has to find the **signature**: one element made from something only that subject owns, such as its data, its process, its material, its place or its language. Then the design has to pass the **replication test**. Swap in a competitor's name and logo, and if the page still works for them, it goes back to the drawing board.
+A person designs from references: things they have seen, words that carry a feeling, a place, a game. A model has none of its own, so Design Atlas makes the **reference point** the first step. You bring an idea or a site and a few words and works to look at. Claude studies each reference in a real browser and turns it into mechanisms you can point to on the page.
+
+Then Claude finds the **signature**: the place where a reference meets what the product actually does. Finally the design has to pass the **replication test**. Swap in a competitor's name and logo, and if the page still works for them, it goes back to the drawing board.
+
+## How to work with it
+
+1. **Bring** an idea, or the site or project you want to improve.
+2. **Claude reviews it** and states in two or three lines what it is for and for whom. Correct it if it is wrong.
+3. **Say what to keep.** If you like the current layout, colours or first screen, say so; improving means keeping them.
+4. **Give the reference point:** three to five words (for example *alive, nature, neural network, cyberpunk*) and a few sites or works to look at (for example lusion.co, peachweb.io).
+5. **Claude studies the references**, writes a table of what each one becomes on the page, prototypes the risky part, builds in a draft and reviews the result against your references.
+6. **Accept or reject.** Both are recorded with your reason in `TASTE.md` and `REFERENCES.md`, so the next session, or another Claude account, continues in your taste.
+
+`examples/creafyai-alive.md` walks through a real case: two rejected redesigns, then one accepted.
 
 ## The territories
 
@@ -24,6 +37,7 @@ Every topic lives in exactly one module. Other modules may point to it, never re
 
 | | Territory | What it decides |
 |---|---|---|
+| 00 | Reference point | what the site is for, what stays, the words and works to answer to, how they become the design |
 | 01 | Direction | the brief, the subject's world, three candidate directions, the choice |
 | 02 | Modes | persuade, operate, read or show; what each surface is allowed |
 | 03 | System | tokens, spacing, radius, depth, dark mode |
@@ -48,14 +62,15 @@ The plate above is counted from the skill's own files: every route is a real cro
 
 ## The way through
 
-1. **Read what exists.** `DESIGN.md`, `TASTE.md`, tokens, components. Decisions already made are not remade.
-2. **Write the brief.** Who, the one task, the felt quality in concrete words, the surface, the real material.
-3. **Name the rut.** Write down the design you would make without thinking. It stays only if a requirement earns it.
-4. **Find the signature** and run the replication test on the plan.
-5. **Build** on the floor, with the project's own components.
-6. **Look in a real browser** at 1440, 1024, 768, 390 and 320, in light and dark, with reduced motion and forced colours.
-7. **Pass the finish gate**, then present briefly.
-8. **Learn.** Your corrections become rules in `TASTE.md` that beat every default next time.
+1. **Read what exists.** `DESIGN.md`, `TASTE.md`, `REFERENCES.md`, tokens, components, the live site. Decisions already made are not remade.
+2. **State the purpose and what stays.**
+3. **Get the reference point** and study it in a real browser.
+4. **Name the rut.** Write down the design you would make without thinking. It stays only if a requirement earns it.
+5. **Find the signature** where a reference meets the product's function, and run the replication test on the plan.
+6. **Prototype the risky part alone**, then build in a draft on the floor, with the project's own components.
+7. **Look in a real browser** at 1440, 1024, 768, 390 and 320, in light and dark, with reduced motion and forced colours, and again after a minute.
+8. **Pass the finish gate**, then present honestly: what is unique, what is common, what was not checked.
+9. **Learn.** What you accept, reject and correct becomes rules that beat every default next time.
 
 When two instructions collide, the higher one wins: the floor, then your own words, then the project's system, then your learned taste, then the mode, then the defaults, then the catalogs.
 
@@ -87,8 +102,9 @@ Ask for design work in your own words:
 
 ```
 SKILL.md              how Claude routes a request and works through it
-references/01 to 15   one module per territory
-templates/            DESIGN.md and TASTE.md
+references/00 to 15   one module per territory
+templates/            DESIGN.md, TASTE.md and REFERENCES.md
+examples/             a worked case from first brief to accepted design
 data/charts.csv       chart selection table
 assets/               the plates in this README, and the Python that draws them
 ```
@@ -96,6 +112,9 @@ assets/               the plates in this README, and the Python that draws them
 The plates are drawn by code in `assets/source/`, deterministically from the skill's own files, so they change when the skill does. `python3 assets/source/routes.py . routes.svg` redraws Plate II.
 
 ## Related
+
+[AI Account Handoff](https://github.com/Swarno1996/AI-Account-Handoff) carries your `DESIGN.md`, `TASTE.md` and `REFERENCES.md` to another Claude account or another AI, so your taste travels with you.
+
 
 [Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper) is the skill that mapped the sources behind Design Atlas. Use it to map any set of skills, documents or knowledge files and build one knowledge base from them.
 
