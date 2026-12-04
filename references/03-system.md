@@ -80,4 +80,4 @@ When to use each is owned by 07-motion.
 
 ## SY-10 Use the system that exists
 
-If the project has tokens, a component library or a DESIGN.md, use them. Match the project's styling convention (Tailwind, CSS modules, CSS in JS) instead of introducing another. Extract a component or token on the second real reuse, not the first.
+If the project has tokens, a component library or a DESIGN.md, use them. Match the project's styling convention (Tailwind, CSS modules, CSS in JS) instead of introducing another. Extract a component or token on the second real reuse, not the first. Before delivering, reread the changed files for hard coded colours, sizes and raw elements that the system already provides (CM-12).

@@ -36,11 +36,25 @@ python3 ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/search.py "real
 - Single file React artifacts with shadcn: Anthropic's web-artifacts-builder scripts (init, bundle).
 - Browser checks: Playwright CLI, commands in 12 (RV-11). Playwright component testing with a story gallery for states (08, CM-11). Playwright test agents (planner, generator, healer) when the project keeps an end to end suite.
 - Effect and moment libraries (taste-skill's `assets/effects` and `assets/moments`): vocabulary for executing a signature that 15 has already chosen, never a source of one.
-- Detectors: impeccable's `detect` and taste-skill's gate scripts can run as extra linters on a finished page. Treat their findings as input to review (12); where they disagree with this skill, this skill wins.
+- Detectors: impeccable's `detect`, taste-skill's gate scripts and Hallmark's `sloplint --render` can run as extra linters on a finished page. Treat their findings as input to review (12); where they disagree with this skill, this skill wins.
 
 ## CT-06 Brand, logo and marketing assets
 
 Logo generation, corporate identity mockups, banners and social sizes are covered by the nextlevel design and banner-design skills, which call external image APIs. They are out of scope for this skill's web and UI work; use them as separate tools and bring the resulting assets into a page through 01 and 03.
+
+## CT-08 Imagery sources
+
+- Photographs: the user's own first; screenshots of the real product (Hallmark's `capture.mjs` or Playwright, RV-11); then credited, openly licensed library photographs, such as the 755 in Hallmark's photo library, picked per subject and credited on the page. Never a stock site URL hot linked, never a photograph of a real person found on the web.
+- Pointer reactive line figures for empty states and explainers: `@lucasmarkes/hairline` (33 isometric figures, no dependencies, React optional), built under MO-16.
+- A redesign told as a short video: unslop's story video (the screen morphing pass by pass with redlines), when the user wants something to share.
+- Saving a live site as a static copy to redesign when only a URL exists: unslop's `snapshot.mjs`.
+
+All of these are vocabulary for executing a direction already chosen (00, 15), never a direction.
+
+## CT-09 Component marketplaces and design systems
+
+- 21st.dev (the 21st MCP, formerly Magic MCP): search over ten thousand React and Tailwind components, install one, search brand logos as components, or generate new UI when the account has AI enabled. Generation costs credits and needs an API key; search and install work without generation. Adapt every part (CM-12).
+- Astryx (Meta, React 19 and StyleX, beta): a design system built to be driven by agents through its `astryx` command (`build`, `template`, `component`, `docs`). Use it when the project uses it or the user asks for it; in another stack keep the project's own system (SY-10).
 
 ## CT-07 Out of scope
 

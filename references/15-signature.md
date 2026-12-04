@@ -54,7 +54,7 @@ Machine signs to avoid unless the subject is literally about them: glowing parti
 | Identity: hero, marks, wordmark, type moments, illustrations, transitions, empty states, loading, 404 | Original. This is where the signature lives. |
 | Use: navigation, forms, buttons, tables, states, error messages, focus | Conventional. Originality here costs the user time (08, 10). |
 
-A page that is original everywhere is tiring; a page that is original nowhere is invisible.
+A page that is original everywhere is tiring; a page that is original nowhere is invisible. Within the identity layer, put the richness into one or two moments of content (a rendered object, a chart drawn with care, a scene from the subject's world) and keep the chrome around them quiet, so the moment reads at once.
 
 ## SG-06 Separation by composition, not by rules
 

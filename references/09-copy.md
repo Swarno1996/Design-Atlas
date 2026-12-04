@@ -14,6 +14,7 @@ On marketing pages, write all copy first from a fact sheet of the brief (what is
 
 - The h1 names the category in 2 to 8 words, plus the buyer or the place when the brand is unknown. Never a riddle, a mood or a slogan over a plain subline.
 - The first screen carries one hard fact: a number, a price, a place or a date.
+- The hero is a headline of about seven words (50 characters), one sentence of about twelve words, and one or two actions. Nothing else stacks under them.
 - Every heading contains a noun that names a thing. At most one brand line or figure of speech per page, never the h1.
 
 ## CP-04 Buttons and actions
@@ -45,3 +46,11 @@ Watch for: the section skeleton repeated in every section (eyebrow, claim headin
 ## CP-10 Contacts on drafts
 
 On drafts and demos, do not print real looking personal data: use `.example` email domains, no real format phone numbers, no house numbers, no registry or tax numbers unless the client provides them.
+
+## CP-11 Small copy that reads as designed
+
+- A change says what it compares to: "+12% vs last month", not "+12%".
+- Headlines, subheads, labels, buttons and captions end without a period; paragraphs keep theirs.
+- No greeting headlines ("Welcome back!"); a title names the context, like the page or the period.
+- Short labels: "Search", not "Search anything...".
+- Badges such as "PRO", "New" or "Beta" only when the product needs them, then as quiet text.

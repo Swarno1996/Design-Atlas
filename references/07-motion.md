@@ -85,3 +85,15 @@ No pointer driven tilt on cards. 3D transforms are allowed when the content has 
 ## MO-15 Review motion as a strict reviewer
 
 Default to flagging; approval is earned. Report findings as a table with Before, After and Why columns (format in 12, RV-07).
+
+## MO-16 Pointer reactive illustrations and figures
+
+For drawings, figures and backgrounds that answer the pointer:
+
+- **Hit areas do not move.** Test the pointer against the rest or target pose, never the pose on screen, or the shape lifts away from the pointer and the hover flickers.
+- **Stagger by distance** from the pointer (`delay = |i - a| x 30 to 60ms`), so the motion spreads from the hand instead of running down a list.
+- **Clamp the reach.** Every lift, gap and lean has a far end, and the figure stays composed and inside its frame at the far end.
+- **One highlight.** One bright mark at rest says where to look; when the pointer chooses, the bright moves to what it chose.
+- **Rest is designed.** The still frame is the thumbnail: uneven, composed, never a flat grid, and distinguishable from "nothing loaded yet".
+- **Two clocks.** A discrete change (which item) eases out over about 700ms; a continuous input (where the pointer is) follows a spring, because a timed ease would always be chasing it.
+- **Loops sleep.** Only ambient motion runs without input, only while visible, and everything lands at once under reduced motion (MO-12). Clamp the time step so a late frame never runs time backwards.

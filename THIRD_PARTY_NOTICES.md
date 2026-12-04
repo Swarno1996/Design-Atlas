@@ -12,5 +12,12 @@ Design Atlas is an original synthesis. Its rules are rewritten in its own words 
 | nextlevelbuilder/ui-ux-pro-max-skill | Copyright (c) 2024 Next Level Builder | MIT | `licenses/ui-ux-pro-max-skill.MIT.txt` |
 | microsoft/playwright (playwright-cli and playwright-component-testing skills) | Copyright (c) Microsoft Corporation | Apache 2.0 | `licenses/playwright.Apache-2.0.txt` |
 | vercel-labs/agent-skills | Vercel | MIT (stated in its README) | upstream repository |
+| nutlope/hallmark | Copyright (c) 2026 Hallmark contributors | MIT | `licenses/hallmark.MIT.txt` |
+| heydamir/unslop, by Damir Sokolovsky (@heydamir) | Damir Sokolovsky | CC BY 4.0 | `licenses/unslop.CC-BY-4.0.txt` |
+| lucasmarkes/hairline | Copyright (c) 2026 Lucas Marques | MIT | `licenses/hairline.MIT.txt` |
+| 21st-dev/magic-mcp (21st MCP) | Copyright (c) 2026 21st.dev | ISC | `licenses/21st-magic-mcp.ISC.txt` |
+| meta/astryx | Copyright (c) 2026 Meta Platforms, Inc. | MIT | `licenses/astryx.MIT.txt` |
 
 Modifications: content was condensed, paraphrased, deduplicated, merged across sources and reorganized by topic.
+
+Material adapted from unslop (rules RP-11, RV-15, CP-11, DQ-28, parts of LY-09, LY-10 and SG-05) is licensed under CC BY 4.0: "unslop" by Damir Sokolovsky (https://github.com/heydamir/unslop), adapted. Changes were made: rewritten in this skill's words and merged with rules from other sources.
