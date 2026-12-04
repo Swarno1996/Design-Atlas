@@ -55,7 +55,7 @@ Every topic lives in exactly one module. Other modules may point to it, never re
 | 15 | Signature | difference, non-replication, hand-made qualities |
 
 <p align="center">
-  <img src="assets/trade-routes.jpg" alt="Plate II, the trade routes: the fifteen modules as seals on a circle, connected by inked routes whose weight shows how often one module refers to another" width="100%" />
+  <img src="assets/trade-routes.jpg" alt="Plate II, the trade routes: the sixteen modules as seals on a circle, connected by inked routes whose weight shows how often one module refers to another" width="100%" />
 </p>
 
 The plate above is counted from the skill's own files: every route is a real cross reference between two modules. The red routes lead to the Signature, which is the module the rest of the skill now answers to.
