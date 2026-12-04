@@ -85,3 +85,15 @@ Do not present until every line holds, each checked in the browser:
 - **Floor:** contrast, focus, names, tap sizes, console clean (10).
 
 A check you could not run is reported as not verified, never as passed.
+
+## RV-13 A reviewer who did not build it
+
+For a page that ships, the final review is done by a fresh reviewer: a separate agent or a new context that sees only the brief, the references and the rendered page, never the build conversation. It answers with one first word: recapture (the screenshots are wrong), rebuild (the direction fails), fix (listed faults) or ship. Act on the word, then score the fixes yourself.
+
+## RV-14 Verification budget
+
+Looking costs time and, on AI builders, money. Per round: one batched inspection (every width and state in one pass), one batch of fixes, at most one confirming look. Render a screen at most three times in a quick run. A finding you could not confirm is reported as unverified, never as passed (RV-12).
+
+## RV-15 Refinement pass order
+
+When refining an existing screen (RP-11), work like a designer's redline, one layer across the whole screen before the next: spacing, colour, icons, copy, type, layout, details, visuals, motion. Spacing comes first because everything reads differently once the rhythm is right; copy before type and layout because the length of a headline decides its size; visuals and motion last because they must fit a screen that already works without them.

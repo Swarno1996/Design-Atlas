@@ -27,6 +27,8 @@ For React projects:
 | Variant styling with Tailwind | cva with clsx |
 | Theme switching without flash | next-themes |
 
+Component marketplaces (21st.dev) and agent ready design systems (Astryx) are sources of parts, listed in 14 (CT-09); a part from them follows CM-12.
+
 Check `package.json` first. If the project already uses a library for the job, keep it; never add a second library for a job one already does.
 
 ## CM-03 Styling order
@@ -70,3 +72,7 @@ One icon library or one authored set, one stroke width and weight. Never emoji o
 ## CM-11 States in a gallery
 
 For a component with several states, build a small story gallery: one story per state (default, hover, focus, loading, empty, error, disabled, long content), rendered on one page from the app's own dev server, and test it with Playwright's `mount(storyId, props)` fixture. Reviewers see every state at once and regressions show up as a diff, not a surprise.
+
+## CM-12 Parts from catalogs and design systems
+
+A component taken from a marketplace, a registry or a generator is adapted before it ships: the project's tokens instead of its colours and radii, all states (CM-04), the project's icon set (CM-10), real copy. Logos come from the brand's real marks (a logo search tool, the brand's own files), never redrawn. With a design system such as Astryx, start each page from one of its templates, read a component's props before using it, and before delivering, reread every file and replace any raw `div` or `span`, imported stylesheet, hard coded hex or px value with the system's component or token. Deliver the build, not a description of it.

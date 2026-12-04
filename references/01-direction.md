@@ -79,3 +79,17 @@ When an inline render or preview is available, show proposed directions as small
 ## DR-10 Respect what is pinned
 
 A brief that names an era, material, font, palette or reference is followed exactly, even when it matches a known default. Redirecting a clear brief toward your own taste is a failure. Symbols tied to hate movements or militarism are never used as decoration, whatever the subject's world.
+
+## DR-11 Inventory the material: real, pictures, absent
+
+Before the shape, write one line each:
+
+- **Real:** every concrete thing the user or project supplies: name, claims, numbers, places, dates, images, the product itself.
+- **Pictures:** what the page will show and where each comes from: the user's photographs, screenshots of the real product, the product built in code, credited library photographs (14, CT-08).
+- **Absent:** every proof the page will not have: logos, quotes, metrics nobody gave.
+
+The shape follows the inventory: a page with pictures leads with them; a page about words carries type and facts. Absent stays absent: a missing fact becomes a marked slot, never an invented figure, quote or logo (10, Honesty).
+
+## DR-12 Real brands from their own sources
+
+Never theme a real brand from memory. Take its marks, colours and type from the brand's own site, files or guidelines, and say where each came from. A real logo, a real product name and a real typeface that is not a default stay as they are, even when the user asks to "make it look better".

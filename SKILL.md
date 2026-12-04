@@ -44,7 +44,7 @@ Classify on three axes, then load only the modules the route names.
 |---|---|
 | New surface or redesign | 00, 01, 15, 02, 03, 04, 05, 06, then 07 to 09 as the build needs them, 10 before the first edit, 12 and RP-09 before presenting |
 | "Make it look better", "more alive", "more beautiful" on an existing site | 00 (keep what is liked, get the reference point), then the modules the translation table touches, 12 and RP-09 |
-| Refine existing UI | 02, the module of the axis being refined, 10 before the edit, 12 before presenting |
+| Refine existing UI | 00 (audit, then RP-11 to decide how much to change), 02, the passes in RV-15 order, 10 before the edit, 12 before presenting |
 | Animate or fix motion | 07, 10 (motion section) |
 | Build a component | 08, 07 if it moves, 10 |
 | Review, critique, audit | 12, plus the modules its findings touch |
@@ -68,15 +68,15 @@ Each concept is owned by one module. Other modules may point to it but never res
 | Token layers, spacing unit, radius scale, depth strategy, dark mode mechanics | 03-system |
 | Typeface choice, type scale, measure, line height, numerals | 04-typography |
 | Palette strategy, color roles, OKLCH, contrast tuning | 05-color |
-| Hierarchy, focal point, composition, density, rhythm, sections | 06-layout |
-| Whether to animate, easing, duration, springs, gestures, stagger, motion performance | 07-motion |
+| Hierarchy, focal point, composition, density, rhythm, sections, the visitor's job and the category's anatomy, page invariants | 06-layout |
+| Whether to animate, easing, duration, springs, gestures, stagger, pointer reactive figures, motion performance | 07-motion |
 | Native vs primitive vs custom, libraries, states, forms, overlays | 08-components |
 | Interface writing, labels, errors, empty states, case | 09-copy |
-| Accessibility, keyboard, touch, performance, browser surfaces, i18n, hard bans | 10-floor |
+| Accessibility, keyboard, touch, performance, browser surfaces, layout safety, i18n, hard bans | 10-floor |
 | Recognized AI defaults and how to question them | 11-defaults-to-question |
-| Critique, audit, worst-case data, browser verification, finish gate, review format | 12-review |
+| Critique, audit, worst-case data, browser verification, finish gate, fresh reviewer, verification budget, refinement pass order, review format | 12-review |
 | DESIGN.md, TASTE.md, capturing corrections, adding new sources | 13-learning |
-| Databases, stack guides, external tools | 14-catalogs-and-tools |
+| Databases, stack guides, imagery sources, component marketplaces, design systems, external tools | 14-catalogs-and-tools |
 | Signature, replication test, hand-made qualities, where originality is spent | 15-signature |
 
 ## The working loop

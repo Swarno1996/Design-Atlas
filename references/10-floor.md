@@ -56,3 +56,10 @@ Owner of: accessibility, keyboard, touch, performance, browser surfaces, i18n an
 ## Hydration (React and SSR)
 
 - **FL-19** Controlled inputs have `onChange` or use `defaultValue`. Dates rendered on server and client are guarded against mismatch. `suppressHydrationWarning` only where truly needed.
+
+## Layout safety
+
+- **FL-20** `overflow-x: clip` on both `html` and `body`, never `hidden`; no `100vw` widths (they include the scrollbar and cause sideways scroll).
+- **FL-21** Grid tracks that hold images use `minmax(0, 1fr)`; display headings carry `overflow-wrap: break-word; min-width: 0` so a long word never pushes the page wide.
+- **FL-22** The container is capped and centred: on a 1920px screen the gutters grow while the measure and the grids keep their size.
+- **FL-23** Content is visible with scripting off and before any reveal runs: an entrance animates from a visible state, or is applied only after script has run.

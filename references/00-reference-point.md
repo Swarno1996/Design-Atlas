@@ -30,6 +30,8 @@ A reference point is something concrete outside the model that the design must a
 | Works | lusion.co, peachweb.io, a game, a film, a print, a shop sign | techniques that can be seen and copied in spirit: transitions, depth, type, motion |
 | The subject's own name or material | the word Atlas; the project's real data; the owner's handwriting | a world that belongs to this subject alone (15) |
 
+Words that describe every template do not count as references: clean, modern, sleek, minimal, premium. Ask for a word that could not describe a competitor.
+
 If the user gives none, ask once, briefly, and offer three to five candidate words drawn from the subject's world (01, DR-02) for the user to pick from or replace. Do not proceed on a reference the model invented for itself; that is the average again, in costume.
 
 ## RP-03 Study every reference for real
@@ -45,7 +47,7 @@ A screenshot of a reference is not studying it; the interesting parts move.
 
 ## RP-04 Keep what the user likes
 
-When a design already exists and the user likes parts of it, those parts are fixed requirements, as binding as the floor for this task. Improvement means: same layout, same palette, same type, same copy, with the weaknesses fixed and the references worked in. A new concept is offered only when the user asks for one or when nothing is liked; then show it next to the current design and let the user choose. Replacing a liked design because the new idea is clever is the most expensive mistake in this skill.
+When a design already exists and the user likes parts of it, those parts are fixed requirements, as binding as the floor for this task. Improvement means: same layout, same palette, same type, same copy, the same content, routes and wiring, with the weaknesses fixed and the references worked in. A new concept is offered only when the user asks for one or when nothing is liked; then show it next to the current design and let the user choose. Replacing a liked design because the new idea is clever is the most expensive mistake in this skill.
 
 ## RP-05 Translate references into mechanisms
 
@@ -89,3 +91,15 @@ Report what was checked and what was not.
 ## RP-10 Record the outcome
 
 Write the reference points and the translation table into `REFERENCES.md` (template in `templates/`). Write what the user accepted and rejected, with the reason, into `TASTE.md` (13). These two files, with `DESIGN.md`, are what lets the next session, another Claude account or another AI continue in the same taste.
+
+## RP-11 Decide how much to change, before changing anything
+
+Audit the existing screen first: list every default and craft fault you find, one line each with where it lives (11, 12). Then read the list honestly and choose one depth:
+
+| Audit says | Depth | What changes |
+|---|---|---|
+| Many faults across colour, type, icons and copy | Refine fully | every layer, in the pass order of RV-15, keeping what RP-04 protects |
+| A designed screen with a few faults | Polish | only the listed faults; direction from the existing brand; bigger ideas go into the report as suggestions |
+| No real faults | Leave it | say so, offer two or three small refinements with exact values, apply them only if the user agrees |
+
+Never change a good screen just to make it different.

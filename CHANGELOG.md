@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0, 4 December 2026
+
+- Mapped five more sources with Atlas Mapper and added only what the Atlas lacked: nutlope/hallmark, heydamir/unslop, lucasmarkes/hairline, 21st-dev/magic-mcp (21st MCP) and meta/astryx.
+- New rules: RP-11 decide how much to change; DR-11 material inventory; DR-12 real brands from their own sources; LY-14 build from the visitor's job; LY-15 page invariants; MO-16 pointer reactive figures; CP-11 small copy; FL-20 to FL-23 layout safety; RV-13 fresh reviewer; RV-14 verification budget; RV-15 refinement pass order; CM-12 parts from catalogs and design systems; CT-08 imagery sources; CT-09 component marketplaces and design systems; DQ-28 looping motion.
+- Extended: template words do not count as references (RP-02); keeping content and wiring (RP-04); hero visible at 1280 by 800 and picture share (LY-08); navigation density (LY-09); chart hierarchy and stat cards (LY-10); hero copy limits (CP-03); quiet chrome around one or two rich moments (SG-05).
+- Licenses and notices for the five sources; CC BY 4.0 attribution for unslop. Plates redrawn with the new counts.
+
 ## 0.4.0, 29 November 2026
 
 - New module `00-reference-point.md`: every design starts from a reference point. The design conversation in order (bring, state the purpose, keep, reference point, study, prototype, build, review, record); words and works as references; studying references in a real browser; the translation table; anchoring a reference to what the product does; keeping what the user likes; building through drafts and AI app builders; reviewing against the references.

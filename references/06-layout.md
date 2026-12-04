@@ -32,19 +32,20 @@ Every block sits on the container lines or the grid's columns; left and right co
 
 ## LY-08 Sections on marketing pages
 
-- The hero owns the first viewport alone, with the main action inside it. One idea per screen: each section is one or two screens tall at 1440 by 900, and no neighbouring heading peeks into its screen.
+- The hero owns the first viewport alone, with the main action inside it. Its headline, one sentence and primary action are all visible at 1280 by 800 without scrolling. One idea per screen: each section is one or two screens tall at 1440 by 900, and no neighbouring heading peeks into its screen.
 - A section is one idea, with its heading first. A long page alternates compositions; never the same structure twice in a row.
 - No section is half empty or sparse. Rough guide: 60 to 80 words per screen outside product mockups.
 - Numbered markers (01, 02, 03) only when the content is a real sequence.
+- Pictures take at most a third of the page below the hero, and never two photograph led sections in a row; type, product and the theme's own surfaces carry the rest.
 - Cards are a container of last resort; nested cards are always wrong. Identical icon plus heading plus text cards as the page structure is a default to question (DQ-02).
 
 ## LY-09 Operate layouts
 
-Navigation present and stable. Responsive behavior is structural: collapse the sidebar, make tables scroll or reflow, change column counts at breakpoints, rather than shrinking type. Overlays escape clipping containers (use `<dialog>`, the popover API, `position: fixed` or a portal).
+Navigation present and stable, and the densest part of the app: rows of 32 to 36px with 2 to 4px between them, icons in one column, labels on one line, and a section label closer to its own items than to the group above it. Responsive behavior is structural: collapse the sidebar, make tables scroll or reflow, change column counts at breakpoints, rather than shrinking type. Overlays escape clipping containers (use `<dialog>`, the popover API, `position: fixed` or a portal).
 
 ## LY-10 Charts and metrics
 
-Show a number in the form that tells its meaning: a hero figure, an inline stat, a delta, a trend, a progress bar. A sparkline or ring is allowed only when it encodes a real series or real completion the user acts on; never as decoration beside a lone number. The big number, small label, supporting stats, gradient accent hero is a default to question (DQ-03). Chart type selection: 14, CT-03.
+Show a number in the form that tells its meaning: a hero figure, an inline stat, a delta, a trend, a progress bar. A sparkline or ring is allowed only when it encodes a real series or real completion the user acts on; never as decoration beside a lone number. The big number, small label, supporting stats, gradient accent hero is a default to question (DQ-03). Charts have a hierarchy like text: one main chart is clearly the largest thing on the screen, anything else is smaller and different in kind (a ranked list with thin bars, a short table). One accent per chart for the thing that matters; everything else in neutral steps. A stat card is a label, a figure and a change that names what it compares to; a real object may sit beside a figure only when it is the very thing the figure counts. Cards of equal width side by side with the same kind of content read as a template: give the grid a rhythm. Chart type selection: 14, CT-03.
 
 ## LY-11 Responsive coverage
 
@@ -57,3 +58,11 @@ Every pattern has many expressions. A metric, a nav, a pricing block can each ta
 ## LY-13 Moving between sections
 
 Separate sections by composition: a change of ground, scale, alignment, density or a deliberate break in the grid (SG-06). Not by a full width hairline between each, and not by a border under every list row. A list reads through spacing and alignment; a rule appears only where it means something (a total, a signature line, a fold).
+
+## LY-14 Build the page from the visitor's job
+
+Name what a visitor comes to do (subscribe, book, visit, attend, buy, try, sign up, hire, join, listen) and build the page from that category's own anatomy: where real sites in the category put the action, which sections they are built around (the menu, the timetable, the lineup, the archive, the shelves) and how they end. Look at a few real sites of the category when unsure (00, RP-03). The default run of feature cards, three steps and an email band is how software pages look and almost nothing else; it is not a structure for a restaurant, a festival or a shop.
+
+## LY-15 Page invariants
+
+One primary button style, one container width, one column gap below the hero, one radius per nesting level, and never more centred heading groups than left aligned ones. A second value for any of these needs a reason written in `DESIGN.md`.

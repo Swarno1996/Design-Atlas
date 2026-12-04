@@ -255,7 +255,7 @@ out.append(text(x0, y0 - 18, "Scale of rules", "italic", 21, INK, "start"))
 for k in range(8):
     fill = INK if k % 2 == 0 else PAPER
     out.append('<rect x="%s" y="%s" width="40" height="9" fill="%s" stroke="%s" stroke-width="1.2"/>' % (x0 + k * 40, y0, fill, INK))
-for k, lab in [(0, "0"), (4, "92"), (8, "185")]:
+for k, lab in [(0, "0"), (4, "102"), (8, "203")]:
     out.append(text(x0 + k * 40, y0 + 34, lab, "roman", 20, INK, "middle"))
 
 # cartouche

@@ -26,7 +26,7 @@ Owner of: the catalog of patterns that recur in generated design regardless of s
 
 ## Chrome and devices
 
-- **DQ-11** A '→' appended to every link and button; labels built as "WORD, fragment" with a spaced dash; meta strings joined by middle dots.
+- **DQ-11** A '→' appended to every link and button; labels built as "WORD, fragment" with a spaced dash; meta strings joined by middle dots; decorative status dots that report no status.
 - **DQ-12** Numbered section markers (01, 02, 03) on content that is not a sequence.
 - **DQ-13** A colored bar down one side of a rounded box.
 - **DQ-14** Glass and blur as decoration rather than a specific effect.
@@ -40,6 +40,7 @@ Owner of: the catalog of patterns that recur in generated design regardless of s
 
 - **DQ-20** Fade and slide up entrance on every section; hover animation on every card; scattered effects instead of one moment (MO-13).
 - **DQ-21** Carousels and timed tabs as a way to fit more in.
+- **DQ-28** Looping motion on things that are not live: pulse and ping on static elements, breathing glows, floating cards, parallax. Allowed when a reference point asks for a living page (RP-05), and then on one layer, never on text.
 
 ## Copy
 

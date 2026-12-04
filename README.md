@@ -5,12 +5,12 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2a2018?style=flat" alt="Apache 2.0" /></a>
   &nbsp;
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.4.0-9a2a1c?style=flat" alt="Version 0.3.0" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.5.0-9a2a1c?style=flat" alt="Version 0.3.0" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/for-Claude-2a2018?style=flat" alt="A skill for Claude" />
 </p>
 
-**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion and design systems, with one rule per topic and 185 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point.
+**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion and design systems, with one rule per topic and 203 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point.
 
 ## Why it exists
 
@@ -74,6 +74,19 @@ The plate above is counted from the skill's own files: every route is a real cro
 
 When two instructions collide, the higher one wins: the floor, then your own words, then the project's system, then your learned taste, then the mode, then the defaults, then the catalogs.
 
+## What each newer source added
+
+Every source was mapped against the Atlas with Atlas Mapper first; only rules the Atlas did not already hold were added, each to the module that owns its topic.
+
+| Source | Added |
+|---|---|
+| Hallmark | building the page from the visitor's job and the category's anatomy (LY-14); the material inventory, real, pictures and absent (DR-11); real brands from their own sources (DR-12); page invariants (LY-15); layout safety floor (FL-20 to FL-23); hero copy limits; a fresh reviewer and a verification budget (RV-13, RV-14) |
+| unslop | deciding how much to change before changing (RP-11); the refinement pass order (RV-15); chart and stat card hierarchy; small copy rules (CP-11); looping motion as a default to question (DQ-28); richness in one or two moments |
+| hairline | rules for pointer reactive figures (MO-16); its figures as an imagery source |
+| 21st MCP | component marketplace use and adapting catalog parts (CM-12, CT-09) |
+| Astryx | working inside an agent ready design system: templates first, no raw elements or hard coded values at delivery (CM-12, CT-09) |
+| Playwright | real browser verification and the finish gate (RV-11, RV-12) |
+
 ## Install
 
 **Claude Code**
@@ -120,6 +133,6 @@ The plates are drawn by code in `assets/source/`, deterministically from the ski
 
 ## Credits and license
 
-Built on the work of Anthropic (anthropics/skills), Damola Akinleye (interface-design), Leonxlnx (taste-skill), Paul Bakaus (impeccable), Emil Kowalski (skills), Microsoft (Playwright), Next Level Builder (ui-ux-pro-max-skill) and Vercel (agent-skills). See `THIRD_PARTY_NOTICES.md`.
+Built on the work of Anthropic (anthropics/skills), Damola Akinleye (interface-design), Leonxlnx (taste-skill), Paul Bakaus (impeccable), Emil Kowalski (skills), Microsoft (Playwright), Next Level Builder (ui-ux-pro-max-skill), Vercel (agent-skills), Together AI and contributors (Hallmark), Damir Sokolovsky (unslop, CC BY 4.0, adapted), Lucas Marques (hairline), 21st.dev (21st MCP) and Meta (Astryx). See `THIRD_PARTY_NOTICES.md`.
 
 Apache 2.0. Source licenses are in `licenses/`. The plates are set in IM Fell English, digitised by Igino Marini from the Fell types, under the SIL Open Font License.
