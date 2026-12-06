@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1, 6 December 2026
+
+- `sources-map/`: the Atlas Mapper map of the thirteen source repositories (chart, overlap, families), moved here from the Atlas Mapper repo, where it did not belong. Redrawn with a newer Atlas Mapper that no longer counts license files as content.
+- README: Plate III, the sources, and a short account of where the rules come from.
+
 ## 0.5.0, 4 December 2026
 
 - Mapped five more sources with Atlas Mapper and added only what the Atlas lacked: nutlope/hallmark, heydamir/unslop, lucasmarkes/hairline, 21st-dev/magic-mcp (21st MCP) and meta/astryx.

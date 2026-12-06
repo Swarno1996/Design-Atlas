@@ -5,7 +5,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2a2018?style=flat" alt="Apache 2.0" /></a>
   &nbsp;
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.5.0-9a2a1c?style=flat" alt="Version 0.3.0" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.5.1-9a2a1c?style=flat" alt="Version 0.5.1" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/for-Claude-2a2018?style=flat" alt="A skill for Claude" />
 </p>
@@ -74,7 +74,15 @@ The plate above is counted from the skill's own files: every route is a real cro
 
 When two instructions collide, the higher one wins: the floor, then your own words, then the project's system, then your learned taste, then the mode, then the defaults, then the catalogs.
 
-## What each newer source added
+## Where the rules come from
+
+<p align="center">
+  <img src="assets/sources-chart.jpg" alt="Plate III, the sources: the thirteen design skill repositories behind Design Atlas as great stars on the rim of a celestial chart, grouped into three families under watercolour washes (design craft, component catalogs, browser testing), with fifty three concepts as small stars and the two shared by nearly all in red" width="100%" />
+</p>
+
+Thirteen design skill repositories, mapped by [Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper): 17,708 lines tagged with 53 concepts. Ten of them cover the same craft and overlap the most. 21st MCP and Astryx are component catalogs, and Playwright drives a real browser; each added what the craft sources did not cover. All thirteen speak of avoiding default design and twelve of layout; in the Atlas each of those topics has one owner module. The live chart is in [`sources-map/`](sources-map/).
+
+### What each newer source added
 
 Every source was mapped against the Atlas with Atlas Mapper first; only rules the Atlas did not already hold were added, each to the module that owns its topic.
 
@@ -105,7 +113,7 @@ Download this repo as a ZIP (Code, Download ZIP) and upload it under Settings, C
 
 Ask for design work in your own words:
 
-- "Build a landing page for a ceramics studio in Hannover that runs weekend classes."
+- "Build a landing page for a ceramics studio in Porto that runs weekend classes."
 - "This site looks like every other AI site. Make it ours."
 - "Redesign the settings page; it feels cluttered."
 - "Review this dashboard in a real browser and tell me what breaks."
@@ -119,10 +127,11 @@ references/00 to 15   one module per territory
 templates/            DESIGN.md, TASTE.md and REFERENCES.md
 examples/             a worked case from first brief to accepted design
 data/charts.csv       chart selection table
+sources-map/          the Atlas Mapper map of the thirteen sources
 assets/               the plates in this README, and the Python that draws them
 ```
 
-The plates are drawn by code in `assets/source/`, deterministically from the skill's own files, so they change when the skill does. `python3 assets/source/routes.py . routes.svg` redraws Plate II.
+The plates are drawn by code in `assets/source/`, deterministically from the skill's own files, so they change when the skill does. `python3 assets/source/routes.py . routes.svg` redraws Plate II; `python3 assets/source/sources_chart.py sources-map/atlas.json sources.svg assets/source/plate-sources.json` redraws Plate III.
 
 ## Related
 
