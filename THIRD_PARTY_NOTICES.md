@@ -17,6 +17,10 @@ Design Atlas is an original synthesis. Its rules are rewritten in its own words 
 | lucasmarkes/hairline | Copyright (c) 2026 Lucas Marques | MIT | `licenses/hairline.MIT.txt` |
 | 21st-dev/magic-mcp (21st MCP) | Copyright (c) 2026 21st.dev | ISC | `licenses/21st-magic-mcp.ISC.txt` |
 | meta/astryx | Copyright (c) 2026 Meta Platforms, Inc. | MIT | `licenses/astryx.MIT.txt` |
+| pmndrs/react-three-fiber | Copyright (c) 2019-2025 Poimandres | MIT | `licenses/react-three-fiber.MIT.txt` |
+| rdev/liquid-glass-react | Copyright 2025 Max Rovensky | MIT | `licenses/liquid-glass-react.MIT.txt` |
+| ruucm/shadergradient | ruucm, stone-skipper | MIT (stated in its README and package files) | upstream repository |
+| collidingScopes/liquid-logo | Copyright (c) 2025 Alan Ang | MIT | `licenses/liquid-logo.MIT.txt` |
 
 `sources-map/atlas.html` and `sources-map/atlas.json` quote short sample lines from the projects above, unchanged, to show where each concept appears.
 

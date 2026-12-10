@@ -1,16 +1,28 @@
 {
  "title": "DESIGN ATLAS",
- "notes": ["Where the rules come from.",
-           "",
-           "Thirteen design skill repositories, read",
-           "line by line and tagged with fifty three",
-           "concepts. Each source is a great star on",
-           "the rim, washed by its family.",
-           "Red stars are spoken of by twelve or more:",
-           "there the Atlas keeps one rule and one",
-           "wording."],
+ "notes": [
+  "Where the rules come from.",
+  "",
+  "Seventeen design repositories, read line",
+  "by line and tagged with fifty six concepts.",
+  "Each source is a great star on the rim,",
+  "washed by its family.",
+  "Red stars are spoken of by sixteen or more:",
+  "there the Atlas keeps one rule and one",
+  "wording."
+ ],
  "red_from": 6,
- "family_names": {"1": "Design craft", "2": "Component catalogs", "3": "Browser testing"},
- "label_size": 25, "label_spacing": 4, "concept_labels": 30, "cx": 1470, "R": 570,
+ "family_names": {
+  "1": "Design craft",
+  "2": "3D and WebGL",
+  "3": "Glass",
+  "4": "Browser testing",
+  "5": "Moving gradients"
+ },
+ "label_size": 23,
+ "label_spacing": 3,
+ "concept_labels": 30,
+ "cx": 1470,
+ "R": 570,
  "footer": "drawn by Atlas Mapper from the sources; family names given after reading tree.md"
 }

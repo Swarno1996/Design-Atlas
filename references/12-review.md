@@ -27,7 +27,7 @@ Before calling UI done, render it with: very long names, unbreakable emails and 
 
 ## RV-06 Technical audit
 
-Check against 10-floor: accessibility, keyboard, contrast, responsive, performance, states. For a code review, report findings in terse `file:line` form grouped by rule.
+Check against 10-floor: accessibility, keyboard, contrast, responsive, performance, states. For a code review, report findings in terse `file:line` form grouped by rule. Keep proof and taste apart: proven defects first (each with how it was proven), then drift from the design system, then responsive risks, then suggestions labelled as opinion. Check against the code and the running page, not names. If nothing is proven, say so and say what was inspected.
 
 ## RV-07 Report format for design and motion reviews
 

@@ -137,7 +137,7 @@ def star(x, y, r, col, seed, points=8):
 
 tmax = max(v[2] for v in cpos.values())
 labelled = []
-order = sorted(cpos.items(), key=lambda kv: -kv[1][2])
+order = sorted(cpos.items(), key=lambda kv: (kv[1][3] < len(sources) - 1, -kv[1][2]))  # red concepts are named first
 for rank, (c, (x, y, tot, n)) in enumerate(order):
     r = 4 + 13 * math.sqrt(tot / tmax)
     col = RED if n >= len(sources) - 1 else INK
@@ -145,10 +145,15 @@ for rank, (c, (x, y, tot, n)) in enumerate(order):
     if rank < P.get("concept_labels", 30):
         label = c.replace("-", " ")
         tw = text_width(label, "italic", 21)
-        bx = (x + r + 6, y - 12, x + r + 6 + tw, y + 8)
-        if all(bx[2] < l[0] or bx[0] > l[2] or bx[3] < l[1] or bx[1] > l[3] for l in labelled) and bx[2] < cx + R - 10 and all(not (bx[0] - 50 < sx < bx[2] + 50 and bx[1] - 50 < sy < bx[3] + 50) for sx, sy, _ in spos.values()):
-            labelled.append(bx)
-            body.append(text(x + r + 6, y + 6, label, "italic", 21, col, "start", opacity=0.92))
+        # right of the star; a red concept, which the notes point to, may also take the left
+        sides = [((x + r + 6, y - 12, x + r + 6 + tw, y + 8), x + r + 6, "start")]
+        if col == RED:
+            sides.append(((x - r - 6 - tw, y - 12, x - r - 6, y + 8), x - r - 6, "end"))
+        for bx, tx, anchor in sides:
+            if all(bx[2] < l[0] or bx[0] > l[2] or bx[3] < l[1] or bx[1] > l[3] for l in labelled) and cx - R + 10 < bx[0] and bx[2] < cx + R - 10 and all(not (bx[0] - 50 < sx < bx[2] + 50 and bx[1] - 50 < sy < bx[3] + 50) for sx, sy, _ in spos.values()):
+                labelled.append(bx)
+                body.append(text(tx, y + 6, label, "italic", 21, col, anchor, opacity=0.92))
+                break
 
 umax = max(units.values())
 for s, (x, y, a) in spos.items():

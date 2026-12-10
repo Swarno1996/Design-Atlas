@@ -5,12 +5,12 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2a2018?style=flat" alt="Apache 2.0" /></a>
   &nbsp;
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.5.1-9a2a1c?style=flat" alt="Version 0.5.1" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.6.0-9a2a1c?style=flat" alt="Version 0.6.0" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/for-Claude-2a2018?style=flat" alt="A skill for Claude" />
 </p>
 
-**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion and design systems, with one rule per topic and 203 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point.
+**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion, 3D and shader effects, and design systems, with one rule per topic and 207 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point.
 
 ## Why it exists
 
@@ -42,17 +42,17 @@ Every topic lives in exactly one module. Other modules may point to it, never re
 | 02 | Modes | persuade, operate, read or show; what each surface is allowed |
 | 03 | System | tokens, spacing, radius, depth, dark mode |
 | 04 | Type | typefaces, scale, measure, numerals |
-| 05 | Colour | palette strategy, roles, OKLCH, contrast |
+| 05 | Colour | palette strategy, roles, OKLCH, contrast, colour through a 3D renderer |
 | 06 | Layout | focal point, hierarchy, density, sections, responsive |
 | 07 | Motion | whether to animate, easing, springs, moments, reduced motion |
 | 08 | Components | native, primitive or custom; states; forms; overlays |
 | 09 | Copy | labels, errors, empty states, voice |
-| 10 | The Floor | accessibility, keyboard, touch, performance, honesty: nothing overrides it |
+| 10 | The Floor | accessibility, keyboard, touch, performance, canvas and WebGL budgets, honesty: nothing overrides it |
 | 11 | Defaults | the patterns that make design look generated, and how to question them |
 | 12 | Review | real browser checks with Playwright, the finish gate, critique |
 | 13 | Learning | `DESIGN.md`, `TASTE.md`, turning your corrections into rules |
 | 14 | Catalogs | databases and tools: facts to look up, never a direction |
-| 15 | Signature | difference, non-replication, hand-made qualities |
+| 15 | Signature | difference, non-replication, hand-made qualities, glass and gradients only when a reference earns them |
 
 <p align="center">
   <img src="assets/trade-routes.jpg" alt="Plate II, the trade routes: the sixteen modules as seals on a circle, connected by inked routes whose weight shows how often one module refers to another" width="100%" />
@@ -77,10 +77,10 @@ When two instructions collide, the higher one wins: the floor, then your own wor
 ## Where the rules come from
 
 <p align="center">
-  <img src="assets/sources-chart.jpg" alt="Plate III, the sources: the thirteen design skill repositories behind Design Atlas as great stars on the rim of a celestial chart, grouped into three families under watercolour washes (design craft, component catalogs, browser testing), with fifty three concepts as small stars and the two shared by nearly all in red" width="100%" />
+  <img src="assets/sources-chart.jpg" alt="Plate III, the sources: the seventeen design repositories behind Design Atlas as great stars on the rim of a celestial chart, grouped into five families under watercolour washes (design craft, 3D and WebGL, glass, browser testing, moving gradients), with fifty six concepts as small stars and the two shared by nearly all in red" width="100%" />
 </p>
 
-Thirteen design skill repositories, mapped by [Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper): 17,708 lines tagged with 53 concepts. Ten of them cover the same craft and overlap the most. 21st MCP and Astryx are component catalogs, and Playwright drives a real browser; each added what the craft sources did not cover. All thirteen speak of avoiding default design and twelve of layout; in the Atlas each of those topics has one owner module. The live chart is in [`sources-map/`](sources-map/).
+Seventeen design repositories, mapped by [Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper): 18,976 lines tagged with 56 concepts. Twelve of them cover the same craft and overlap the most. The other five each bring something the craft sources do not: 3D and WebGL (react-three-fiber, liquid-logo), glass (liquid-glass-react), moving gradients (shadergradient) and a real browser (Playwright). Sixteen of the seventeen speak of avoiding default design, and sixteen of depth, shadow and border; in the Atlas each of those topics has one owner module. The live chart is in [`sources-map/`](sources-map/).
 
 ### What each newer source added
 
@@ -91,9 +91,13 @@ Every source was mapped against the Atlas with Atlas Mapper first; only rules th
 | Hallmark | building the page from the visitor's job and the category's anatomy (LY-14); the material inventory, real, pictures and absent (DR-11); real brands from their own sources (DR-12); page invariants (LY-15); layout safety floor (FL-20 to FL-23); hero copy limits; a fresh reviewer and a verification budget (RV-13, RV-14) |
 | unslop | deciding how much to change before changing (RP-11); the refinement pass order (RV-15); chart and stat card hierarchy; small copy rules (CP-11); looping motion as a default to question (DQ-28); richness in one or two moments |
 | hairline | rules for pointer reactive figures (MO-16); its figures as an imagery source |
-| 21st MCP | component marketplace use and adapting catalog parts (CM-12, CT-09) |
+| 21st MCP | component marketplace use and adapting catalog parts (CM-12, CT-09); choosing from a catalog by evidence (CM-12); new patterns in the use layer need references (SG-05); proof kept apart from taste in reviews (RV-06); `21st review` as a detector (CT-05) |
 | Astryx | working inside an agent ready design system: templates first, no raw elements or hard coded values at delivery (CM-12, CT-09) |
 | Playwright | real browser verification and the finish gate (RV-11, RV-12) |
+| react-three-fiber | the budget for canvas and 3D scenes: on demand rendering, pixel ratio, draw calls, staged loading, frame time (FL-24); colour through a 3D renderer (CO-09) |
+| liquid-glass-react | glass that refracts instead of blurring, its fallback and its legibility (SG-10) |
+| shadergradient | shader gradients built from the palette and saved as one string (SG-10); decorative canvas, still fallback, pause and off screen unmount (FL-24) |
+| liquid-logo | a liquid mark made from the real logo, exported as video or a still where WebGL cannot run (SG-10) |
 
 ## Install
 
@@ -127,7 +131,7 @@ references/00 to 15   one module per territory
 templates/            DESIGN.md, TASTE.md and REFERENCES.md
 examples/             a worked case from first brief to accepted design
 data/charts.csv       chart selection table
-sources-map/          the Atlas Mapper map of the thirteen sources
+sources-map/          the Atlas Mapper map of the seventeen sources
 assets/               the plates in this README, and the Python that draws them
 ```
 
@@ -142,6 +146,6 @@ The plates are drawn by code in `assets/source/`, deterministically from the ski
 
 ## Credits and license
 
-Built on the work of Anthropic (anthropics/skills), Damola Akinleye (interface-design), Leonxlnx (taste-skill), Paul Bakaus (impeccable), Emil Kowalski (skills), Microsoft (Playwright), Next Level Builder (ui-ux-pro-max-skill), Vercel (agent-skills), Together AI and contributors (Hallmark), Damir Sokolovsky (unslop, CC BY 4.0, adapted), Lucas Marques (hairline), 21st.dev (21st MCP) and Meta (Astryx). See `THIRD_PARTY_NOTICES.md`.
+Built on the work of Anthropic (anthropics/skills), Damola Akinleye (interface-design), Leonxlnx (taste-skill), Paul Bakaus (impeccable), Emil Kowalski (skills), Microsoft (Playwright), Next Level Builder (ui-ux-pro-max-skill), Vercel (agent-skills), Together AI and contributors (Hallmark), Damir Sokolovsky (unslop, CC BY 4.0, adapted), Lucas Marques (hairline), 21st.dev (21st MCP), Meta (Astryx), Poimandres (react-three-fiber), Max Rovensky (liquid-glass-react), ruucm and stone-skipper (shadergradient) and Alan Ang (liquid-logo). See `THIRD_PARTY_NOTICES.md`.
 
 Apache 2.0. Source licenses are in `licenses/`. The plates are set in IM Fell English, digitised by Igino Marini from the Fell types, under the SIL Open Font License.

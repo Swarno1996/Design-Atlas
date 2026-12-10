@@ -90,7 +90,7 @@ Report what was checked and what was not.
 
 ## RP-10 Record the outcome
 
-Write the reference points and the translation table into `REFERENCES.md` (template in `templates/`). Write what the user accepted and rejected, with the reason, into `TASTE.md` (13). These two files, with `DESIGN.md`, are what lets the next session, another Claude account or another AI continue in the same taste.
+Write the reference points and the translation table into `REFERENCES.md` (template in `templates/`). Write what the user accepted and rejected, with the reason, into `TASTE.md` (13). After a rejection, go back to the user's words and references and look again; do not restyle the same idea. These two files, with `DESIGN.md`, are what lets the next session, another Claude account or another AI continue in the same taste.
 
 ## RP-11 Decide how much to change, before changing anything
 

@@ -158,6 +158,15 @@
   ],
   "real-icons": [
    "re:real (full.colou?r )?icons?|brand icon|icons\\.mjs"
+  ],
+  "gpu-budget": [
+   "re:draw calls?|pixel ?ratio|\\bdpr\\b|frameloop|instanc(e|ing)|level of detail|on-demand|PerformanceMonitor"
+  ],
+  "glass-materials": [
+   "re:refract|displacement|liquid glass|backdrop|frost|glassmorphism"
+  ],
+  "moving-gradients": [
+   "re:shader ?gradient|moving gradient|mesh gradient|gradient orbs?"
   ]
  }
 }

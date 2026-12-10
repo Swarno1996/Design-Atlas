@@ -36,7 +36,7 @@ python3 ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/scripts/search.py "real
 - Single file React artifacts with shadcn: Anthropic's web-artifacts-builder scripts (init, bundle).
 - Browser checks: Playwright CLI, commands in 12 (RV-11). Playwright component testing with a story gallery for states (08, CM-11). Playwright test agents (planner, generator, healer) when the project keeps an end to end suite.
 - Effect and moment libraries (taste-skill's `assets/effects` and `assets/moments`): vocabulary for executing a signature that 15 has already chosen, never a source of one.
-- Detectors: impeccable's `detect`, taste-skill's gate scripts and Hallmark's `sloplint --render` can run as extra linters on a finished page. Treat their findings as input to review (12); where they disagree with this skill, this skill wins.
+- Detectors: impeccable's `detect`, taste-skill's gate scripts, Hallmark's `sloplint --render` and 21st's `21st review` can run as extra linters on a finished page. Treat their findings as input to review (12); where they disagree with this skill, this skill wins.
 
 ## CT-06 Brand, logo and marketing assets
 
@@ -53,9 +53,18 @@ All of these are vocabulary for executing a direction already chosen (00, 15), n
 
 ## CT-09 Component marketplaces and design systems
 
-- 21st.dev (the 21st MCP, formerly Magic MCP): search over ten thousand React and Tailwind components, install one, search brand logos as components, or generate new UI when the account has AI enabled. Generation costs credits and needs an API key; search and install work without generation. Adapt every part (CM-12).
+- 21st.dev (the 21st MCP, formerly Magic MCP, and the `21st` command): search over ten thousand React and Tailwind components, themes and templates, install one, search brand logos as SVG, or generate new UI when the account has AI enabled. Generation costs credits; search, install and `21st review` work without it. Its own skills (reference, explore, build, review) cover steps this skill already owns (00, 01, 12): use 21st for its catalog and its checks, and follow this skill for the process. Adapt every part (CM-12).
 - Astryx (Meta, React 19 and StyleX, beta): a design system built to be driven by agents through its `astryx` command (`build`, `template`, `component`, `docs`). Use it when the project uses it or the user asks for it; in another stack keep the project's own system (SY-10).
+
+## CT-10 3D, shader and glass libraries
+
+Use them only for an effect a reference has earned (SG-10), within the budget in FL-24.
+
+- react-three-fiber (pmndrs): React renderer for three.js. With drei for controls, level of detail and a performance monitor. For a React project where a 3D scene is the signature.
+- shadergradient: moving 3D gradients for React and Vue, with Figma and Framer plugins. Design the gradient in its customiser and keep the URL string it writes.
+- liquid-glass-react: refraction glass for React. Safari and Firefox show only the blur.
+- liquid-logo: a browser tool that turns a logo into a liquid metal animation and exports PNG or MP4. Files stay on the device.
 
 ## CT-07 Out of scope
 
-Native Swift code, Expo and React Native animation internals, slide decks and office documents are handled by their own skills. Motion principles from 07 still apply to native work.
+Native Swift code, Expo and React Native animation internals, slide decks, office documents, and product, launch or social videos (21st has a video skill) are handled by their own skills. Motion principles from 07 still apply to native work.

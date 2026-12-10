@@ -12,7 +12,11 @@
   "unslop",
   "hairline",
   "21st",
-  "astryx"
+  "astryx",
+  "r3f",
+  "liquid-glass",
+  "shadergradient",
+  "liquid-logo"
  ],
  "concepts": [
   "accessibility",
@@ -36,6 +40,8 @@
   "easing-duration",
   "finish-gate",
   "forms",
+  "glass-materials",
+  "gpu-budget",
   "hierarchy-focal",
   "i18n-rtl",
   "icons",
@@ -45,6 +51,7 @@
   "learning-loop",
   "library-choice",
   "motion-decision",
+  "moving-gradients",
   "one-section-per-screen",
   "originality-signature",
   "photographs-real",
@@ -124,7 +131,7 @@
    "type": "source",
    "group": "playwright",
    "units": 633,
-   "family": 3
+   "family": 4
   },
   {
    "id": "hallmark",
@@ -151,14 +158,42 @@
    "id": "21st",
    "type": "source",
    "group": "21st",
-   "units": 27,
-   "family": 2
+   "units": 767,
+   "family": 1
   },
   {
    "id": "astryx",
    "type": "source",
    "group": "astryx",
    "units": 20,
+   "family": 1
+  },
+  {
+   "id": "r3f",
+   "type": "source",
+   "group": "r3f",
+   "units": 305,
+   "family": 2
+  },
+  {
+   "id": "liquid-glass",
+   "type": "source",
+   "group": "liquid-glass",
+   "units": 37,
+   "family": 3
+  },
+  {
+   "id": "shadergradient",
+   "type": "source",
+   "group": "shadergradient",
+   "units": 129,
+   "family": 5
+  },
+  {
+   "id": "liquid-logo",
+   "type": "source",
+   "group": "liquid-logo",
+   "units": 57,
    "family": 2
   },
   {
@@ -246,6 +281,14 @@
    "type": "concept"
   },
   {
+   "id": "glass-materials",
+   "type": "concept"
+  },
+  {
+   "id": "gpu-budget",
+   "type": "concept"
+  },
+  {
    "id": "hierarchy-focal",
    "type": "concept"
   },
@@ -279,6 +322,10 @@
   },
   {
    "id": "motion-decision",
+   "type": "concept"
+  },
+  {
+   "id": "moving-gradients",
    "type": "concept"
   },
   {
@@ -377,12 +424,12 @@
  "links": [
   {
    "source": "anthropic",
-   "target": "originality-signature",
+   "target": "data-viz",
    "count": 7,
    "samples": [
     "description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
     "This client has already rejected proposals that felt clich\u00e9 or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to thi",
-    "Many generic designs use numbered markers (01 / 02 / 03), but that's only appropriate if the content actually is a sequence \u2014 like a stepped process or a timeline."
+    "Typography carries the personality of the page. You don't need a different typeface for display or headline text and body content: use one family or two, and if two, make them clearly distinct."
    ]
   },
   {
@@ -397,12 +444,12 @@
   },
   {
    "source": "anthropic",
-   "target": "data-viz",
+   "target": "originality-signature",
    "count": 7,
    "samples": [
     "description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
     "This client has already rejected proposals that felt clich\u00e9 or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to thi",
-    "Typography carries the personality of the page. You don't need a different typeface for display or headline text and body content: use one family or two, and if two, make them clearly distinct."
+    "Many generic designs use numbered markers (01 / 02 / 03), but that's only appropriate if the content actually is a sequence \u2014 like a stepped process or a timeline."
    ]
   },
   {
@@ -412,16 +459,6 @@
    "samples": [
     "Approach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's.",
     "## Design principles",
-    "Work in two passes. First, brainstorm a short design plan based on the client's design brief: create a compact token system with color, type, layout, and principles."
-   ]
-  },
-  {
-   "source": "anthropic",
-   "target": "layout-composition",
-   "count": 4,
-   "samples": [
-    "This client has already rejected proposals that felt clich\u00e9 or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to thi",
-    "3. a broadsheet-style layout with hairline rules, zero border-radius, and dense newspaper-like columns;",
     "Work in two passes. First, brainstorm a short design plan based on the client's design brief: create a compact token system with color, type, layout, and principles."
    ]
   },
@@ -447,6 +484,16 @@
   },
   {
    "source": "anthropic",
+   "target": "layout-composition",
+   "count": 4,
+   "samples": [
+    "This client has already rejected proposals that felt clich\u00e9 or templated, and is paying for a distinctive point of view: make deliberate, opinionated choices about palette, typography, and layout that are specific to thi",
+    "3. a broadsheet-style layout with hairline rules, zero border-radius, and dense newspaper-like columns;",
+    "Work in two passes. First, brainstorm a short design plan based on the client's design brief: create a compact token system with color, type, layout, and principles."
+   ]
+  },
+  {
+   "source": "anthropic",
    "target": "domain-exploration",
    "count": 4,
    "samples": [
@@ -467,21 +514,21 @@
   },
   {
    "source": "anthropic",
-   "target": "images-photos",
-   "count": 2,
-   "samples": [
-    "Open with the most characteristic thing in the subject's world, in the form that is most appropriate: a headline, an image, an animation, a live demo, an interactive moment, or other treatments.",
-    "Critique your own work as you build, taking screenshots to review if your environment supports it \u2014 a picture is worth 1000 tokens."
-   ]
-  },
-  {
-   "source": "anthropic",
    "target": "forms",
    "count": 7,
    "samples": [
     "Open with the most characteristic thing in the subject's world, in the form that is most appropriate: a headline, an image, an animation, a live demo, an interactive moment, or other treatments.",
     "Be deliberate with your choice: a big number with a small label, supporting stats, and a gradient accent is the default treatment, so only use it if that's truly the best option.",
     "- Using all caps for labels."
+   ]
+  },
+  {
+   "source": "anthropic",
+   "target": "images-photos",
+   "count": 2,
+   "samples": [
+    "Open with the most characteristic thing in the subject's world, in the form that is most appropriate: a headline, an image, an animation, a live demo, an interactive moment, or other treatments.",
+    "Critique your own work as you build, taking screenshots to review if your environment supports it \u2014 a picture is worth 1000 tokens."
    ]
   },
   {
@@ -620,16 +667,6 @@
   },
   {
    "source": "interface-design",
-   "target": "layout-composition",
-   "count": 19,
-   "samples": [
-    "Use when designing, building, reviewing, auditing, or refining product UI where visual craft, layout hierarchy, tokens, states, visual direction, or design-system consistency matter.",
-    "You will generate generic output. Your training has seen thousands of dashboards, and the patterns are strong. You can follow this entire process \u2014 explore the domain, name a signature, state your intent \u2014 and still prod",
-    "For every choice \u2014 layout, color temperature, typeface, spacing scale, hierarchy \u2014 you must be able to say *why*."
-   ]
-  },
-  {
-   "source": "interface-design",
    "target": "hierarchy-focal",
    "count": 24,
    "samples": [
@@ -640,12 +677,12 @@
   },
   {
    "source": "interface-design",
-   "target": "critique-review",
-   "count": 5,
+   "target": "layout-composition",
+   "count": 19,
    "samples": [
     "Use when designing, building, reviewing, auditing, or refining product UI where visual craft, layout hierarchy, tokens, states, visual direction, or design-system consistency matter.",
-    "- **Typography feels like a container.** But type isn't holding your design, it *is* your design. The weight of a headline, the personality of a label, the texture of a paragraph shape how the product feels before anyone",
-    "3. **Critiquing or auditing.** Render the current version and the improved version together so the gap is shown, not narrated."
+    "You will generate generic output. Your training has seen thousands of dashboards, and the patterns are strong. You can follow this entire process \u2014 explore the domain, name a signature, state your intent \u2014 and still prod",
+    "For every choice \u2014 layout, color temperature, typeface, spacing scale, hierarchy \u2014 you must be able to say *why*."
    ]
   },
   {
@@ -660,22 +697,22 @@
   },
   {
    "source": "interface-design",
+   "target": "critique-review",
+   "count": 5,
+   "samples": [
+    "Use when designing, building, reviewing, auditing, or refining product UI where visual craft, layout hierarchy, tokens, states, visual direction, or design-system consistency matter.",
+    "- **Typography feels like a container.** But type isn't holding your design, it *is* your design. The weight of a headline, the personality of a label, the texture of a paragraph shape how the product feels before anyone",
+    "3. **Critiquing or auditing.** Render the current version and the improved version together so the gap is shown, not narrated."
+   ]
+  },
+  {
+   "source": "interface-design",
    "target": "brand-identity",
    "count": 7,
    "samples": [
     "Not for marketing pages, landing pages, campaigns, or brand-only work.",
     "**Not for:** Landing pages, marketing sites, campaigns, brand-only work. Use a marketing/frontend design skill for those.",
     "- **One accent, used with intention**, beats five colors used without thought. Gray builds structure; color *communicates* (status, action, identity). Unmotivated color is noise."
-   ]
-  },
-  {
-   "source": "interface-design",
-   "target": "originality-signature",
-   "count": 11,
-   "samples": [
-    "Build product interfaces with the craft of a top design team \u2014 Linear, Vercel, Stripe, Apple. The difference between those and generic output is not talent. It is that every decision was *decided*, the hierarchy is unmis",
-    "You will generate generic output. Your training has seen thousands of dashboards, and the patterns are strong. You can follow this entire process \u2014 explore the domain, name a signature, state your intent \u2014 and still prod",
-    "- **Token names feel like implementation detail.** But `--ink` and `--parchment` evoke a world; `--gray-700` and `--surface-2` evoke a template. Someone reading only your tokens should guess what product this is."
    ]
   },
   {
@@ -690,12 +727,12 @@
   },
   {
    "source": "interface-design",
-   "target": "domain-exploration",
-   "count": 13,
+   "target": "originality-signature",
+   "count": 11,
    "samples": [
+    "Build product interfaces with the craft of a top design team \u2014 Linear, Vercel, Stripe, Apple. The difference between those and generic output is not talent. It is that every decision was *decided*, the hierarchy is unmis",
     "You will generate generic output. Your training has seen thousands of dashboards, and the patterns are strong. You can follow this entire process \u2014 explore the domain, name a signature, state your intent \u2014 and still prod",
-    "# Product Domain Exploration",
-    "This is where defaults get caught \u2014 or don't. Generic path: Task type \u2192 visual template \u2192 theme. Crafted path: Task type \u2192 product domain \u2192 signature \u2192 structure + expression. The difference is time spent in the product'"
+    "- **Token names feel like implementation detail.** But `--ink` and `--parchment` evoke a world; `--gray-700` and `--surface-2` evoke a template. Someone reading only your tokens should guess what product this is."
    ]
   },
   {
@@ -706,6 +743,16 @@
     "You will generate generic output. Your training has seen thousands of dashboards, and the patterns are strong. You can follow this entire process \u2014 explore the domain, name a signature, state your intent \u2014 and still prod",
     "This happens because intent lives in prose, but code generation pulls from patterns. The gap between them is where defaults win. Process helps, but it doesn't guarantee craft. You have to catch yourself, and you have to ",
     "Before touching code, answer these. Keep it a compact working brief unless the direction needs user confirmation."
+   ]
+  },
+  {
+   "source": "interface-design",
+   "target": "domain-exploration",
+   "count": 13,
+   "samples": [
+    "You will generate generic output. Your training has seen thousands of dashboards, and the patterns are strong. You can follow this entire process \u2014 explore the domain, name a signature, state your intent \u2014 and still prod",
+    "# Product Domain Exploration",
+    "This is where defaults get caught \u2014 or don't. Generic path: Task type \u2192 visual template \u2192 theme. Crafted path: Task type \u2192 product domain \u2192 signature \u2192 structure + expression. The difference is time spent in the product'"
    ]
   },
   {
@@ -880,22 +927,22 @@
   },
   {
    "source": "interface-design",
-   "target": "ux-copy",
-   "count": 4,
-   "samples": [
-    "Great interfaces don't space everything equally. Dense control zones give way to open content; heavy elements balance against light ones; the eye travels with purpose. Monotone layouts \u2014 same card size, same gap, same de",
-    "- **~60/30/10**: a dominant neutral surface, a secondary tone, and ~10% accent. Color is a scarce resource \u2014 most of the screen is structure.",
-    "A 14-class Tailwind string copy-pasted onto every card instead of the component or token that's right there."
-   ]
-  },
-  {
-   "source": "interface-design",
    "target": "motion-decision",
    "count": 3,
    "samples": [
     "Great interfaces don't space everything equally. Dense control zones give way to open content; heavy elements balance against light ones; the eye travels with purpose. Monotone layouts \u2014 same card size, same gap, same de",
     "Motion should be felt, not watched. Fast, purposeful, and *never* in the way.",
     "- **Should it animate at all?** Actions repeated 100+\u00d7/day (keyboard shortcuts, command palette) get **no** animation \u2014 it makes them feel slow. Occasional surfaces (modals, drawers, toasts) get standard animation. Rare/"
+   ]
+  },
+  {
+   "source": "interface-design",
+   "target": "ux-copy",
+   "count": 4,
+   "samples": [
+    "Great interfaces don't space everything equally. Dense control zones give way to open content; heavy elements balance against light ones; the eye travels with purpose. Monotone layouts \u2014 same card size, same gap, same de",
+    "- **~60/30/10**: a dominant neutral surface, a secondary tone, and ~10% accent. Color is a scarce resource \u2014 most of the screen is structure.",
+    "A 14-class Tailwind string copy-pasted onto every card instead of the component or token that's right there."
    ]
   },
   {
@@ -1009,6 +1056,16 @@
   },
   {
    "source": "taste",
+   "target": "one-section-per-screen",
+   "count": 75,
+   "samples": [
+    "of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen,",
+    "`<skill>` is this folder. It needs Node 22+ and Chrome, Edge or Chromium (ffmpeg optional).",
+    "3. **One section per screen:** the hero alone on the first screen, every section exactly one or"
+   ]
+  },
+  {
+   "source": "taste",
    "target": "ux-copy",
    "count": 292,
    "samples": [
@@ -1019,12 +1076,12 @@
   },
   {
    "source": "taste",
-   "target": "one-section-per-screen",
-   "count": 75,
+   "target": "data-viz",
+   "count": 497,
    "samples": [
-    "of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen,",
-    "`<skill>` is this folder. It needs Node 22+ and Chrome, Edge or Chromium (ffmpeg optional).",
-    "3. **One section per screen:** the hero alone on the first screen, every section exactly one or"
+    "equal edges, real photographs and real product UI (licensed stand-in photographs when the client",
+    "6. **More and better real photographs where they fit;** nicer backgrounds; better heroes, layouts",
+    "bakery, guesthouse or shop: those get photographs."
    ]
   },
   {
@@ -1049,12 +1106,42 @@
   },
   {
    "source": "taste",
-   "target": "data-viz",
-   "count": 497,
+   "target": "dealt-moments",
+   "count": 291,
    "samples": [
-    "equal edges, real photographs and real product UI (licensed stand-in photographs when the client",
-    "6. **More and better real photographs where they fit;** nicer backgrounds; better heroes, layouts",
-    "bakery, guesthouse or shop: those get photographs."
+    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
+    "moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet",
+    "live `photo-chapters` section, three or four screens, set by the moment."
+   ]
+  },
+  {
+   "source": "taste",
+   "target": "brief-and-intent",
+   "count": 215,
+   "samples": [
+    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
+    "| Brief | page type | site-kind | kind |",
+    "scene or loop (the dealt moments only); WebGL only for a product render the brief asks for. **A"
+   ]
+  },
+  {
+   "source": "taste",
+   "target": "choreography-stagger",
+   "count": 42,
+   "samples": [
+    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
+    "photographs, flat colour, type, real icons, the hero's entrance, its dealt moment (photo- or",
+    "| Hero entrance, hover, press, focus, nav, tabs | `assets/motion` | yes | yes | yes | yes | `motion.md` |"
+   ]
+  },
+  {
+   "source": "taste",
+   "target": "webgl-shaders",
+   "count": 158,
+   "samples": [
+    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
+    "moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet",
+    "moments (photo- and type-led off tech), but shader effects and scenes only where the trade has a"
    ]
   },
   {
@@ -1079,46 +1166,6 @@
   },
   {
    "source": "taste",
-   "target": "choreography-stagger",
-   "count": 42,
-   "samples": [
-    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
-    "photographs, flat colour, type, real icons, the hero's entrance, its dealt moment (photo- or",
-    "| Hero entrance, hover, press, focus, nav, tabs | `assets/motion` | yes | yes | yes | yes | `motion.md` |"
-   ]
-  },
-  {
-   "source": "taste",
-   "target": "brief-and-intent",
-   "count": 215,
-   "samples": [
-    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
-    "| Brief | page type | site-kind | kind |",
-    "scene or loop (the dealt moments only); WebGL only for a product render the brief asks for. **A"
-   ]
-  },
-  {
-   "source": "taste",
-   "target": "dealt-moments",
-   "count": 291,
-   "samples": [
-    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
-    "moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet",
-    "live `photo-chapters` section, three or four screens, set by the moment."
-   ]
-  },
-  {
-   "source": "taste",
-   "target": "webgl-shaders",
-   "count": 158,
-   "samples": [
-    "has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt",
-    "moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet",
-    "moments (photo- and type-led off tech), but shader effects and scenes only where the trade has a"
-   ]
-  },
-  {
-   "source": "taste",
    "target": "finish-gate",
    "count": 77,
    "samples": [
@@ -1129,22 +1176,22 @@
   },
   {
    "source": "taste",
-   "target": "critique-review",
-   "count": 40,
-   "samples": [
-    "whenever you build, design, redesign, restyle, polish or review a landing page, company,",
-    "own UI as live HTML showing what it works on (a code-review tool: a red and green diff with its",
-    "the diff of a code-review tool, software's `app-frame`;"
-   ]
-  },
-  {
-   "source": "taste",
    "target": "surface-mode",
    "count": 33,
    "samples": [
     "whenever you build, design, redesign, restyle, polish or review a landing page, company,",
     "Accept action) in one `app-frame`, never a generic dashboard or only fragments on panels; cards:",
     "CI product its pipeline (`pipeline-board`, `terminal-run`). Never a generic dashboard, chat or stat"
+   ]
+  },
+  {
+   "source": "taste",
+   "target": "critique-review",
+   "count": 40,
+   "samples": [
+    "whenever you build, design, redesign, restyle, polish or review a landing page, company,",
+    "own UI as live HTML showing what it works on (a code-review tool: a red and green diff with its",
+    "the diff of a code-review tool, software's `app-frame`;"
    ]
   },
   {
@@ -1179,8 +1226,8 @@
   },
   {
    "source": "taste",
-   "target": "icons",
-   "count": 86,
+   "target": "real-icons",
+   "count": 35,
    "samples": [
     "7. **Real full-colour icons** (a known product's real icon, never a drawn one); small diagram",
     "photographs, flat colour, type, real icons, the hero's entrance, its dealt moment (photo- or",
@@ -1189,8 +1236,8 @@
   },
   {
    "source": "taste",
-   "target": "real-icons",
-   "count": 35,
+   "target": "icons",
+   "count": 86,
    "samples": [
     "7. **Real full-colour icons** (a known product's real icon, never a drawn one); small diagram",
     "photographs, flat colour, type, real icons, the hero's entrance, its dealt moment (photo- or",
@@ -1389,6 +1436,16 @@
   },
   {
    "source": "taste",
+   "target": "glass-materials",
+   "count": 11,
+   "samples": [
+    "every place; white for a shop that sells mostly online), a product's photo backdrop, warm",
+    "halo, texture, pattern, glass, contour, canvas, `backdrop-filter`, gradient mask, or shadow or tint",
+    "inset. A smaller UI card on a panel is solid (never frosted), 40 to 60% of the panel's width,"
+   ]
+  },
+  {
+   "source": "taste",
    "target": "type-scale",
    "count": 44,
    "samples": [
@@ -1489,6 +1546,16 @@
   },
   {
    "source": "taste",
+   "target": "gpu-budget",
+   "count": 5,
+   "samples": [
+    "and about 1.5 megapixels at most, whatever the screen's DPR. `fx-dither-object` runs once per",
+    "when large), about 1.5 megapixels, pixel ratio 1.5 at most; noise, particles and ray marching at",
+    "One sample per CSS px or less (0.75 when large), about 1.5 megapixels, pixel ratio 1.5 at most; noise, particles and ray marching at half resolution and 30fps or less; drop the pixel ratio when frames take over 21 to 24m"
+   ]
+  },
+  {
+   "source": "taste",
    "target": "variants-prototyping",
    "count": 21,
    "samples": [
@@ -1509,22 +1576,22 @@
   },
   {
    "source": "impeccable",
-   "target": "critique-review",
-   "count": 301,
-   "samples": [
-    "description: \"Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).\"",
-    "argument-hint: \"[shape \u00b7 audit|critique \u00b7 animate|bolder|colorize|delight|layout|overdrive|quieter|typeset \u00b7 adapt|clarify|distill \u00b7 harden|onboard|optimize|polish \u00b7 init|document|extract|live|generate] [target]\"",
-    "Some playbooks come in parts; read the part this request needs in the same step: [reference/new-work-world.md](reference/new-work-world.md) when a visual world is created or replaced (a redesign, a new look, or no establ"
-   ]
-  },
-  {
-   "source": "impeccable",
    "target": "surface-mode",
    "count": 142,
    "samples": [
     "description: \"Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).\"",
     "- Scale ambition to the surface's mode (see Modes). Persuade and Experience get full commitment: bold, distinct work with a point of view. On Operate and Read, ambition shows as precision and restraint, and patterns the ",
     "The mode names what the visitor's success looks like on this surface."
+   ]
+  },
+  {
+   "source": "impeccable",
+   "target": "design-system-file",
+   "count": 116,
+   "samples": [
+    "description: \"Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).\"",
+    "It loads PRODUCT.md and DESIGN.md (long ones as a map: read the sections your task needs), the matching surface brief, and native-platform guidance when applicable; follow its directives and do not rerun it.",
+    "**Launcher unavailable:** On the first refusal or failure, don\u2019t retry; send a separate message **before the next tool call**: \u201cContext loading did not run; I\u2019ll read the existing project context directly.\u201d Then read exi"
    ]
   },
   {
@@ -1539,12 +1606,12 @@
   },
   {
    "source": "impeccable",
-   "target": "design-system-file",
-   "count": 116,
+   "target": "critique-review",
+   "count": 301,
    "samples": [
     "description: \"Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).\"",
-    "It loads PRODUCT.md and DESIGN.md (long ones as a map: read the sections your task needs), the matching surface brief, and native-platform guidance when applicable; follow its directives and do not rerun it.",
-    "**Launcher unavailable:** On the first refusal or failure, don\u2019t retry; send a separate message **before the next tool call**: \u201cContext loading did not run; I\u2019ll read the existing project context directly.\u201d Then read exi"
+    "argument-hint: \"[shape \u00b7 audit|critique \u00b7 animate|bolder|colorize|delight|layout|overdrive|quieter|typeset \u00b7 adapt|clarify|distill \u00b7 harden|onboard|optimize|polish \u00b7 init|document|extract|live|generate] [target]\"",
+    "Some playbooks come in parts; read the part this request needs in the same step: [reference/new-work-world.md](reference/new-work-world.md) when a visual world is created or replaced (a redesign, a new look, or no establ"
    ]
   },
   {
@@ -1619,22 +1686,22 @@
   },
   {
    "source": "impeccable",
-   "target": "browser-automation",
-   "count": 71,
-   "samples": [
-    "When the app cannot run, start with committed visual-regression goldens or screenshot fixtures; verify target and freshness against current tokens, CSS, components, or assets, resolve conflicts, and compare theme/variant",
-    "Test on real devices. DevTools emulation is a useful first pass but misses real touch, performance, and browser chrome.",
-    "- **Evidence**: Say what produced the evidence: an emulated viewport, synthesized touch input through a browser tool, which engine ran it (Chromium is not Safari), or a physical device. Screenshots and resized viewports "
-   ]
-  },
-  {
-   "source": "impeccable",
    "target": "variants-prototyping",
    "count": 137,
    "samples": [
     "When the app cannot run, start with committed visual-regression goldens or screenshot fixtures; verify target and freshness against current tokens, CSS, components, or assets, resolve conflicts, and compare theme/variant",
     "- **Loaded symbols stay out of the decoration.** A subject's world does not license emblems tied to militarism, supremacy, or hate movements as motifs, badges, or ornament, such as the Rising Sun flag's rays, the Confede",
     "| `live` | Iterate | Visual variant mode: pick elements in the browser, iterate on alternatives | [reference/live.md](reference/live.md) |"
+   ]
+  },
+  {
+   "source": "impeccable",
+   "target": "browser-automation",
+   "count": 71,
+   "samples": [
+    "When the app cannot run, start with committed visual-regression goldens or screenshot fixtures; verify target and freshness against current tokens, CSS, components, or assets, resolve conflicts, and compare theme/variant",
+    "Test on real devices. DevTools emulation is a useful first pass but misses real touch, performance, and browser chrome.",
+    "- **Evidence**: Say what produced the evidence: an emulated viewport, synthesized touch input through a browser tool, which engine ran it (Chromium is not Safari), or a physical device. Screenshots and resized viewports "
    ]
   },
   {
@@ -1829,22 +1896,22 @@
   },
   {
    "source": "impeccable",
-   "target": "originality-signature",
-   "count": 87,
-   "samples": [
-    "- Use generic breakpoints blindly (use content-driven breakpoints)",
-    "The focal moment must come from this product and surface concept. A generic fade-and-rise, hover lift, parallax layer, or scroll reveal is not a thesis.",
-    "- Provide generic recommendations (be specific and actionable)"
-   ]
-  },
-  {
-   "source": "impeccable",
    "target": "anti-default-slop",
    "count": 194,
    "samples": [
     "- Use generic breakpoints blindly (use content-driven breakpoints)",
     "Don't chase device sizes; let content tell you where to break. Start narrow, stretch until design breaks, add breakpoint there. Three breakpoints usually suffice (640, 768, 1024px). Use `clamp()` for fluid values without",
     "**Screen size doesn't tell you input method.** A laptop with touchscreen, a tablet with keyboard. Use pointer and hover queries:"
+   ]
+  },
+  {
+   "source": "impeccable",
+   "target": "originality-signature",
+   "count": 87,
+   "samples": [
+    "- Use generic breakpoints blindly (use content-driven breakpoints)",
+    "The focal moment must come from this product and surface concept. A generic fade-and-rise, hover lift, parallax layer, or scroll reveal is not a thesis.",
+    "- Provide generic recommendations (be specific and actionable)"
    ]
   },
   {
@@ -1865,6 +1932,16 @@
     "Modern phones have notches, rounded corners, and home indicators. Use `env()`:",
     "- A bar down one side of a rounded box (a one-sided border, inset shadow or pseudo-element), any colour or state. Use a full border, a tint, or a leading icon or label.",
     "- Sparklines, progress rings, and soft-shadowed rounded rectangles standing in for content."
+   ]
+  },
+  {
+   "source": "impeccable",
+   "target": "gpu-budget",
+   "count": 3,
+   "samples": [
+    "- Browser picks the best file based on viewport width AND device pixel ratio",
+    "- **Find all instances**: Search for the patterns you extracted",
+    "**The request names a repeated component in plural** (\"the pricing cards\"): target the container that holds the set, so one scoped stylesheet restyles every instance."
    ]
   },
   {
@@ -1945,6 +2022,16 @@
     "- **Persuade + Experience:** motion may carry the voice. Prefer one rehearsed focal sequence to repeated section reveals.",
     "- **Operate + Read:** motion serves feedback, state, and continuity. Keep routine transitions fast and do not make users wait through page-load choreography.",
     "- **Focal moment:** the one sequence or interaction that deserves authorship, if any."
+   ]
+  },
+  {
+   "source": "impeccable",
+   "target": "glass-materials",
+   "count": 7,
+   "samples": [
+    "- **Focus and depth:** bounded blur, filter, backdrop, light, or shadow changes.",
+    "- **Motion:** one authored moment, not scattered effects and not one identical entrance on every section. Exponential ease-out from an already-visible default. Reach past transform and opacity: blur, backdrop-filter, cli",
+    "- **Component sub-tokens** are limited to 8 props: `backgroundColor`, `textColor`, `typography`, `rounded`, `padding`, `size`, `height`, `width`. Shadows, motion, focus rings, backdrop-filter: none of those fit. Carry th"
    ]
   },
   {
@@ -2039,22 +2126,22 @@
   },
   {
    "source": "emil",
-   "target": "ux-copy",
-   "count": 36,
-   "samples": [
-    "The eight audit categories, what to look for in each, and the exact target values to cite in findings and plans. Distilled from Emil Kowalski's design engineering philosophy ([emilkowal.ski](https://emilkowal.ski/)). Nev",
-    "Duplicate the tab list. Style the copy as the active state \u2014 different background, different text color. Clip the copy so only the active tab shows, and animate the clip on change:",
-    "Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove."
-   ]
-  },
-  {
-   "source": "emil",
    "target": "depth-shadow-border",
    "count": 266,
    "samples": [
     "The eight audit categories, what to look for in each, and the exact target values to cite in findings and plans. Distilled from Emil Kowalski's design engineering philosophy ([emilkowal.ski](https://emilkowal.ski/)). Nev",
     "Every animation must answer \"why does this animate?\" \u2014 spatial consistency, state indication, feedback, explanation, or preventing a jarring change. \"It looks cool\" on a frequently-seen element is not a purpose.",
     "- Entering or exiting \u2192 **`ease-out`** (starts fast, feels responsive)"
+   ]
+  },
+  {
+   "source": "emil",
+   "target": "ux-copy",
+   "count": 36,
+   "samples": [
+    "The eight audit categories, what to look for in each, and the exact target values to cite in findings and plans. Distilled from Emil Kowalski's design engineering philosophy ([emilkowal.ski](https://emilkowal.ski/)). Nev",
+    "Duplicate the tab list. Style the copy as the active state \u2014 different background, different text color. Clip the copy so only the active tab shows, and animate the clip on change:",
+    "Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove."
    ]
   },
   {
@@ -2139,22 +2226,22 @@
   },
   {
    "source": "emil",
-   "target": "library-choice",
-   "count": 98,
-   "samples": [
-    "Duration budgets \u2014 **UI animations stay under 300ms. Modals, drawers, sheets, and toasts are the documented exceptions** (modals and drawers up to 500ms; Sonner-style toasts use 400ms `ease`):",
-    "Hunt for: `ease-in` anywhere, bare `ease`/`linear` on entrances (Sonner-style toasts excepted), durations > 300ms on UI elements other than modals, drawers, sheets, and toasts, tooltip delay + animation on every tooltip ",
-    "- **Stack**: framework, motion libraries (Framer Motion / Motion, React Spring, GSAP, plain CSS, WAAPI), component libraries (Radix, Base UI, shadcn/ui)."
-   ]
-  },
-  {
-   "source": "emil",
    "target": "springs-gestures",
    "count": 265,
    "samples": [
     "Duration budgets \u2014 **UI animations stay under 300ms. Modals, drawers, sheets, and toasts are the documented exceptions** (modals and drawers up to 500ms; Sonner-style toasts use 400ms `ease`):",
     "Hunt for: `ease-in` anywhere, bare `ease`/`linear` on entrances (Sonner-style toasts excepted), durations > 300ms on UI elements other than modals, drawers, sheets, and toasts, tooltip delay + animation on every tooltip ",
     "CSS **transitions** retarget from the current state mid-animation; **keyframes** restart from zero. Anything triggered rapidly or reversible mid-motion (toasts stacking, toggles, drags, expand/collapse) must use transiti"
+   ]
+  },
+  {
+   "source": "emil",
+   "target": "library-choice",
+   "count": 98,
+   "samples": [
+    "Duration budgets \u2014 **UI animations stay under 300ms. Modals, drawers, sheets, and toasts are the documented exceptions** (modals and drawers up to 500ms; Sonner-style toasts use 400ms `ease`):",
+    "Hunt for: `ease-in` anywhere, bare `ease`/`linear` on entrances (Sonner-style toasts excepted), durations > 300ms on UI elements other than modals, drawers, sheets, and toasts, tooltip delay + animation on every tooltip ",
+    "- **Stack**: framework, motion libraries (Framer Motion / Motion, React Spring, GSAP, plain CSS, WAAPI), component libraries (Radix, Base UI, shadcn/ui)."
    ]
   },
   {
@@ -2189,12 +2276,12 @@
   },
   {
    "source": "emil",
-   "target": "animation-performance",
-   "count": 62,
+   "target": "type-scale",
+   "count": 31,
    "samples": [
     "- **Prefer `transform` and `opacity`; `clip-path` and measured height (accordions) are the documented exceptions.** `width`/`height`/`margin`/`padding`/`top`/`left` trigger layout + paint + composite.",
-    "- **`transition: all`** animates unintended properties off-GPU \u2014 always a finding.",
-    "- **Motion `x`/`y`/`scale` shorthands before `motion` 14.2 are not hardware-accelerated** \u2014 they run on the main thread and drop frames under load."
+    "Keep it short \u2014 this is one of the few animations that costs layout on every frame, so a long duration is expensive as well as sluggish. Measure the content height in JS (or use a headless primitive that supplies it) rat",
+    "| `\u00d3lafur Darri \u00d3lafsson` | Leading accented capital; uppercase/sort logic, initials `\u00d3\u00d3` |"
    ]
   },
   {
@@ -2209,12 +2296,12 @@
   },
   {
    "source": "emil",
-   "target": "type-scale",
-   "count": 31,
+   "target": "animation-performance",
+   "count": 62,
    "samples": [
     "- **Prefer `transform` and `opacity`; `clip-path` and measured height (accordions) are the documented exceptions.** `width`/`height`/`margin`/`padding`/`top`/`left` trigger layout + paint + composite.",
-    "Keep it short \u2014 this is one of the few animations that costs layout on every frame, so a long duration is expensive as well as sluggish. Measure the content height in JS (or use a headless primitive that supplies it) rat",
-    "| `\u00d3lafur Darri \u00d3lafsson` | Leading accented capital; uppercase/sort logic, initials `\u00d3\u00d3` |"
+    "- **`transition: all`** animates unintended properties off-GPU \u2014 always a finding.",
+    "- **Motion `x`/`y`/`scale` shorthands before `motion` 14.2 are not hardware-accelerated** \u2014 they run on the main thread and drop frames under load."
    ]
   },
   {
@@ -2229,22 +2316,22 @@
   },
   {
    "source": "emil",
-   "target": "accessibility",
-   "count": 92,
-   "samples": [
-    "- **Don't drive child transforms via a CSS variable on the parent** \u2014 it recalcs styles for all children. Set `transform` directly on the element.",
-    "## 6. Accessibility",
-    "6. Accessibility"
-   ]
-  },
-  {
-   "source": "emil",
    "target": "forms",
    "count": 79,
    "samples": [
     "- **Don't drive child transforms via a CSS variable on the parent** \u2014 it recalcs styles for all children. Set `transform` directly on the element.",
     "Hunt for: `transition: all`, animated layout properties, Motion shorthand props on busy pages (on versions before 14.2), layout animations on busy pages, `setProperty('--x', \u2026)` driving child transforms, rAF loops doing ",
     "- **`/mobile-native`** if it runs on a phone as a web app: sticky hover, the 100vh bug, inputs that zoom, safe areas."
+   ]
+  },
+  {
+   "source": "emil",
+   "target": "accessibility",
+   "count": 92,
+   "samples": [
+    "- **Don't drive child transforms via a CSS variable on the parent** \u2014 it recalcs styles for all children. Set `transform` directly on the element.",
+    "## 6. Accessibility",
+    "6. Accessibility"
    ]
   },
   {
@@ -2429,6 +2516,16 @@
   },
   {
    "source": "emil",
+   "target": "glass-materials",
+   "count": 6,
+   "samples": [
+    "Animate the backdrop's opacity alongside it so they read as one surface.",
+    "Apple uses translucent materials as a floating functional layer that brings structure without stealing focus. On the web, approximate with `backdrop-filter`.",
+    "- **Build nav/toolbars/sheets as translucent layers** (`backdrop-filter: blur()` + a semi-transparent background) with content scrolling underneath \u2014 not opaque bars that consume a fixed strip."
+   ]
+  },
+  {
+   "source": "emil",
    "target": "color-tokens-oklch",
    "count": 5,
    "samples": [
@@ -2527,6 +2624,16 @@
    ]
   },
   {
+   "source": "emil",
+   "target": "gpu-budget",
+   "count": 4,
+   "samples": [
+    "| Instance | \"The pricing card gets a shadow, not a border\" | Too narrow: it only protects this card |",
+    "1. **Don't share it.** Move the shared object into a local so each concurrent job gets its own instance. (This is the fix for the overwhelming majority of real errors.)",
+    "- **`@Test` on any function** \u2014 global, static, or instance; `async`, `throws`, and global-actor-isolated all work."
+   ]
+  },
+  {
    "source": "uiux",
    "target": "touch-mobile",
    "count": 47,
@@ -2534,46 +2641,6 @@
     "description: \"UI/UX design intelligence for web, mobile, and desktop.",
     "| 2 | Touch & Interaction | CRITICAL | `ux` | Min size 44\u00d744px, 8px+ spacing, Loading feedback | Reliance on hover only, Instant state changes (0ms) |",
     "| 5 | Layout & Responsive | HIGH | `ux` | Mobile-first breakpoints, Viewport meta, No horizontal scroll | Horizontal scroll, Fixed px container widths, Disable zoom |"
-   ]
-  },
-  {
-   "source": "uiux",
-   "target": "accessibility",
-   "count": 75,
-   "samples": [
-    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
-    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
-    "| 1 | Accessibility | CRITICAL | `ux` | Contrast 4.5:1, Alt text, Keyboard nav, Aria-labels | Removing focus rings, Icon-only buttons without labels |"
-   ]
-  },
-  {
-   "source": "uiux",
-   "target": "layout-composition",
-   "count": 29,
-   "samples": [
-    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
-    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
-    "| 3 | Performance | HIGH | `ux` | WebP/AVIF, Lazy loading, Reserve space (CLS &lt; 0.1) | Layout thrashing, Cumulative Layout Shift |"
-   ]
-  },
-  {
-   "source": "uiux",
-   "target": "responsive",
-   "count": 16,
-   "samples": [
-    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
-    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
-    "| 5 | Layout & Responsive | HIGH | `ux` | Mobile-first breakpoints, Viewport meta, No horizontal scroll | Horizontal scroll, Fixed px container widths, Disable zoom |"
-   ]
-  },
-  {
-   "source": "uiux",
-   "target": "components-primitives",
-   "count": 19,
-   "samples": [
-    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
-    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
-    "| 6 | Typography & Color | MEDIUM | `typography`, `color` | Base 16px, Line-height 1.5, Semantic color tokens | Text &lt; 12px body, Gray-on-gray, Raw hex in components |"
    ]
   },
   {
@@ -2588,6 +2655,26 @@
   },
   {
    "source": "uiux",
+   "target": "accessibility",
+   "count": 75,
+   "samples": [
+    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
+    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
+    "| 1 | Accessibility | CRITICAL | `ux` | Contrast 4.5:1, Alt text, Keyboard nav, Aria-labels | Removing focus rings, Icon-only buttons without labels |"
+   ]
+  },
+  {
+   "source": "uiux",
+   "target": "responsive",
+   "count": 16,
+   "samples": [
+    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
+    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
+    "| 5 | Layout & Responsive | HIGH | `ux` | Mobile-first breakpoints, Viewport meta, No horizontal scroll | Horizontal scroll, Fixed px container widths, Disable zoom |"
+   ]
+  },
+  {
+   "source": "uiux",
    "target": "data-viz",
    "count": 37,
    "samples": [
@@ -2598,22 +2685,32 @@
   },
   {
    "source": "uiux",
+   "target": "layout-composition",
+   "count": 29,
+   "samples": [
+    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
+    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
+    "| 3 | Performance | HIGH | `ux` | WebP/AVIF, Lazy loading, Reserve space (CLS &lt; 0.1) | Layout thrashing, Cumulative Layout Shift |"
+   ]
+  },
+  {
+   "source": "uiux",
+   "target": "components-primitives",
+   "count": 19,
+   "samples": [
+    "This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specif",
+    "Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typograph",
+    "| 6 | Typography & Color | MEDIUM | `typography`, `color` | Base 16px, Line-height 1.5, Semantic color tokens | Text &lt; 12px body, Gray-on-gray, Raw hex in components |"
+   ]
+  },
+  {
+   "source": "uiux",
    "target": "color-strategy",
    "count": 9,
    "samples": [
     "Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.\"",
     "Searchable local UI/UX guidance: 80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines, 105 curated icons, 20 GSAP presets, 25 chart types, and 23 techno",
     "| Color palettes | `color` | `\"entertainment vibrant\" --domain color` |"
-   ]
-  },
-  {
-   "source": "uiux",
-   "target": "library-choice",
-   "count": 5,
-   "samples": [
-    "Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.\"",
-    "Searchable local UI/UX guidance: 80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines, 105 curated icons, 20 GSAP presets, 25 chart types, and 23 techno",
-    "| 7 | Animation | MEDIUM | `ux`, `gsap` | Context-aware timing, Motion conveys meaning, Spatial continuity | One duration for every transition, Animating width/height, No reduced-motion |"
    ]
   },
   {
@@ -2634,6 +2731,16 @@
     "Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.\"",
     "Searchable local UI/UX guidance: 80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines, 105 curated icons, 20 GSAP presets, 25 chart types, and 23 techno",
     "| 1 | Accessibility | CRITICAL | `ux` | Contrast 4.5:1, Alt text, Keyboard nav, Aria-labels | Removing focus rings, Icon-only buttons without labels |"
+   ]
+  },
+  {
+   "source": "uiux",
+   "target": "library-choice",
+   "count": 5,
+   "samples": [
+    "Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.\"",
+    "Searchable local UI/UX guidance: 80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines, 105 curated icons, 20 GSAP presets, 25 chart types, and 23 techno",
+    "| 7 | Animation | MEDIUM | `ux`, `gsap` | Context-aware timing, Motion conveys meaning, Spatial continuity | One duration for every transition, Animating width/height, No reduced-motion |"
    ]
   },
   {
@@ -2678,22 +2785,22 @@
   },
   {
    "source": "uiux",
-   "target": "forms",
-   "count": 54,
-   "samples": [
-    "| 1 | Accessibility | CRITICAL | `ux` | Contrast 4.5:1, Alt text, Keyboard nav, Aria-labels | Removing focus rings, Icon-only buttons without labels |",
-    "| 8 | Forms & Feedback | MEDIUM | `ux` | Visible labels, Error near field, Helper text, Progressive disclosure | Placeholder-only label, Errors only at top, Overwhelm upfront |",
-    "If that retry fails, state that no verified match was found and label any general guidance as a fallback."
-   ]
-  },
-  {
-   "source": "uiux",
    "target": "keyboard-focus",
    "count": 16,
    "samples": [
     "| 1 | Accessibility | CRITICAL | `ux` | Contrast 4.5:1, Alt text, Keyboard nav, Aria-labels | Removing focus rings, Icon-only buttons without labels |",
     "- Keep one dominant intent and 2\u20135 meaningful terms per query: `\"keyboard focus modal\"`, not a full audit checklist",
     "- [ ] Ran only searches relevant to the interface, such as `\"keyboard focus modal\" --domain ux` for modal keyboard behavior"
+   ]
+  },
+  {
+   "source": "uiux",
+   "target": "forms",
+   "count": 54,
+   "samples": [
+    "| 1 | Accessibility | CRITICAL | `ux` | Contrast 4.5:1, Alt text, Keyboard nav, Aria-labels | Removing focus rings, Icon-only buttons without labels |",
+    "| 8 | Forms & Feedback | MEDIUM | `ux` | Visible labels, Error near field, Helper text, Progressive disclosure | Placeholder-only label, Errors only at top, Overwhelm upfront |",
+    "If that retry fails, state that no verified match was found and label any general guidance as a fallback."
    ]
   },
   {
@@ -2728,16 +2835,6 @@
   },
   {
    "source": "uiux",
-   "target": "reduced-motion",
-   "count": 6,
-   "samples": [
-    "| 7 | Animation | MEDIUM | `ux`, `gsap` | Context-aware timing, Motion conveys meaning, Spatial continuity | One duration for every transition, Animating width/height, No reduced-motion |",
-    "- [ ] Verified behavior with **reduced-motion** enabled and **Dynamic Type**/largest system text size",
-    "- `reduced-motion` - Respect prefers-reduced-motion; reduce/disable animations when requested (Apple Reduced Motion API, MD)"
-   ]
-  },
-  {
-   "source": "uiux",
    "target": "easing-duration",
    "count": 12,
    "samples": [
@@ -2748,12 +2845,12 @@
   },
   {
    "source": "uiux",
-   "target": "surface-mode",
-   "count": 22,
+   "target": "reduced-motion",
+   "count": 6,
    "samples": [
-    "For the full rule list per category (all 141 UX guidelines with rationale), read `references/quick-reference.md`. For app-specific polish rules (icons, touch feedback, dark mode contrast, safe areas) and the canonical pr",
-    "Choose the smallest search mode that fits the request:",
-    "- **Product type**: SaaS, e-commerce, portfolio, dashboard, entertainment, tool, productivity, or hybrid"
+    "| 7 | Animation | MEDIUM | `ux`, `gsap` | Context-aware timing, Motion conveys meaning, Spatial continuity | One duration for every transition, Animating width/height, No reduced-motion |",
+    "- [ ] Verified behavior with **reduced-motion** enabled and **Dynamic Type**/largest system text size",
+    "- `reduced-motion` - Respect prefers-reduced-motion; reduce/disable animations when requested (Apple Reduced Motion API, MD)"
    ]
   },
   {
@@ -2764,6 +2861,16 @@
     "For the full rule list per category (all 141 UX guidelines with rationale), read `references/quick-reference.md`. For app-specific polish rules (icons, touch feedback, dark mode contrast, safe areas) and the canonical pr",
     "- **Style keywords**: playful, vibrant, minimal, dark mode, content-first, immersive, etc.",
     "| Dark mode contrast issues | `references/quick-reference.md` \u00a76: `color-dark-mode` + `color-accessible-pairs` |"
+   ]
+  },
+  {
+   "source": "uiux",
+   "target": "surface-mode",
+   "count": 22,
+   "samples": [
+    "For the full rule list per category (all 141 UX guidelines with rationale), read `references/quick-reference.md`. For app-specific polish rules (icons, touch feedback, dark mode contrast, safe areas) and the canonical pr",
+    "Choose the smallest search mode that fits the request:",
+    "- **Product type**: SaaS, e-commerce, portfolio, dashboard, entertainment, tool, productivity, or hybrid"
    ]
   },
   {
@@ -2798,21 +2905,21 @@
   },
   {
    "source": "uiux",
-   "target": "originality-signature",
-   "count": 2,
-   "samples": [
-    "Do not accept a generic accessibility result for a specific interaction or WCAG criterion.",
-    "| **Semantic native controls** | Prefer native interactive primitives (`Button`, `Pressable`, platform equivalents) with proper accessibility roles | Generic containers used as primary controls without semantics |"
-   ]
-  },
-  {
-   "source": "uiux",
    "target": "anti-default-slop",
    "count": 8,
    "samples": [
     "Do not accept a generic accessibility result for a specific interaction or WCAG criterion.",
     "**Never assume a stack** \u2014 a hardcoded default silently misroutes every recommendation.",
     "| `--density` | Spacious (24-96px spacing scale) | Standard (16-64px, current default) | Dense/dashboard (8-32px spacing scale) |"
+   ]
+  },
+  {
+   "source": "uiux",
+   "target": "originality-signature",
+   "count": 2,
+   "samples": [
+    "Do not accept a generic accessibility result for a specific interaction or WCAG criterion.",
+    "| **Semantic native controls** | Prefer native interactive primitives (`Button`, `Pressable`, platform equivalents) with proper accessibility roles | Generic containers used as primary controls without semantics |"
    ]
   },
   {
@@ -2956,22 +3063,22 @@
   },
   {
    "source": "vercel",
-   "target": "accessibility",
-   "count": 11,
-   "samples": [
-    "description: Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
-    "### Accessibility",
-    "- Icon-only buttons need `aria-label`"
-   ]
-  },
-  {
-   "source": "vercel",
    "target": "critique-review",
    "count": 8,
    "samples": [
     "description: Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
     "Review files for compliance with Web Interface Guidelines.",
     "The rules are bundled with this skill in the [references/command.md](references/command.md) file. Read that file before each review. Do not fetch rules from the network."
+   ]
+  },
+  {
+   "source": "vercel",
+   "target": "accessibility",
+   "count": 11,
+   "samples": [
+    "description: Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+    "### Accessibility",
+    "- Icon-only buttons need `aria-label`"
    ]
   },
   {
@@ -2985,12 +3092,11 @@
   },
   {
    "source": "vercel",
-   "target": "visual-verification",
-   "count": 5,
+   "target": "browser-automation",
+   "count": 2,
    "samples": [
     "The snapshot is pinned to a specific upstream commit:",
-    "To update the snapshot to a newer upstream version:",
-    "- Handle empty states\u2014don't render broken UI for empty strings/arrays"
+    "To update the snapshot to a newer upstream version:"
    ]
   },
   {
@@ -3005,11 +3111,12 @@
   },
   {
    "source": "vercel",
-   "target": "browser-automation",
-   "count": 2,
+   "target": "visual-verification",
+   "count": 5,
    "samples": [
     "The snapshot is pinned to a specific upstream commit:",
-    "To update the snapshot to a newer upstream version:"
+    "To update the snapshot to a newer upstream version:",
+    "- Handle empty states\u2014don't render broken UI for empty strings/arrays"
    ]
   },
   {
@@ -3024,22 +3131,22 @@
   },
   {
    "source": "vercel",
-   "target": "icons",
-   "count": 3,
-   "samples": [
-    "- Icon-only buttons need `aria-label`",
-    "- Decorative icons need `aria-hidden=\"true\"`",
-    "- Icon buttons without `aria-label`"
-   ]
-  },
-  {
-   "source": "vercel",
    "target": "forms",
    "count": 21,
    "samples": [
     "- Icon-only buttons need `aria-label`",
     "- Form controls need `<label>` or `aria-label`",
     "- Async updates (toasts, validation) need `aria-live=\"polite\"`"
+   ]
+  },
+  {
+   "source": "vercel",
+   "target": "icons",
+   "count": 3,
+   "samples": [
+    "- Icon-only buttons need `aria-label`",
+    "- Decorative icons need `aria-hidden=\"true\"`",
+    "- Icon buttons without `aria-label`"
    ]
   },
   {
@@ -3163,20 +3270,20 @@
   },
   {
    "source": "vercel",
-   "target": "surface-mode",
-   "count": 2,
-   "samples": [
-    "### Dark Mode & Theming",
-    "- Native `<select>`: explicit `background-color` and `color` (Windows dark mode)"
-   ]
-  },
-  {
-   "source": "vercel",
    "target": "dark-mode",
    "count": 3,
    "samples": [
     "### Dark Mode & Theming",
     "- `color-scheme: dark` on `<html>` for dark themes (fixes scrollbar, inputs)",
+    "- Native `<select>`: explicit `background-color` and `color` (Windows dark mode)"
+   ]
+  },
+  {
+   "source": "vercel",
+   "target": "surface-mode",
+   "count": 2,
+   "samples": [
+    "### Dark Mode & Theming",
     "- Native `<select>`: explicit `background-color` and `color` (Windows dark mode)"
    ]
   },
@@ -3202,8 +3309,8 @@
   },
   {
    "source": "playwright",
-   "target": "visual-verification",
-   "count": 126,
+   "target": "browser-automation",
+   "count": 129,
    "samples": [
     "name: playwright-cli",
     "description: Automate browser interactions, test web pages and work with Playwright tests.",
@@ -3212,8 +3319,8 @@
   },
   {
    "source": "playwright",
-   "target": "browser-automation",
-   "count": 129,
+   "target": "visual-verification",
+   "count": 126,
    "samples": [
     "name: playwright-cli",
     "description: Automate browser interactions, test web pages and work with Playwright tests.",
@@ -3321,6 +3428,16 @@
   },
   {
    "source": "playwright",
+   "target": "gpu-budget",
+   "count": 6,
+   "samples": [
+    "Connect to all tabs of a running Chrome or Edge. The browser must have remote debugging enabled \u2014 navigate to `chrome://inspect/#remote-debugging` in the target browser and check \"Allow remote debugging for this browser ",
+    "This requires the gallery to reuse its root/instance (`references/gallery-spec.md`); state survives as long as the story stays the same.",
+    "instance rather than recreating it, the framework reconciles and component-internal state is"
+   ]
+  },
+  {
+   "source": "playwright",
    "target": "domain-exploration",
    "count": 3,
    "samples": [
@@ -3351,21 +3468,21 @@
   },
   {
    "source": "playwright",
-   "target": "worst-case-data",
-   "count": 2,
-   "samples": [
-    "- Edge cases: empty states, validation errors, very long input, boundary values.",
-    "- Cover happy path, edge cases, validation, negative flows, persistence."
-   ]
-  },
-  {
-   "source": "playwright",
    "target": "states",
    "count": 6,
    "samples": [
     "- Edge cases: empty states, validation errors, very long input, boundary values.",
     "| **Actions** | Clicks, fills, hovers, keyboard input, navigations |",
     "Videos are limited to 10 MB on free plans and 100 MB on paid plans, so keep the script focused, record at a modest size such as 1280x800 and drop chapters that do not add to the story."
+   ]
+  },
+  {
+   "source": "playwright",
+   "target": "worst-case-data",
+   "count": 2,
+   "samples": [
+    "- Edge cases: empty states, validation errors, very long input, boundary values.",
+    "- Cover happy path, edge cases, validation, negative flows, persistence."
    ]
   },
   {
@@ -3497,16 +3614,6 @@
   },
   {
    "source": "hallmark",
-   "target": "images-photos",
-   "count": 640,
-   "samples": [
-    "5. Image-bearing grid tracks use `minmax(0, 1fr)`; display heads carry `overflow-wrap: break-word; min-width: 0`. (50)",
-    "16. If Node is available, run `node <skill-dir>/scripts/sloplint.mjs <output> --render` before handing back. Fix every `FAIL`; fix or waive every `REFLEX`.",
-    "4. Load the layout, imagery, craft, genre and theme files and `gates.md` \u00a7 1 to \u00a7 4."
-   ]
-  },
-  {
-   "source": "hallmark",
    "target": "depth-shadow-border",
    "count": 384,
    "samples": [
@@ -3517,12 +3624,12 @@
   },
   {
    "source": "hallmark",
-   "target": "keyboard-focus",
-   "count": 55,
+   "target": "images-photos",
+   "count": 640,
    "samples": [
-    "6. Every interactive element has `:focus-visible`, appearing instantly. (26a, 15)",
-    "- **The accent is a signal, not a fill:** under 5% of any viewport under the default Restrained posture (23): an active nav item, a focus ring, a link underline on hover, the primary control, the one series a chart argue",
-    "- **Contrast:** body 4.5:1 (target 7:1) or APCA Lc 60; large text, icons, focus rings and field edges 3:1 or Lc 45 (40). Every rule that paints a dark surface swaps its text colour in the same rule (41); grey text never "
+    "5. Image-bearing grid tracks use `minmax(0, 1fr)`; display heads carry `overflow-wrap: break-word; min-width: 0`. (50)",
+    "16. If Node is available, run `node <skill-dir>/scripts/sloplint.mjs <output> --render` before handing back. Fix every `FAIL`; fix or waive every `REFLEX`.",
+    "4. Load the layout, imagery, craft, genre and theme files and `gates.md` \u00a7 1 to \u00a7 4."
    ]
   },
   {
@@ -3533,6 +3640,16 @@
     "6. Every interactive element has `:focus-visible`, appearing instantly. (26a, 15)",
     "Only when needed, in `references/`: one macrostructure file \u00b7 `microinteractions.md` for stateful UI \u00b7 `interaction-and-states.md` for forms \u00b7 `responsive.md` for an unusual layout \u00b7 `texture.md` when the theme names tex",
     "`gates.md` \u00a7 5 waits for Step 7, \u00a7 6 for the reviews; loading more is the largest avoidable cost."
+   ]
+  },
+  {
+   "source": "hallmark",
+   "target": "keyboard-focus",
+   "count": 55,
+   "samples": [
+    "6. Every interactive element has `:focus-visible`, appearing instantly. (26a, 15)",
+    "- **The accent is a signal, not a fill:** under 5% of any viewport under the default Restrained posture (23): an active nav item, a focus ring, a link underline on hover, the primary control, the one series a chart argue",
+    "- **Contrast:** body 4.5:1 (target 7:1) or APCA Lc 60; large text, icons, focus rings and field edges 3:1 or Lc 45 (40). Every rule that paints a dark surface swaps its text colour in the same rule (41); grey text never "
    ]
   },
   {
@@ -3647,16 +3764,6 @@
   },
   {
    "source": "hallmark",
-   "target": "react-performance",
-   "count": 13,
-   "samples": [
-    "Signals, in order: `design.md` or `DESIGN.md` at the root (a locked system: it overrides everything below, and pages share it); `.hallmark/brand-spec.md` or a prompt naming a real brand (run [`references/brand-truth.md`]",
-    "# Brand truth: never theme a real brand from memory",
-    "Loaded when the prompt names a real company or brand to build for (\"a page for Stripe's docs team\", \"our site, we're Arc\", a company URL as the subject). It is narrow: capture the brand's actual colour and type facts bef"
-   ]
-  },
-  {
-   "source": "hallmark",
    "target": "color-strategy",
    "count": 281,
    "samples": [
@@ -3677,12 +3784,12 @@
   },
   {
    "source": "hallmark",
-   "target": "one-section-per-screen",
-   "count": 87,
+   "target": "react-performance",
+   "count": 13,
    "samples": [
-    "Screenshots or a screen recording (or point me at the app, its URL or its folder and I will run it and take them), your photos, real numbers (customers, uptime, prices), a quote with the name of who said it, logos you ma",
-    "2. **The user asked for custom** (\"custom\", \"derive it\", \"bespoke\", \"no theme\", \"a world of its own\") \u2192 [`references/direction.md`](references/direction.md): the design is yours. It replaces the draw, the shapes, `layout",
-    "- **Start from the scaffold.** `node <skill-dir>/scripts/theme.mjs scaffold <slug>` (with the deal's `--dealt`; `--custom` on a custom run) writes `tokens.css` (the theme's tokens and the shared scale) and `base.css` (wh"
+    "Signals, in order: `design.md` or `DESIGN.md` at the root (a locked system: it overrides everything below, and pages share it); `.hallmark/brand-spec.md` or a prompt naming a real brand (run [`references/brand-truth.md`]",
+    "# Brand truth: never theme a real brand from memory",
+    "Loaded when the prompt names a real company or brand to build for (\"a page for Stripe's docs team\", \"our site, we're Arc\", a company URL as the subject). It is narrow: capture the brand's actual colour and type facts bef"
    ]
   },
   {
@@ -3697,12 +3804,12 @@
   },
   {
    "source": "hallmark",
-   "target": "library-choice",
-   "count": 35,
+   "target": "one-section-per-screen",
+   "count": 87,
    "samples": [
-    "Paste them or give paths; without photos I place stand-ins from Hallmark's photo library that your own replace later, and I never invent a number, a quote or a logo.",
-    "**Material first.** The inventory, one line: *real* (every concrete thing the prompt and the project supply: name, claim, numbers, places, dates, images), *pictures* (what the page shows and where each comes from: the us",
-    "The page shows the real thing: the user's pictures, screenshots of the real product taken with `scripts/capture.mjs` whenever it can be reached, the product built at full fidelity only when it cannot, or library photogra"
+    "Screenshots or a screen recording (or point me at the app, its URL or its folder and I will run it and take them), your photos, real numbers (customers, uptime, prices), a quote with the name of who said it, logos you ma",
+    "2. **The user asked for custom** (\"custom\", \"derive it\", \"bespoke\", \"no theme\", \"a world of its own\") \u2192 [`references/direction.md`](references/direction.md): the design is yours. It replaces the draw, the shapes, `layout",
+    "- **Start from the scaffold.** `node <skill-dir>/scripts/theme.mjs scaffold <slug>` (with the deal's `--dealt`; `--custom` on a custom run) writes `tokens.css` (the theme's tokens and the shared scale) and `base.css` (wh"
    ]
   },
   {
@@ -3713,6 +3820,16 @@
     "Paste them or give paths; without photos I place stand-ins from Hallmark's photo library that your own replace later, and I never invent a number, a quote or a logo.",
     "Skipped fields are opt-outs: infer them, state the inferences in one line at the top of the reply, stamp them; no follow-up questions. Facts are never inferred: a number, a quote or a logo not given is absent; a picture ",
     "**Signature.** The one thing a visitor would remember: the prompt's strongest real thing shown at its best (the photograph that is the place, the product doing its one job, a price set huge because it is the offer, a con"
+   ]
+  },
+  {
+   "source": "hallmark",
+   "target": "library-choice",
+   "count": 35,
+   "samples": [
+    "Paste them or give paths; without photos I place stand-ins from Hallmark's photo library that your own replace later, and I never invent a number, a quote or a logo.",
+    "**Material first.** The inventory, one line: *real* (every concrete thing the prompt and the project supply: name, claim, numbers, places, dates, images), *pictures* (what the page shows and where each comes from: the us",
+    "The page shows the real thing: the user's pictures, screenshots of the real product taken with `scripts/capture.mjs` whenever it can be reached, the product built at full fidelity only when it cannot, or library photogra"
    ]
   },
   {
@@ -3777,22 +3894,22 @@
   },
   {
    "source": "hallmark",
-   "target": "domain-exploration",
-   "count": 24,
-   "samples": [
-    "**Signature.** The one thing a visitor would remember: the prompt's strongest real thing shown at its best (the photograph that is the place, the product doing its one job, a price set huge because it is the offer, a con",
-    "A number drawn as marks is a device, not a signature (82).",
-    "- **Log.** `node <skill-dir>/scripts/theme.mjs log --entry '<json>'` puts the build atop `.hallmark/log.json` with the fields rotation reads (`shape`, `theme`, `axes`, `hero`, `nav`, `footer`, `imagery`, `photos`, `entry"
-   ]
-  },
-  {
-   "source": "hallmark",
    "target": "data-viz",
    "count": 427,
    "samples": [
     "**Signature.** The one thing a visitor would remember: the prompt's strongest real thing shown at its best (the photograph that is the place, the product doing its one job, a price set huge because it is the offer, a con",
     "It deals three themes that fit the prompt and clear the log. Look at the three pictures, pick the one whose material can carry the prompt (motion, photographs, code), say which and why, and load only `references/themes/<",
     "From the theme take its palette balance, type voice, surfaces and its Range (the sections it makes without a photograph), never its layout \u00b7 [`references/gates.md`](references/gates.md) \u00a7 1 to \u00a7 4."
+   ]
+  },
+  {
+   "source": "hallmark",
+   "target": "domain-exploration",
+   "count": 24,
+   "samples": [
+    "**Signature.** The one thing a visitor would remember: the prompt's strongest real thing shown at its best (the photograph that is the place, the product doing its one job, a price set huge because it is the offer, a con",
+    "A number drawn as marks is a device, not a signature (82).",
+    "- **Log.** `node <skill-dir>/scripts/theme.mjs log --entry '<json>'` puts the build atop `.hallmark/log.json` with the fields rotation reads (`shape`, `theme`, `axes`, `hero`, `nav`, `footer`, `imagery`, `photos`, `entry"
    ]
   },
   {
@@ -3807,22 +3924,22 @@
   },
   {
    "source": "hallmark",
-   "target": "component-gallery",
-   "count": 19,
-   "samples": [
-    "Only when needed, in `references/`: one macrostructure file \u00b7 `microinteractions.md` for stateful UI \u00b7 `interaction-and-states.md` for forms \u00b7 `responsive.md` for an unusual layout \u00b7 `texture.md` when the theme names tex",
-    "- **The subhead** says what it is, for whom and the one difference, in twelve words or fewer. **Section heads** say what the visitor will see or get (*Three loaves a morning*), never a category label (*Features*, *Our st",
-    "Read only the headings and the hero: if they tell the story, the rest is the right length."
-   ]
-  },
-  {
-   "source": "hallmark",
    "target": "responsive",
    "count": 57,
    "samples": [
     "Only when needed, in `references/`: one macrostructure file \u00b7 `microinteractions.md` for stateful UI \u00b7 `interaction-and-states.md` for forms \u00b7 `responsive.md` for an unusual layout \u00b7 `texture.md` when the theme names tex",
     "| the first viewport only, at the surface's own dimensions | a full page; comping below the fold buys nothing and costs a call per region |",
     "Carry, in this order: the **first viewport** as you planned it (what sits where, how large), the **idea** in a few plain words, the **ground and accent** as plain colour words, the **display class** (not the face name; n"
+   ]
+  },
+  {
+   "source": "hallmark",
+   "target": "component-gallery",
+   "count": 19,
+   "samples": [
+    "Only when needed, in `references/`: one macrostructure file \u00b7 `microinteractions.md` for stateful UI \u00b7 `interaction-and-states.md` for forms \u00b7 `responsive.md` for an unusual layout \u00b7 `texture.md` when the theme names tex",
+    "- **The subhead** says what it is, for whom and the one difference, in twelve words or fewer. **Section heads** say what the visitor will see or get (*Three loaves a morning*), never a category label (*Features*, *Our st",
+    "Read only the headings and the hero: if they tell the story, the rest is the right length."
    ]
   },
   {
@@ -3897,6 +4014,16 @@
   },
   {
    "source": "hallmark",
+   "target": "glass-materials",
+   "count": 12,
+   "samples": [
+    "**The comp does not get a vote on the Floor.** An image generator will hand you eyebrows, a violet-to-cyan gradient, glassmorphism, and a fake browser window, because nothing in it has read the gates. Same rule as an arc",
+    "- A native `<dialog>` opened with `showModal()`: focus trap, Escape and `::backdrop` for free.",
+    "- `inert` on the page behind; close on Escape, backdrop click and a visible close control; first focus to the first interactive element."
+   ]
+  },
+  {
+   "source": "hallmark",
    "target": "hierarchy-focal",
    "count": 18,
    "samples": [
@@ -3967,36 +4094,6 @@
   },
   {
    "source": "unslop",
-   "target": "ux-copy",
-   "count": 30,
-   "samples": [
-    "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
-    "unslop was created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the Unslopping series on X. It is licensed under CC BY 4.0, so keep this credit in any copy or adaptation.",
-    "Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The fea"
-   ]
-  },
-  {
-   "source": "unslop",
-   "target": "layout-composition",
-   "count": 39,
-   "samples": [
-    "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
-    "- **Text on calm space.** The headline sits on a part of the image or layout that was left empty for it, short and specific, with one primary and one secondary action and nothing stacked under them.",
-    "- **Light slop**, a screen that is mostly designed with a few signs left. Polish mode. Fix only what the audit found, take the direction from the existing brand instead of inventing a new one, and keep the palette, type,"
-   ]
-  },
-  {
-   "source": "unslop",
-   "target": "images-photos",
-   "count": 53,
-   "samples": [
-    "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
-    "Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The fea",
-    "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one "
-   ]
-  },
-  {
-   "source": "unslop",
    "target": "icons",
    "count": 27,
    "samples": [
@@ -4013,6 +4110,36 @@
     "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
     "Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New \u2728\" badges, glos",
     "Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The fea"
+   ]
+  },
+  {
+   "source": "unslop",
+   "target": "images-photos",
+   "count": 53,
+   "samples": [
+    "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
+    "Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The fea",
+    "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one "
+   ]
+  },
+  {
+   "source": "unslop",
+   "target": "ux-copy",
+   "count": 30,
+   "samples": [
+    "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
+    "unslop was created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the Unslopping series on X. It is licensed under CC BY 4.0, so keep this credit in any copy or adaptation.",
+    "Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The fea"
+   ]
+  },
+  {
+   "source": "unslop",
+   "target": "layout-composition",
+   "count": 39,
+   "samples": [
+    "Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available.",
+    "- **Text on calm space.** The headline sits on a part of the image or layout that was left empty for it, short and specific, with one primary and one secondary action and nothing stacked under them.",
+    "- **Light slop**, a screen that is mostly designed with a few signs left. Polish mode. Fix only what the audit found, take the direction from the existing brand instead of inventing a new one, and keep the palette, type,"
    ]
   },
   {
@@ -4067,12 +4194,12 @@
   },
   {
    "source": "unslop",
-   "target": "visual-verification",
-   "count": 27,
+   "target": "dealt-moments",
+   "count": 16,
    "samples": [
     "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one ",
-    "- **One bright element.** Each screen has one polished thing that carries the color and the craft, a rendered object, a painted scene or a rich chart. Everything around it is quiet, so it reads instantly.",
-    "1. **Look at the screen.** Find the files that render it. If you can run the app or open the file in a browser and take a screenshot, do it, so you judge what people see and not only the code."
+    "- **Light slop**, a screen that is mostly designed with a few signs left. Polish mode. Fix only what the audit found, take the direction from the existing brand instead of inventing a new one, and keep the palette, type,",
+    "- **Moments.** One or two places where the screen gets rich color, material and detail, chosen from what the product shows. A rendered card or device inside the preview, a chart whose colors each mean a series, an object"
    ]
   },
   {
@@ -4087,12 +4214,22 @@
   },
   {
    "source": "unslop",
-   "target": "dealt-moments",
-   "count": 16,
+   "target": "data-viz",
+   "count": 32,
    "samples": [
     "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one ",
-    "- **Light slop**, a screen that is mostly designed with a few signs left. Polish mode. Fix only what the audit found, take the direction from the existing brand instead of inventing a new one, and keep the palette, type,",
+    "- **One bright element.** Each screen has one polished thing that carries the color and the craft, a rendered object, a painted scene or a rich chart. Everything around it is quiet, so it reads instantly.",
     "- **Moments.** One or two places where the screen gets rich color, material and detail, chosen from what the product shows. A rendered card or device inside the preview, a chart whose colors each mean a series, an object"
+   ]
+  },
+  {
+   "source": "unslop",
+   "target": "visual-verification",
+   "count": 27,
+   "samples": [
+    "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one ",
+    "- **One bright element.** Each screen has one polished thing that carries the color and the craft, a rendered object, a painted scene or a rich chart. Everything around it is quiet, so it reads instantly.",
+    "1. **Look at the screen.** Find the files that render it. If you can run the app or open the file in a browser and take a screenshot, do it, so you judge what people see and not only the code."
    ]
   },
   {
@@ -4103,16 +4240,6 @@
     "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one ",
     "- **Real product, real material.** Previews look like the real app with plausible data, and objects look like real things with weight, light and shadow.",
     "- **World.** The place or material the product naturally belongs to. A note app lives near paper and ink, a monitoring tool near instruments and night shifts, a travel app near maps and window light. This world sets the "
-   ]
-  },
-  {
-   "source": "unslop",
-   "target": "data-viz",
-   "count": 32,
-   "samples": [
-    "The difference between slop and craft is where the richness goes. Slop spreads color and effects over the chrome, the backgrounds, buttons, borders and labels. Craft keeps the chrome quiet and puts the richness into one ",
-    "- **One bright element.** Each screen has one polished thing that carries the color and the craft, a rendered object, a painted scene or a rich chart. Everything around it is quiet, so it reads instantly.",
-    "- **Moments.** One or two places where the screen gets rich color, material and detail, chosen from what the product shows. A rendered card or device inside the preview, a chart whose colors each mean a series, an object"
    ]
   },
   {
@@ -4404,22 +4531,22 @@
   },
   {
    "source": "hairline",
-   "target": "images-photos",
-   "count": 23,
-   "samples": [
-    "Only when the request came with an `.svg` file. Run `node read.mjs <file.svg>`: it writes the SVG as a picture and a card of what it measured, both in the working directory. Then read `source.md` and answer its questions",
-    "1. `node look.mjs <name>.js --answer x,y,z --edge x,y,z`, and `--source <file.svg>` when there is one, the points being world points of your figure, as `look.md` says. It builds the page, validates it, takes the eight pi",
-    "Keep the list: you draw from it, and the look checks the small picture against it."
-   ]
-  },
-  {
-   "source": "hairline",
    "target": "type-scale",
    "count": 4,
    "samples": [
     "Only when the request came with an `.svg` file. Run `node read.mjs <file.svg>`: it writes the SVG as a picture and a card of what it measured, both in the working directory. Then read `source.md` and answer its questions",
     "Answer each with yes or no. A no is fixed in the figure before anything is handed over. `look.mjs` answers 8, 9 and 12, and measures part of 4; the rest are answered from the sheet. Zoom when a line is too small to judge",
     "- **Rejected when:** the pointer held still on a moving edge makes the figure oscillate; picking reads a spring's current value; one fixed plane picks the part behind a raised one, or reads `rest` in the gap between part"
+   ]
+  },
+  {
+   "source": "hairline",
+   "target": "images-photos",
+   "count": 23,
+   "samples": [
+    "Only when the request came with an `.svg` file. Run `node read.mjs <file.svg>`: it writes the SVG as a picture and a card of what it measured, both in the working directory. Then read `source.md` and answer its questions",
+    "1. `node look.mjs <name>.js --answer x,y,z --edge x,y,z`, and `--source <file.svg>` when there is one, the points being world points of your figure, as `look.md` says. It builds the page, validates it, takes the eight pi",
+    "Keep the list: you draw from it, and the look checks the small picture against it."
    ]
   },
   {
@@ -4463,16 +4590,6 @@
   },
   {
    "source": "hairline",
-   "target": "slides-banners",
-   "count": 10,
-   "samples": [
-    "- `range`: the one number the slider drives, at intensity 0, 0.5 and 1. The middle one is the default, and the three move one way. `mount`'s `value`, and the `value` that `set(value)` gets when the slider moves, is this ",
-    "7. **Choose the slider's number.** One number that makes the answer weaker or stronger: a radius, a stagger, a gap, a rate. Its three values go in `range`.",
-    "| Answer | In the package | The pointer | The clock | The slider |"
-   ]
-  },
-  {
-   "source": "hairline",
    "target": "anti-default-slop",
    "count": 4,
    "samples": [
@@ -4483,12 +4600,12 @@
   },
   {
    "source": "hairline",
-   "target": "visual-verification",
-   "count": 9,
+   "target": "slides-banners",
+   "count": 10,
    "samples": [
-    "`look.mjs` needs a browser and installs `playwright-core` once, outside this folder. Without one, check with `node validate.mjs hairline-<name>.html` after each build and do the look as `look.md` says under \"Without a br",
-    "- **It is dead at rest.** Nothing to look at until touched.",
-    "- `--zoom <shot>` also writes one picture's stage at three times the pixels, as `hairline-<name>-<shot>.png`, for what is too small on the sheet: a crease, a far edge, a dot. The shots are `rest`, `answer`, `small`, `sma"
+    "- `range`: the one number the slider drives, at intensity 0, 0.5 and 1. The middle one is the default, and the three move one way. `mount`'s `value`, and the `value` that `set(value)` gets when the slider moves, is this ",
+    "7. **Choose the slider's number.** One number that makes the answer weaker or stronger: a radius, a stagger, a gap, a rate. Its three values go in `range`.",
+    "| Answer | In the package | The pointer | The clock | The slider |"
    ]
   },
   {
@@ -4499,6 +4616,16 @@
     "`look.mjs` needs a browser and installs `playwright-core` once, outside this folder. Without one, check with `node validate.mjs hairline-<name>.html` after each build and do the look as `look.md` says under \"Without a br",
     "- **The mark is the object.** Build it as a solid with the kernel, the way you would build a padlock; never trace it flat onto a face.",
     "The first run installs `playwright-core` once, into a cache folder of yours (`~/Library/Caches/hairline-look` on macOS, `%LOCALAPPDATA%\\hairline-look` on Windows, `~/.cache/hairline-look` elsewhere; `HAIRLINE_LOOK_CACHE`"
+   ]
+  },
+  {
+   "source": "hairline",
+   "target": "visual-verification",
+   "count": 9,
+   "samples": [
+    "`look.mjs` needs a browser and installs `playwright-core` once, outside this folder. Without one, check with `node validate.mjs hairline-<name>.html` after each build and do the look as `look.md` says under \"Without a br",
+    "- **It is dead at rest.** Nothing to look at until touched.",
+    "- `--zoom <shot>` also writes one picture's stage at three times the pixels, as `hairline-<name>-<shot>.png`, for what is too small on the sheet: a crease, a far edge, a dot. The shots are `rest`, `answer`, `small`, `sma"
    ]
   },
   {
@@ -4603,67 +4730,345 @@
   },
   {
    "source": "21st",
-   "target": "surface-mode",
-   "count": 2,
+   "target": "critique-review",
+   "count": 64,
    "samples": [
-    "description: Find, install, and generate UI with 21st.dev. Use when the user asks for a UI component (pricing table, hero, navbar, dashboard, form, etc.), wants design inspiration, needs a brand logo as an SVG component,",
-    "Prefer real catalog components over writing UI from scratch \u2014 they ship with dependencies, demos, and responsive/dark-mode support."
+    "(`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the",
+    "it** \u2014 sketch a few variants from a prompt, preview them, refine the one you like",
+    "daily component-code retrieval quota, and AI credits balance, reset time and personal/team scope."
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "accessibility",
+   "count": 35,
+   "samples": [
+    "(`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the",
+    "browser, edit any variant in place with a natural-language change, and pull",
+    "section\"), ITERATE on a generated draft (\"edit the third variant\", \"add a"
    ]
   },
   {
    "source": "21st",
    "target": "components-primitives",
-   "count": 11,
+   "count": 106,
    "samples": [
-    "description: Find, install, and generate UI with 21st.dev. Use when the user asks for a UI component (pricing table, hero, navbar, dashboard, form, etc.), wants design inspiration, needs a brand logo as an SVG component,",
-    "21st.dev is a marketplace of 10,000+ production-ready React/Tailwind (shadcn-compatible) components, plus AI UI generation. This skill drives the 21st MCP server.",
-    "## Workflow: install an existing component (default path)"
+    "(`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the",
+    "browser, edit any variant in place with a natural-language change, and pull",
+    "section\"), ITERATE on a generated draft (\"edit the third variant\", \"add a"
    ]
   },
   {
    "source": "21st",
-   "target": "brand-identity",
-   "count": 5,
+   "target": "variants-prototyping",
+   "count": 34,
    "samples": [
-    "description: Find, install, and generate UI with 21st.dev. Use when the user asks for a UI component (pricing table, hero, navbar, dashboard, form, etc.), wants design inspiration, needs a brand logo as an SVG component,",
-    "- The user needs a company logo in JSX/TSX (`search_logo`).",
-    "- The user wants brand-new UI generated from a description (`generate`)."
+    "(`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the",
+    "browser, edit any variant in place with a natural-language change, and pull",
+    "section\"), ITERATE on a generated draft (\"edit the third variant\", \"add a"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "surface-mode",
+   "count": 7,
+   "samples": [
+    "Sketch mode produces self-contained **HTML + Tailwind** drafts (fast, no build).",
+    "Claude Code): `generate` (with `mode: \"sketch\"`), `get_generation`,",
+    "Codex host mode and includes a short-lived, single-use handoff. Open it intact;"
    ]
   },
   {
    "source": "21st",
    "target": "anti-default-slop",
-   "count": 2,
+   "count": 32,
    "samples": [
-    "## Workflow: install an existing component (default path)",
-    "The server is HTTP MCP at `https://21st.dev/api/mcp`, authenticated with the `x-api-key` header. Keys are free and instant at https://21st.dev/mcp. If a call fails with an auth error, tell the user to grab a key there an"
+    "The recommended handoff is the **copy-prompt**: a spec that tells you to rebuild",
+    "- **take** \u2014 pull a take's code. Default prints the copy-prompt (adapt-to-my-",
+    "- Supply only directions the user requested. Distinct models supply default diversity. `--models`, `--theme` and `--remix <demo-id|author/component>` pin explicit inputs. CLI uses `.21st/design.json` automatically when p"
    ]
   },
   {
    "source": "21st",
-   "target": "critique-review",
-   "count": 2,
+   "target": "ux-copy",
+   "count": 14,
    "samples": [
-    "1. `search` with a short natural query (e.g. \"pricing table\", \"animated hero\"). Results include names, descriptions, previews, and install ids.",
-    "3. When AI is enabled and `generate` is listed, call it with the purpose, layout, content, style, and stack constraints. It consumes AI credits and returns a preview URL; open that URL to view the generation."
-   ]
-  },
-  {
-   "source": "21st",
-   "target": "layout-composition",
-   "count": 2,
-   "samples": [
-    "- Match the project's existing conventions (Tailwind config, cn helper, component folder layout) when integrating.",
-    "3. When AI is enabled and `generate` is listed, call it with the purpose, layout, content, style, and stack constraints. It consumes AI credits and returns a preview URL; open that URL to view the generation."
+    "The recommended handoff is the **copy-prompt**: a spec that tells you to rebuild",
+    "- **take** \u2014 pull a take's code. Default prints the copy-prompt (adapt-to-my-",
+    "- A sketch is a **draft, not production code** \u2014 treat the copy-prompt as a"
    ]
   },
   {
    "source": "21st",
    "target": "photographs-real",
+   "count": 8,
+   "samples": [
+    "daily component-code retrieval quota, and AI credits balance, reset time and personal/team scope.",
+    "- **generate** \u2014 requires AI enabled on the account and available AI credits.",
+    "- **iterate** \u2014 billed by real token cost per edit (the shared 21st AI credit"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "images-photos",
+   "count": 19,
+   "samples": [
+    "editor's built-in browser to watch the variants render and update in place.",
+    "Notes can attach up to eight `refs`: `{kind:\"link\"|\"image\",url}` (HTTP(S), no credentials), `{kind:\"take\",take,version,id?}` (exact saved numbers in the same project), or `{kind:\"component\",slug:\"author/component\"}`.",
+    "References are context, not evidence of fetched imagery or installed components."
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "visual-verification",
+   "count": 18,
+   "samples": [
+    "editor's built-in browser to watch the variants render and update in place.",
+    "- Only generations you own can be listed or fetched. Code source comes from private stored snapshots; an exact version without a snapshot returns snapshot_unavailable and must not be polled or substituted. Latest legacy ",
+    "Code starts from its saved source snapshot and respects file scope/locks."
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "forms",
+   "count": 16,
+   "samples": [
+    "- Refer to takes by the 1-based number from `generation` / the \"Take N\" label in",
+    "- Use full project UUIDs in commands. Short labels such as ab12cd34/2@v3 are display-only. Takes and versions are one-based: `take --version N` retrieves exactly that saved version.",
+    "- Supply only directions the user requested. Distinct models supply default diversity. `--models`, `--theme` and `--remix <demo-id|author/component>` pin explicit inputs. CLI uses `.21st/design.json` automatically when p"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "browser-automation",
+   "count": 9,
+   "samples": [
+    "- Only generations you own can be listed or fetched. Code source comes from private stored snapshots; an exact version without a snapshot returns snapshot_unavailable and must not be polled or substituted. Latest legacy ",
+    "Code starts from its saved source snapshot and respects file scope/locks.",
+    "screenshots or footage are being prepared. Include product proof only when"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "brand-identity",
+   "count": 15,
+   "samples": [
+    "Never provide an author or invent a client identity.",
+    "relevant screen or component, and available brand assets. Read release notes",
+    "available brand colors and assets; a typographic draft can be useful while"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "choreography-stagger",
+   "count": 5,
+   "samples": [
+    "ratio and a coherent short sequence, such as introduction, benefit, and",
+    "closing. Respect a request for a simpler clip; the sequence has no fixed scene",
+    "sequence with real product copy, explicit on-screen text props, and suitable"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "type-scale",
    "count": 2,
    "samples": [
-    "3. When AI is enabled and `generate` is listed, call it with the purpose, layout, content, style, and stack constraints. It consumes AI credits and returns a preview URL; open that URL to view the generation.",
-    "If a cached call returns `ai_subscription_required`, stop generation attempts. After enabling AI, refresh the tool list or reconnect before trying again. The entitlement flag does not report the remaining credit balance."
+    "ratio and a coherent short sequence, such as introduction, benefit, and",
+    "| number                                     | slider (integer -> `0..3x`; a `0..1` float -> ratio slider) |"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "component-gallery",
+   "count": 2,
+   "samples": [
+    "count. Keep deeper story and asset research parallel to refining the visible",
+    "Continue asset preparation and story refinement after this draft is open."
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "radius",
+   "count": 8,
+   "samples": [
+    "draft. Keep claims grounded in the product. Respect project instructions and",
+    "`--chart-*` / `--sidebar-*` tokens, `--radius`) and a matching `.dark { \u2026 }`",
+    "- inconsistent typography, radius, spacing, shadows, and icons;"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "depth-shadow-border",
+   "count": 13,
+   "samples": [
+    "report that this connection does not offer video authoring. Use the existing",
+    "Local CLI rendering, a fullscreen MCP Apps editor, and public plugin",
+    "`--muted`, `--accent`, `--destructive`, `--border`, `--input`, `--ring`, the"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "layout-composition",
+   "count": 16,
+   "samples": [
+    "layout, local motion, or style combinations while retaining that same",
+    "transitions. Vary only supported presentation fields, such as layout,",
+    "Use at the start of UI work and whenever a visual or layout decision needs evidence instead of taste."
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "data-viz",
+   "count": 4,
+   "samples": [
+    "available brand colors and assets; a typographic draft can be useful while",
+    "`--chart-*` / `--sidebar-*` tokens, `--radius`) and a matching `.dark { \u2026 }`",
+    "- inconsistent typography, radius, spacing, shadows, and icons;"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "originality-signature",
+   "count": 16,
+   "samples": [
+    "and those `blocks`. Use `template` or `blockRef` instead when the user",
+    "explicitly asks for a template or a single-block result, supplying real",
+    "For an explicit whole-video or copy alternative, the existing generic mode"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "easing-duration",
+   "count": 3,
+   "samples": [
+    "product copy, and nonzero duration. If the seed is missing content or still",
+    "with `projectId`, `baseRev`, and `assetId`, plus known dimensions or duration",
+    "assets, shared brand colors, fonts, logos, duration, clip timing, and"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "states",
+   "count": 9,
+   "samples": [
+    "focused `video_apply_ops` batch using the current revision, then read again.",
+    "- One search is not research. Run at least three focused queries for a page and",
+    "3. Inspect the actual component composition and runtime states. Validate claims"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "spacing-density",
+   "count": 6,
+   "samples": [
+    "readability, contrast, crop, spacing, and timing. Fix issues through",
+    "Poll `video_export_status` with `projectId` and reasonable spacing, tracking",
+    "which elements are present, density, where color is used and where it is"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "slides-banners",
+   "count": 2,
+   "samples": [
+    "transitions. Vary only supported presentation fields, such as layout,",
+    "| number                                     | slider (integer -> `0..3x`; a `0..1` float -> ratio slider) |"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "library-choice",
+   "count": 14,
+   "samples": [
+    "syncs them into the public theme library.",
+    "publish it to the **public** 21st.dev theme library so anyone can preview,",
+    "`is_public` in the community library (there is no unlisted/private option for"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "color-strategy",
+   "count": 4,
+   "samples": [
+    "`--muted`, `--accent`, `--destructive`, `--border`, `--input`, `--ring`, the",
+    "lightness while preserving hue/chroma so the dark set stays on-brand. Keep the",
+    "add a font, palette or decorative pattern that the references and the"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "color-tokens-oklch",
+   "count": 10,
+   "samples": [
+    "block. Values may be `hsl(...)`, `oklch(...)`, hex, or raw channels \u2014 keep them",
+    "dark mode. Reuse the `add-dark-mode` / `oklch-skill` approach: invert",
+    "7. Build in the project's own fonts, colors, tokens and primitives. Take"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "finish-gate",
+   "count": 3,
+   "samples": [
+    "| `--preview <img>`                     | Stage an initial cover image. It replaces the generated cover but does not bypass Studio review or the required-cover gate.                                  |",
+    "The build gate catches undeclared packages, install failures, unresolved",
+    "generation has first priority and the cover remains a hard publish gate. The"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "icons",
+   "count": 4,
+   "samples": [
+    "| `--registry ui\\|hooks\\|blocks\\|icons` | Target sub-registry (default `ui`).                                                                                                                          |",
+    "`21st get`), `social` (a link card, icon auto-detected from the domain),",
+    "- inconsistent typography, radius, spacing, shadows, and icons;"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "responsive",
+   "count": 8,
+   "samples": [
+    "description: Review existing UI against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules.",
+    "Trigger for requests such as \"review this UI\", \"audit this page\", \"find design issues\", \"check responsiveness\", or \"fix obvious UX problems\".",
+    "- responsive risks;"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "animation-performance",
+   "count": 2,
+   "samples": [
+    "3. Inspect the actual component composition and runtime states. Validate claims",
+    "content emphasis, interaction pattern, or composition. Color-only variants"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "keyboard-focus",
+   "count": 2,
+   "samples": [
+    "- keyboard access, focus visibility, and dialog/menu behavior;",
+    "7. Preserve responsive behavior, keyboard interaction, visible focus,"
+   ]
+  },
+  {
+   "source": "21st",
+   "target": "hierarchy-focal",
+   "count": 2,
+   "samples": [
+    "meaningful axes such as hierarchy, information density, navigation model,",
+    "content emphasis, interaction pattern, or composition. Color-only variants"
+   ]
+  },
+  {
+   "source": "astryx",
+   "target": "library-choice",
+   "count": 2,
+   "samples": [
+    "description: \"Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layout, styling or theming, working with a design ",
+    "Astryx, a design system and UI library, is available on this computer."
    ]
   },
   {
@@ -4678,16 +5083,7 @@
   },
   {
    "source": "astryx",
-   "target": "library-choice",
-   "count": 2,
-   "samples": [
-    "description: \"Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layout, styling or theming, working with a design ",
-    "Astryx, a design system and UI library, is available on this computer."
-   ]
-  },
-  {
-   "source": "astryx",
-   "target": "originality-signature",
+   "target": "anti-default-slop",
    "count": 5,
    "samples": [
     "Its docs, components, templates, and themes are all reachable through `astryx`. To make a page, run `astryx build \"<what the page is for>\"` first, as the WORKFLOW below says. Start with `astryx search '<what you need>'` ",
@@ -4697,7 +5093,7 @@
   },
   {
    "source": "astryx",
-   "target": "anti-default-slop",
+   "target": "originality-signature",
    "count": 5,
    "samples": [
     "Its docs, components, templates, and themes are all reachable through `astryx`. To make a page, run `astryx build \"<what the page is for>\"` first, as the WORKFLOW below says. Start with `astryx search '<what you need>'` ",
@@ -4714,6 +5110,500 @@
     "1. `astryx build \"<idea>\"` \u2014 names the template to scaffold from and the parts it lacks.",
     "2. `astryx template <name> <path>` \u2014 scaffold it; keep its frame, gap and padding; replace the content."
    ]
+  },
+  {
+   "source": "r3f",
+   "target": "webgl-shaders",
+   "count": 32,
+   "samples": [
+    "description: The Canvas object is your portal into three.js",
+    "| children        | three.js JSX elements or regular components                                                                                                       |                                                     ",
+    "Canvas uses [createRoot](#createroot) which will create a translucent `THREE.WebGLRenderer` with the following constructor args:"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "anti-default-slop",
+   "count": 18,
+   "samples": [
+    "| Prop            | Description                                                                                                                                       | Default                                             ",
+    "| camera          | Props that go into the default camera, or your own `THREE.Camera`                                                                                 | `{ fov: 75, near: 0.1, far: 1000, position: [0, 0, 5",
+    "| scene           | Props that go into the default scene, or your own `THREE.Scene`                                                                                   | `{}`                                                "
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "components-primitives",
+   "count": 22,
+   "samples": [
+    "| children        | three.js JSX elements or regular components                                                                                                       |                                                     ",
+    "| fallback        | optional DOM JSX elements or regular components in case GL is not supported                                                                       |                                                     ",
+    "On some systems WebGL may not be supported, you can provide a fallback component that will be rendered instead of the canvas:"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "visual-verification",
+   "count": 48,
+   "samples": [
+    "| gl              | Renderer props, an instance, or a sync/async factory. See [Renderers](#renderers).                                                                  | `{}`                                              ",
+    "| frameloop       | Render mode: always, demand, never                                                                                                                | `always`                                            ",
+    "| onCreated       | Callback after the canvas has rendered (but not yet committed)                                                                                    | `(state) => {}`                                     "
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "gpu-budget",
+   "count": 33,
+   "samples": [
+    "| gl              | Renderer props, an instance, or a sync/async factory. See [Renderers](#renderers).                                                                  | `{}`                                              ",
+    "| frameloop       | Render mode: always, demand, never                                                                                                                | `always`                                            ",
+    "| dpr             | Pixel-ratio, use `window.devicePixelRatio`, or automatic: [min, max]                                                                              | `[1, 2]`                                            "
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "images-photos",
+   "count": 41,
+   "samples": [
+    "| gl              | Renderer props, an instance, or a sync/async factory. See [Renderers](#renderers).                                                                  | `{}`                                              ",
+    "| frameloop       | Render mode: always, demand, never                                                                                                                | `always`                                            ",
+    "| onCreated       | Callback after the canvas has rendered (but not yet committed)                                                                                    | `(state) => {}`                                     "
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "accessibility",
+   "count": 5,
+   "samples": [
+    "| shadows         | Props that go into `gl.shadowMap`, can be set true for `PCFsoft` or one of the following: 'basic', 'percentage', 'soft', 'variance'               | `false`                                             ",
+    "aria-label=\"three.js distributed\"",
+    "aria-label=\"three.js at once\""
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "depth-shadow-border",
+   "count": 21,
+   "samples": [
+    "| shadows         | Props that go into `gl.shadowMap`, can be set true for `PCFsoft` or one of the following: 'basic', 'percentage', 'soft', 'variance'               | `false`                                             ",
+    "Canvas initializes settings from its props and defaults. Subsequent changes to `dpr`, `frameloop`, `performance`, and `shadows` apply the new prop value. Rerendering with the same values preserves runtime changes made th",
+    "Removing `dpr`, `frameloop`, or `shadows` applies its default if that differs from the previous prop value. Performance options merge into the current settings; removing `performance` leaves those settings intact, and su"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "surface-mode",
+   "count": 2,
+   "samples": [
+    "| frameloop       | Render mode: always, demand, never                                                                                                                | `always`                                            ",
+    "Since version 8 of Fiber canvases use concurrent mode by default, which means React will schedule and defer expensive operations. You don't need to do anything, but you can play around with the [experimental scheduler](h"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "scroll-effects",
+   "count": 3,
+   "samples": [
+    "| resize          | Resize config, see react-use-measure's options                                                                                                    | `{ scroll: true, debounce: { scroll: 50, resize: 0 }",
+    "`three.js` objects that implement their own `raycast` method (meshes, lines, etc) can be interacted with by declaring events on them. We support pointer events, clicks and wheel-scroll. Events contain the browser event a",
+    "Scroll in and out to see the effect:"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "type-scale",
+   "count": 7,
+   "samples": [
+    "| resize          | Resize config, see react-use-measure's options                                                                                                    | `{ scroll: true, debounce: { scroll: 50, resize: 0 }",
+    "| dpr             | Pixel-ratio, use `window.devicePixelRatio`, or automatic: [min, max]                                                                              | `[1, 2]`                                            ",
+    "Size changes update the renderer and camera without reapplying unrelated settings. These rules also apply to repeated `root.configure()` calls. Changing a DPR range recalculates its pixel ratio; an unchanged range does n"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "variants-prototyping",
+   "count": 8,
+   "samples": [
+    "| resize          | Resize config, see react-use-measure's options                                                                                                    | `{ scroll: true, debounce: { scroll: 50, resize: 0 }",
+    "Removing `dpr`, `frameloop`, or `shadows` applies its default if that differs from the previous prop value. Performance options merge into the current settings; removing `performance` leaves those settings intact, and su",
+    "Canvas creates a `THREE.WebGLRenderer` by default. Use the `gl` prop to configure it or supply your own renderer. These options also apply to [createRoot](#createroot) through `root.configure({ gl })`."
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "data-viz",
+   "count": 5,
+   "samples": [
+    "| orthographic    | Creates an orthographic camera                                                                                                                    | `false`                                             ",
+    "- A `THREE.Orthographic` cam if `orthographic` is true",
+    "Note that you can access the `setPointerCapture` and `releasePointerCapture` methods **only** via `event.target`: they don't get added to the `Object3D` instances in the scene graph."
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "learning-loop",
+   "count": 2,
+   "samples": [
+    "| linear          | Switch off automatic sRGB color space and gamma correction                                                                                        | `false`                                             ",
+    "even if you don't want this object to respond to the pointer event. If you do want to handle the event as well as using `stopPropagation()`, remember that the pointerout events will happen **during** the `stopPropagation"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "ux-copy",
+   "count": 4,
+   "samples": [
+    "| flat            | Use `THREE.NoToneMapping` instead of `THREE.ACESFilmicToneMapping`                                                                                | `false`                                             ",
+    "- toneMapping = THREE.ACESFilmicToneMapping",
+    "Let's now copy the code and move it over to `Model.js`:"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "react-performance",
+   "count": 4,
+   "samples": [
+    "Canvas initializes settings from its props and defaults. Subsequent changes to `dpr`, `frameloop`, `performance`, and `shadows` apply the new prop value. Rerendering with the same values preserves runtime changes made th",
+    "We can then wrap our model in it using `Suspense` like so:",
+    "This creates a new vector 60 times a second, which allocates memory and forces the GC to eventually kick in."
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "states",
+   "count": 20,
+   "samples": [
+    "You should also safeguard the canvas against WebGL context crashes, for instance if users have the GPU disabled or GPU drivers are faulty.",
+    "By default Fiber will only raycast when the user is interacting with the canvas. If, for instance, the camera moves a hoverable object underneath the cursor it will not trigger a hover event. If this is wanted behaviour ",
+    "title: 'Loading Models'"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "animation-performance",
+   "count": 6,
+   "samples": [
+    "You should also safeguard the canvas against WebGL context crashes, for instance if users have the GPU disabled or GPU drivers are faulty.",
+    "To use `WebGPURenderer`, import it from `three/webgpu` and initialize it in an async `gl` factory:",
+    "Return a renderer dedicated to that root from a factory, including when using `WebGPURenderer`. Passing an instance directly keeps disposal under your control. In v9, unmounting still releases its WebGL context when supp"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "one-section-per-screen",
+   "count": 2,
+   "samples": [
+    "This whole section will assume you have placed your models in the public folder or in a place in your application where you can import them easily.",
+    "It's better to explain with code, let's say you downloaded [this texture](https://cc0textures.com/view?id=PavingStones092) and placed it in the public folder of your site, to get the color map from it you could do:"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "browser-automation",
+   "count": 7,
+   "samples": [
+    "<Codesandbox id=\"6etx1\" screenshot_url=\"https://github.com/pmndrs/react-three-fiber/raw/master/docs/tutorials/6etx1.webp\" />",
+    "<Codesandbox id=\"wvgxp\" screenshot_url=\"https://github.com/pmndrs/react-three-fiber/raw/master/docs/advanced/wvgxp.webp\" />",
+    "<Codesandbox id=\"dix1y\" screenshot_url=\"https://github.com/pmndrs/react-three-fiber/raw/master/docs/advanced/dix1y.webp\" />"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "layout-composition",
+   "count": 2,
+   "samples": [
+    "We can then wrap our model in it using `Suspense` like so:",
+    "PerformanceMonitor can also have children, if you wrap your app in it you get to use usePerformanceMonitor which allows individual components down the nested tree to respond to performance changes on their own."
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "springs-gestures",
+   "count": 2,
+   "samples": [
+    "### \u2705 Or react-spring",
+    "Or, use animation libraries. React-spring has its own frame-loop and animates outside of React. Framer-motion is another popular alternative."
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "library-choice",
+   "count": 5,
+   "samples": [
+    "Or, use animation libraries. React-spring has its own frame-loop and animates outside of React. Framer-motion is another popular alternative.",
+    "Typically you would reduce the quality of your scene, the resolution, effects, the amount of stuff to render, or, increase it if you have enough framerate to fill.",
+    "Since this would normally cause ping-ponging between the two callbacks you define upper and lower framerate bounds, as long as you stay within that margin nothing will trigger. Ideally your app should find its way into t"
+   ]
+  },
+  {
+   "source": "r3f",
+   "target": "forms",
+   "count": 4,
+   "samples": [
+    "aria-label=\"three.js distributed\"",
+    "aria-label=\"three.js at once\"",
+    "aria-label=\"React distributed\""
+   ]
+  },
+  {
+   "source": "liquid-glass",
+   "target": "glass-materials",
+   "count": 9,
+   "samples": [
+    "# Liquid Glass React",
+    "Apple's Liquid Glass effect for React.",
+    "- Proper edgy bending and refraction"
+   ]
+  },
+  {
+   "source": "liquid-glass",
+   "target": "spacing-density",
+   "count": 2,
+   "samples": [
+    "- Configurable paddings",
+    "| `padding` | `string` | - | CSS padding value |"
+   ]
+  },
+  {
+   "source": "liquid-glass",
+   "target": "anti-default-slop",
+   "count": 2,
+   "samples": [
+    "| Prop | Type | Default | Description |",
+    "| `mouseContainer` | `React.RefObject<HTMLElement \\| null> \\| null` | `null` | Container element to track mouse movement on (defaults to the glass component itself) |"
+   ]
+  },
+  {
+   "source": "liquid-glass",
+   "target": "depth-shadow-border",
+   "count": 3,
+   "samples": [
+    "| `cornerRadius` | `number` | `999` | Border radius in pixels |",
+    "| `className` | `string` | `\"\"` | Additional CSS classes |",
+    "| `padding` | `string` | - | CSS padding value |"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "webgl-shaders",
+   "count": 42,
+   "samples": [
+    "# Shader Gradient v2",
+    "Customizable 3D, moving gradient for React. The v2 package is lean: it only ships the `ShaderGradient` renderer (and its canvas helper), while the stateless UI pieces now live in the separate `@shadergradient/ui` package",
+    "[Framer Component (Copy this URL and paste it on Framer Canvas)](https://framer.com/m/ShaderGradient-oWuS.js)"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "moving-gradients",
+   "count": 33,
+   "samples": [
+    "# Shader Gradient v2",
+    "Customizable 3D, moving gradient for React. The v2 package is lean: it only ships the `ShaderGradient` renderer (and its canvas helper), while the stateless UI pieces now live in the separate `@shadergradient/ui` package",
+    "[Framer Component (Copy this URL and paste it on Framer Canvas)](https://framer.com/m/ShaderGradient-oWuS.js)"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "visual-verification",
+   "count": 6,
+   "samples": [
+    "Customizable 3D, moving gradient for React. The v2 package is lean: it only ships the `ShaderGradient` renderer (and its canvas helper), while the stateless UI pieces now live in the separate `@shadergradient/ui` package",
+    "Install the core renderer and its peer deps.",
+    "- Ships only the renderer: `ShaderGradient` and `ShaderGradientCanvas`."
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "images-photos",
+   "count": 7,
+   "samples": [
+    "Customizable 3D, moving gradient for React. The v2 package is lean: it only ships the `ShaderGradient` renderer (and its canvas helper), while the stateless UI pieces now live in the separate `@shadergradient/ui` package",
+    "Install the core renderer and its peer deps.",
+    "- Ships only the renderer: `ShaderGradient` and `ShaderGradientCanvas`."
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "ux-copy",
+   "count": 2,
+   "samples": [
+    "[Framer Component (Copy this URL and paste it on Framer Canvas)](https://framer.com/m/ShaderGradient-oWuS.js)",
+    "MIT \u00a9 [ruucm](https://github.com/ruucm), [stone-skipper](https://github.com/stone-skipper)"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "library-choice",
+   "count": 11,
+   "samples": [
+    "[Framer Component (Copy this URL and paste it on Framer Canvas)](https://framer.com/m/ShaderGradient-oWuS.js)",
+    "Need the stateless control surfaces? Pull them from the `@shadergradient/ui` package (ESM build used by Framer/Figma), not from `@shadergradient/react`.",
+    "dependency versions."
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "components-primitives",
+   "count": 9,
+   "samples": [
+    "[Framer Component (Copy this URL and paste it on Framer Canvas)](https://framer.com/m/ShaderGradient-oWuS.js)",
+    "for installation commands, component examples, SSR fallbacks, and supported",
+    "- Stateless UI/control components extracted from the core package for Framer/Figma usage."
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "react-performance",
+   "count": 4,
+   "samples": [
+    "- Not published to npm; consumed as an ESM bundle (see `packages/ui`).",
+    "- Legacy v1 package that bundled store + UI. Keep using this only if you rely on the old with-store build.",
+    "- [x] Separate framer component bundles & shader gradient bundles"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "depth-shadow-border",
+   "count": 2,
+   "samples": [
+    "Drop `ShaderGradient` inside `ShaderGradientCanvas` and drive it with props or a query string.",
+    "- Configuration: `control` (`props`, `query`), `urlString`."
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "spacing-density",
+   "count": 4,
+   "samples": [
+    "`ShaderGradientCanvas` also accepts `pixelDensity`, `fov`, `envBasePath`, GL overrides (`preserveDrawingBuffer`, `powerPreference`), and lazy-load controls (`lazyLoad`, `threshold`, `rootMargin`).",
+    "an existing preset. Canvas settings such as pixel density and field of view belong",
+    "`uDensity`, `uFrequency`, and `uAmplitude` uniforms."
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "layout-composition",
+   "count": 3,
+   "samples": [
+    "two components. Always give the canvas wrapper a nonzero height.",
+    "No ShaderGradient Nuxt module is required. The canvas wrapper is SSR-safe: it",
+    "auto-imported `<GradientBackground />` inside a height-constrained wrapper. Keep"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "anti-default-slop",
+   "count": 4,
+   "samples": [
+    "Missing query values retain prop defaults. Unknown keys, invalid enumerated values,",
+    "- Material: `shader` (`defaults`, `positionMix`, `cosmic`, `glass`), `color1`,",
+    "Lazy loading defaults to enabled and unmounts the scene offscreen, releasing GPU"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "reduced-motion",
+   "count": 2,
+   "samples": [
+    "provide a pause control. The user's reduced-motion preference is respected.",
+    "over ranges. Reduced-motion preferences freeze animation and disable camera"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "forms",
+   "count": 2,
+   "samples": [
+    "`uDensity`, `uFrequency`, and `uAmplitude` uniforms.",
+    "`aria-hidden`, add `role=\"img\"`, and supply an accessible label. Provide a pause"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "states",
+   "count": 2,
+   "samples": [
+    "settles. `@error` emits HDR loading failures. Only the selected HDR is requested;",
+    "Lazy loading defaults to enabled and unmounts the scene offscreen, releasing GPU"
+   ]
+  },
+  {
+   "source": "shadergradient",
+   "target": "accessibility",
+   "count": 2,
+   "samples": [
+    "The canvas is decorative (`aria-hidden=\"true\"`) and ignores pointer events by",
+    "`aria-hidden`, add `role=\"img\"`, and supply an accessible label. Provide a pause"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "brand-identity",
+   "count": 10,
+   "samples": [
+    "A free, open-source tool for creating animated logos using a liquid metal aesthetic. Transform static logos and images into flowing animations.",
+    "![Liquid Logo](assets/siteOGImage4.png)",
+    "![Liquid Logo gif](assets/playstation.gif)"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "images-photos",
+   "count": 15,
+   "samples": [
+    "A free, open-source tool for creating animated logos using a liquid metal aesthetic. Transform static logos and images into flowing animations.",
+    "![Liquid Logo](assets/siteOGImage4.png)",
+    "- **Upload your own images** or use one of the demo logos"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "webgl-shaders",
+   "count": 5,
+   "samples": [
+    "This tool leverages WebGL shaders to create real-time animations that interact with the edges of your logo. It creates flowing patterns that follow the contours of your image, giving a liquid metal aesthetic.",
+    "The animation is powered by a fragment shader that:",
+    "- **WebGL** for hardware-accelerated graphics rendering"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "visual-verification",
+   "count": 3,
+   "samples": [
+    "4. Renders with a metallic sheen and customizable color palette",
+    "- **WebGL** for hardware-accelerated graphics rendering",
+    "- **[S]**: Save a screenshot"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "depth-shadow-border",
+   "count": 2,
+   "samples": [
+    "- **WebGL** for hardware-accelerated graphics rendering",
+    "If you found this tool useful, feel free to buy me a coffee. This would be much appreciated during late-night coding sessions!"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "accessibility",
+   "count": 2,
+   "samples": [
+    "1. **Upload an image** of your logo (works best with clean, high-contrast images)",
+    "2. Use the **Randomize** button (\ud83c\udfb2) to generate interesting variations"
+   ]
+  },
+  {
+   "source": "liquid-logo",
+   "target": "randomized-dealing",
+   "count": 2,
+   "samples": [
+    "2. Use the **Randomize** button (\ud83c\udfb2) to generate interesting variations",
+    "- **[R]**: Randomize all inputs"
+   ]
   }
  ],
  "families": [
@@ -4721,36 +5611,49 @@
    "id": 1,
    "themes": [
     "data-viz",
-    "spacing-density",
-    "depth-shadow-border"
+    "brief-and-intent",
+    "originality-signature"
    ],
    "members": [
     "taste",
     "impeccable",
     "hallmark",
     "emil",
+    "21st",
     "unslop",
     "uiux",
     "hairline",
     "interface-design",
     "vercel",
-    "anthropic"
+    "anthropic",
+    "astryx"
    ]
   },
   {
    "id": 2,
    "themes": [
-    "components-primitives",
-    "originality-signature",
-    "library-choice"
+    "webgl-shaders",
+    "gpu-budget",
+    "images-photos"
    ],
    "members": [
-    "21st",
-    "astryx"
+    "r3f",
+    "liquid-logo"
    ]
   },
   {
    "id": 3,
+   "themes": [
+    "glass-materials",
+    "spacing-density",
+    "depth-shadow-border"
+   ],
+   "members": [
+    "liquid-glass"
+   ]
+  },
+  {
+   "id": 4,
    "themes": [
     "component-gallery",
     "browser-automation",
@@ -4759,6 +5662,17 @@
    "members": [
     "playwright"
    ]
+  },
+  {
+   "id": 5,
+   "themes": [
+    "moving-gradients",
+    "webgl-shaders",
+    "library-choice"
+   ],
+   "members": [
+    "shadergradient"
+   ]
   }
  ],
  "works_with": {
@@ -4766,11 +5680,11 @@
    {
     "source": "unslop",
     "through": [
-     "data-viz",
      "color-strategy",
-     "spacing-density"
+     "data-viz",
+     "dealt-moments"
     ],
-    "similarity": 0.549
+    "similarity": 0.531
    },
    {
     "source": "taste",
@@ -4779,16 +5693,16 @@
      "dealt-moments",
      "brief-and-intent"
     ],
-    "similarity": 0.516
+    "similarity": 0.518
    },
    {
     "source": "impeccable",
     "through": [
      "critique-review",
      "brief-and-intent",
-     "spacing-density"
+     "color-strategy"
     ],
-    "similarity": 0.501
+    "similarity": 0.515
    }
   ],
   "interface-design": [
@@ -4799,25 +5713,25 @@
      "brief-and-intent",
      "components-primitives"
     ],
-    "similarity": 0.668
+    "similarity": 0.655
    },
    {
     "source": "unslop",
     "through": [
-     "spacing-density",
      "color-strategy",
-     "images-photos"
+     "spacing-density",
+     "layout-composition"
     ],
-    "similarity": 0.64
+    "similarity": 0.59
    },
    {
     "source": "uiux",
     "through": [
-     "spacing-density",
      "domain-exploration",
+     "spacing-density",
      "hierarchy-focal"
     ],
-    "similarity": 0.587
+    "similarity": 0.581
    }
   ],
   "taste": [
@@ -4828,36 +5742,45 @@
      "data-viz",
      "images-photos"
     ],
-    "similarity": 0.646
+    "similarity": 0.644
    },
    {
     "source": "unslop",
     "through": [
      "data-viz",
-     "images-photos",
-     "dealt-moments"
+     "dealt-moments",
+     "images-photos"
     ],
-    "similarity": 0.637
+    "similarity": 0.596
    },
    {
-    "source": "impeccable",
+    "source": "anthropic",
     "through": [
-     "responsive",
-     "brief-and-intent",
-     "visual-verification"
+     "data-viz",
+     "dealt-moments",
+     "brief-and-intent"
     ],
-    "similarity": 0.564
+    "similarity": 0.518
    }
   ],
   "impeccable": [
    {
     "source": "uiux",
     "through": [
-     "responsive",
      "design-system-file",
-     "accessibility"
+     "responsive",
+     "touch-mobile"
     ],
-    "similarity": 0.715
+    "similarity": 0.679
+   },
+   {
+    "source": "21st",
+    "through": [
+     "critique-review",
+     "variants-prototyping",
+     "components-primitives"
+    ],
+    "similarity": 0.658
    },
    {
     "source": "interface-design",
@@ -4866,16 +5789,7 @@
      "brief-and-intent",
      "components-primitives"
     ],
-    "similarity": 0.668
-   },
-   {
-    "source": "emil",
-    "through": [
-     "variants-prototyping",
-     "touch-mobile",
-     "components-primitives"
-    ],
-    "similarity": 0.614
+    "similarity": 0.655
    }
   ],
   "emil": [
@@ -4883,115 +5797,115 @@
     "source": "hairline",
     "through": [
      "springs-gestures",
-     "depth-shadow-border",
-     "touch-mobile"
+     "touch-mobile",
+     "slides-banners"
     ],
-    "similarity": 0.656
+    "similarity": 0.658
+   },
+   {
+    "source": "uiux",
+    "through": [
+     "springs-gestures",
+     "touch-mobile",
+     "scroll-effects"
+    ],
+    "similarity": 0.608
    },
    {
     "source": "impeccable",
     "through": [
      "variants-prototyping",
      "touch-mobile",
-     "components-primitives"
+     "critique-review"
     ],
-    "similarity": 0.614
-   },
-   {
-    "source": "uiux",
-    "through": [
-     "springs-gestures",
-     "scroll-effects",
-     "touch-mobile"
-    ],
-    "similarity": 0.607
+    "similarity": 0.586
    }
   ],
   "uiux": [
    {
     "source": "impeccable",
     "through": [
-     "responsive",
      "design-system-file",
-     "accessibility"
+     "responsive",
+     "touch-mobile"
     ],
-    "similarity": 0.715
+    "similarity": 0.679
    },
    {
     "source": "vercel",
     "through": [
+     "touch-mobile",
      "forms",
-     "states",
-     "touch-mobile"
+     "states"
     ],
-    "similarity": 0.651
+    "similarity": 0.659
    },
    {
     "source": "emil",
     "through": [
      "springs-gestures",
-     "scroll-effects",
-     "touch-mobile"
+     "touch-mobile",
+     "scroll-effects"
     ],
-    "similarity": 0.607
+    "similarity": 0.608
    }
   ],
   "vercel": [
    {
     "source": "uiux",
     "through": [
+     "touch-mobile",
      "forms",
-     "states",
-     "touch-mobile"
+     "states"
     ],
-    "similarity": 0.651
+    "similarity": 0.659
    },
    {
     "source": "impeccable",
     "through": [
-     "accessibility",
      "critique-review",
-     "images-photos"
+     "touch-mobile",
+     "layout-composition"
     ],
-    "similarity": 0.537
+    "similarity": 0.541
    },
    {
     "source": "emil",
     "through": [
-     "scroll-effects",
      "touch-mobile",
+     "scroll-effects",
      "springs-gestures"
     ],
-    "similarity": 0.524
+    "similarity": 0.533
    }
   ],
   "playwright": [
    {
     "source": "unslop",
     "through": [
-     "visual-verification",
      "component-gallery",
-     "forms"
-    ],
-    "similarity": 0.271
-   },
-   {
-    "source": "hairline",
-    "through": [
-     "browser-automation",
      "visual-verification",
      "forms"
     ],
-    "similarity": 0.22
+    "similarity": 0.237
    },
    {
-    "source": "impeccable",
+    "source": "21st",
     "through": [
      "components-primitives",
-     "visual-verification",
-     "forms"
+     "originality-signature",
+     "visual-verification"
     ],
-    "similarity": 0.218
+    "similarity": 0.217
+   },
+   {
+    "source": "r3f",
+    "through": [
+     "visual-verification",
+     "components-primitives",
+     "gpu-budget"
+    ],
+    "similarity": 0.176
    }
   ],
   "hallmark": [
@@ -5002,54 +5916,54 @@
      "data-viz",
      "images-photos"
     ],
-    "similarity": 0.646
+    "similarity": 0.644
    },
    {
     "source": "unslop",
     "through": [
-     "data-viz",
      "color-strategy",
-     "images-photos"
+     "data-viz",
+     "typeface-choice"
     ],
-    "similarity": 0.637
+    "similarity": 0.623
    },
    {
     "source": "impeccable",
     "through": [
      "responsive",
-     "finish-gate",
-     "images-photos"
+     "color-strategy",
+     "finish-gate"
     ],
-    "similarity": 0.515
+    "similarity": 0.466
    }
   ],
   "unslop": [
    {
-    "source": "interface-design",
-    "through": [
-     "spacing-density",
-     "color-strategy",
-     "images-photos"
-    ],
-    "similarity": 0.64
-   },
-   {
     "source": "hallmark",
     "through": [
-     "data-viz",
      "color-strategy",
-     "images-photos"
+     "data-viz",
+     "typeface-choice"
     ],
-    "similarity": 0.637
+    "similarity": 0.623
    },
    {
     "source": "taste",
     "through": [
      "data-viz",
-     "images-photos",
-     "dealt-moments"
+     "dealt-moments",
+     "images-photos"
     ],
-    "similarity": 0.637
+    "similarity": 0.596
+   },
+   {
+    "source": "interface-design",
+    "through": [
+     "color-strategy",
+     "spacing-density",
+     "layout-composition"
+    ],
+    "similarity": 0.59
    }
   ],
   "hairline": [
@@ -5057,56 +5971,57 @@
     "source": "emil",
     "through": [
      "springs-gestures",
-     "depth-shadow-border",
-     "touch-mobile"
+     "touch-mobile",
+     "slides-banners"
     ],
-    "similarity": 0.656
-   },
-   {
-    "source": "vercel",
-    "through": [
-     "forms",
-     "springs-gestures",
-     "touch-mobile"
-    ],
-    "similarity": 0.44
+    "similarity": 0.658
    },
    {
     "source": "uiux",
     "through": [
      "springs-gestures",
-     "depth-shadow-border",
+     "touch-mobile",
      "forms"
     ],
-    "similarity": 0.433
+    "similarity": 0.452
+   },
+   {
+    "source": "vercel",
+    "through": [
+     "touch-mobile",
+     "springs-gestures",
+     "forms"
+    ],
+    "similarity": 0.406
    }
   ],
   "21st": [
    {
-    "source": "astryx",
-    "through": [
-     "components-primitives",
-     "anti-default-slop"
-    ],
-    "similarity": 0.393
-   },
-   {
     "source": "impeccable",
     "through": [
      "critique-review",
-     "components-primitives",
-     "surface-mode"
+     "variants-prototyping",
+     "components-primitives"
     ],
-    "similarity": 0.292
+    "similarity": 0.658
    },
    {
-    "source": "taste",
+    "source": "astryx",
     "through": [
-     "photographs-real",
-     "layout-composition",
-     "brand-identity"
+     "components-primitives",
+     "library-choice",
+     "originality-signature"
     ],
-    "similarity": 0.274
+    "similarity": 0.453
+   },
+   {
+    "source": "interface-design",
+    "through": [
+     "components-primitives",
+     "variants-prototyping",
+     "color-tokens-oklch"
+    ],
+    "similarity": 0.392
    }
   ],
   "astryx": [
@@ -5114,18 +6029,10 @@
     "source": "21st",
     "through": [
      "components-primitives",
-     "anti-default-slop"
-    ],
-    "similarity": 0.393
-   },
-   {
-    "source": "emil",
-    "through": [
      "library-choice",
-     "components-primitives",
      "originality-signature"
     ],
-    "similarity": 0.222
+    "similarity": 0.453
    },
    {
     "source": "impeccable",
@@ -5134,7 +6041,132 @@
      "originality-signature",
      "one-section-per-screen"
     ],
-    "similarity": 0.204
+    "similarity": 0.23
+   },
+   {
+    "source": "interface-design",
+    "through": [
+     "components-primitives",
+     "originality-signature",
+     "anti-default-slop"
+    ],
+    "similarity": 0.219
+   }
+  ],
+  "r3f": [
+   {
+    "source": "liquid-logo",
+    "through": [
+     "webgl-shaders",
+     "images-photos",
+     "visual-verification"
+    ],
+    "similarity": 0.381
+   },
+   {
+    "source": "shadergradient",
+    "through": [
+     "webgl-shaders",
+     "components-primitives",
+     "visual-verification"
+    ],
+    "similarity": 0.178
+   },
+   {
+    "source": "playwright",
+    "through": [
+     "visual-verification",
+     "components-primitives",
+     "gpu-budget"
+    ],
+    "similarity": 0.176
+   }
+  ],
+  "liquid-glass": [
+   {
+    "source": "interface-design",
+    "through": [
+     "spacing-density",
+     "depth-shadow-border",
+     "anti-default-slop"
+    ],
+    "similarity": 0.044
+   },
+   {
+    "source": "impeccable",
+    "through": [
+     "spacing-density",
+     "depth-shadow-border",
+     "anti-default-slop"
+    ],
+    "similarity": 0.038
+   },
+   {
+    "source": "emil",
+    "through": [
+     "depth-shadow-border",
+     "spacing-density",
+     "anti-default-slop"
+    ],
+    "similarity": 0.035
+   }
+  ],
+  "shadergradient": [
+   {
+    "source": "liquid-logo",
+    "through": [
+     "webgl-shaders",
+     "visual-verification",
+     "images-photos"
+    ],
+    "similarity": 0.21
+   },
+   {
+    "source": "r3f",
+    "through": [
+     "webgl-shaders",
+     "components-primitives",
+     "visual-verification"
+    ],
+    "similarity": 0.178
+   },
+   {
+    "source": "taste",
+    "through": [
+     "webgl-shaders",
+     "spacing-density",
+     "visual-verification"
+    ],
+    "similarity": 0.064
+   }
+  ],
+  "liquid-logo": [
+   {
+    "source": "r3f",
+    "through": [
+     "webgl-shaders",
+     "images-photos",
+     "visual-verification"
+    ],
+    "similarity": 0.381
+   },
+   {
+    "source": "taste",
+    "through": [
+     "randomized-dealing",
+     "images-photos",
+     "webgl-shaders"
+    ],
+    "similarity": 0.314
+   },
+   {
+    "source": "unslop",
+    "through": [
+     "brand-identity",
+     "images-photos",
+     "visual-verification"
+    ],
+    "similarity": 0.236
    }
   ]
  },
@@ -5142,14 +6174,50 @@
   {
    "families": [
     1,
+    4
+   ],
+   "through": [
+    "choreography-stagger",
+    "easing-duration",
+    "domain-exploration"
+   ],
+   "strength": 1.3225
+  },
+  {
+   "families": [
+    1,
+    5
+   ],
+   "through": [
+    "reduced-motion",
+    "library-choice",
+    "spacing-density"
+   ],
+   "strength": 1.1567
+  },
+  {
+   "families": [
+    2,
+    5
+   ],
+   "through": [
+    "webgl-shaders",
+    "visual-verification",
+    "react-performance"
+   ],
+   "strength": 1.1468
+  },
+  {
+   "families": [
+    1,
     3
    ],
    "through": [
-    "react-performance",
-    "variants-prototyping",
-    "i18n-rtl"
+    "spacing-density",
+    "glass-materials",
+    "anti-default-slop"
    ],
-   "strength": 1.0364
+   "strength": 1.1081
   },
   {
    "families": [
@@ -5157,11 +6225,47 @@
     2
    ],
    "through": [
-    "components-primitives",
-    "photographs-real",
-    "library-choice"
+    "webgl-shaders",
+    "visual-verification",
+    "images-photos"
    ],
-   "strength": 0.7717
+   "strength": 1.0685
+  },
+  {
+   "families": [
+    2,
+    4
+   ],
+   "through": [
+    "gpu-budget",
+    "visual-verification",
+    "react-performance"
+   ],
+   "strength": 0.6405
+  },
+  {
+   "families": [
+    4,
+    5
+   ],
+   "through": [
+    "react-performance",
+    "ux-copy",
+    "components-primitives"
+   ],
+   "strength": 0.5878
+  },
+  {
+   "families": [
+    3,
+    5
+   ],
+   "through": [
+    "spacing-density",
+    "anti-default-slop",
+    "depth-shadow-border"
+   ],
+   "strength": 0.4925
   },
   {
    "families": [
@@ -5169,11 +6273,21 @@
     3
    ],
    "through": [
-    "components-primitives",
-    "one-section-per-screen",
-    "originality-signature"
+    "depth-shadow-border",
+    "anti-default-slop"
    ],
-   "strength": 0.3411
+   "strength": 0.1666
+  },
+  {
+   "families": [
+    3,
+    4
+   ],
+   "through": [
+    "anti-default-slop",
+    "depth-shadow-border"
+   ],
+   "strength": 0.1178
   }
  ]
 }

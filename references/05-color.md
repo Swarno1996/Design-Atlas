@@ -36,3 +36,7 @@ Status, errors and chart categories also differ in icon, label, shape, pattern o
 ## CO-08 Data palettes
 
 Categorical palettes differ in lightness and hue so they survive color blindness and grayscale. Sequential palettes step lightness; diverging palettes meet at a neutral midpoint. Limit categories to what a legend can hold; group the rest.
+
+## CO-09 Colour through a 3D renderer
+
+A WebGL renderer converts colour spaces and applies filmic tone mapping by default (react-three-fiber uses ACES), so a brand colour on a lit mesh will not match its token. Where a surface must show the palette exactly (a logo, a flat panel, a gradient built from tokens), switch tone mapping off for it (`flat` on the canvas, or `toneMapped={false}` on the material) and compare the rendered pixel with the token in a screenshot. Lit, shaded objects may drift; the flat brand moments may not.
