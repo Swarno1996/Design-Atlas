@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0, 10 December 2026
+
+- Security first: LN-06 now starts by checking a new source is safe before it is read as material (scripts read, manifests checked for hooks and servers, text scanned for hidden characters and prompt injection, images checked, every package and CDN version audited against an advisory database, license read). New FL-26: no unchecked third party code in a build (exact versions, audited, official publisher, no fetching install scripts, integrity hashes on CDN scripts, lockfile committed). CT-09, CT-10 and CT-05 point to it.
+- Mapped Motionsites-AI/claude-skill (MotionSites web builder) after it passed that check: its one script is a local screenshot tool, its manifests hold no hooks or servers, its text holds no hidden characters or injected instructions, its images are clean, and the library versions its recipes load (three.js 0.150.1, 0.160.0 and 0.170.0, hls.js 1.5.20, GSAP 3.12.5, Draco 1.5.7) have no known advisories. Only its MIT parts were used.
+- New rules: LY-16 footage and photographs behind text; FL-25 the floor for background video.
+- Extended: height queries for short laptops (LY-08); an early screenshot for a blank first paint (RV-11); writing a prompt for an AI builder (RP-08); releasing entrance transforms (MO-06); a touch alternative for a pointer signature (MO-11); MotionSites' technique recipes as vocabulary (CT-05).
+- Routing for video and for adding third party code in `SKILL.md`. Sources map redrawn with eighteen sources and a video concept; all three plates redrawn; the sources plate names its red concepts first.
+
 ## 0.6.0, 10 December 2026
 
 - Mapped four more sources with Atlas Mapper and rechecked 21st-dev/magic-mcp, which now ships nine skills; added only what the Atlas lacked: pmndrs/react-three-fiber, rdev/liquid-glass-react, ruucm/shadergradient and collidingScopes/liquid-logo.

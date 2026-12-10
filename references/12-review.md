@@ -68,7 +68,7 @@ playwright-cli snapshot                    # names, roles and heading order as a
 playwright-cli press Tab                   # walk the focus order
 ```
 
-Screenshots at 1440, 1024, 768, 390 and 320 are read against the checklist in RV-12, not glanced at. To ask the user for feedback on the live page, `playwright-cli show --annotate` lets them draw on it and returns their marks and notes. For flows worth keeping, `playwright-cli recording-start` and `recording-stop` turn the session into a Playwright test.
+Screenshots at 1440, 1024, 768, 390 and 320 are read against the checklist in RV-12, not glanced at. Add one desktop screenshot about 0.35 seconds after load: it catches a white or blank first paint that the settled shots hide. To ask the user for feedback on the live page, `playwright-cli show --annotate` lets them draw on it and returns their marks and notes. For flows worth keeping, `playwright-cli recording-start` and `recording-stop` turn the session into a Playwright test.
 
 ## RV-12 The finish gate
 

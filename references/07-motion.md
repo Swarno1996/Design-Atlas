@@ -46,6 +46,7 @@ Use springs for anything the user drives or can interrupt (drag, swipe, toggles 
 - Press feedback: `transform: scale(0.97)` on `:active`, never smaller than 0.95.
 - Use CSS transitions rather than keyframes for interruptible UI; `@starting-style` for enter states.
 - Skip the tooltip delay on subsequent hovers within a group.
+- When an entrance ends, release its transform (`animation: none` or a finishing class) so hover transforms on the same element still apply.
 
 ## MO-07 Properties
 
@@ -65,7 +66,7 @@ Keep motion off a busy main thread: CSS and WAAPI animations survive load better
 
 ## MO-11 Hover
 
-Every interactive element shows a hover state, first as a state change (color, shadow, underline). Movement, when used, goes on an inner layer while the hit target stays still, at 2px or less, and only on elements that are links or buttons. Non-interactive surfaces never react to hover. Gate hover effects behind `@media (hover: hover) and (pointer: fine)` so touch devices do not get sticky hover. Previews that open on hover wait for the pointer to settle (delay on enter only).
+Every interactive element shows a hover state, first as a state change (color, shadow, underline). Movement, when used, goes on an inner layer while the hit target stays still, at 2px or less, and only on elements that are links or buttons. Non-interactive surfaces never react to hover. Gate hover effects behind `@media (hover: hover) and (pointer: fine)` so touch devices do not get sticky hover. When a pointer driven effect is the signature, touch gets a designed alternative (a slow drift on its own, or a composed still), not an empty space. Previews that open on hover wait for the pointer to settle (delay on enter only).
 
 ## MO-12 Reduced motion
 

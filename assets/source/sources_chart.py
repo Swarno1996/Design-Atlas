@@ -149,10 +149,15 @@ for rank, (c, (x, y, tot, n)) in enumerate(order):
         sides = [((x + r + 6, y - 12, x + r + 6 + tw, y + 8), x + r + 6, "start")]
         if col == RED:
             sides.append(((x - r - 6 - tw, y - 12, x - r - 6, y + 8), x - r - 6, "end"))
+            for gap in (10, 40, 70):  # above, then further above with a leader line
+                sides.append(((x - tw / 2, y - r - gap - 20, x + tw / 2, y - r - gap), x, "middle"))
+            sides.append(((x - tw / 2, y + r + 8, x + tw / 2, y + r + 28), x, "middle"))
         for bx, tx, anchor in sides:
-            if all(bx[2] < l[0] or bx[0] > l[2] or bx[3] < l[1] or bx[1] > l[3] for l in labelled) and cx - R + 10 < bx[0] and bx[2] < cx + R - 10 and all(not (bx[0] - 50 < sx < bx[2] + 50 and bx[1] - 50 < sy < bx[3] + 50) for sx, sy, _ in spos.values()):
+            if all(bx[2] < l[0] or bx[0] > l[2] or bx[3] < l[1] or bx[1] > l[3] for l in labelled) and cx - R + 10 < bx[0] and bx[2] < cx + R - 10 and all(not (bx[0] - 50 < sx < bx[2] + 50 and bx[1] - 50 < sy < bx[3] + 50) for sx, sy, _ in spos.values()) and all(k == c or not (bx[0] - 8 < v[0] < bx[2] + 8 and bx[1] - 8 < v[1] < bx[3] + 8) for k, v in cpos.items()):
                 labelled.append(bx)
-                body.append(text(tx, y + 6, label, "italic", 21, col, anchor, opacity=0.92))
+                if bx[3] < y - r - 12:
+                    body.append(stroke(jitter_line([(x, y - r - 3), (x, bx[3] + 2)], 0.4, "lead" + c), 0.9, "lead" + c, color=col, taper=0.1))
+                body.append(text(tx, bx[3] - 2, label, "italic", 21, col, anchor, opacity=0.92))
                 break
 
 umax = max(units.values())
