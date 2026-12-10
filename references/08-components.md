@@ -75,4 +75,6 @@ For a component with several states, build a small story gallery: one story per 
 
 ## CM-12 Parts from catalogs and design systems
 
+Choose from a catalog by evidence. One focused search per screen, section or component, naming the kind of product and leaving out style words; at least three searches for a page. Open the previews, never choose from a name, and compare at least three. Take structure and behaviour, never the catalog's visual style: the feeling comes from the reference point (RP-05), the values from the tokens. The exception is a design system the project already uses (Astryx below); its style is the project's. Fetch code only for the part you will use, and tell the user which references shaped it.
+
 A component taken from a marketplace, a registry or a generator is adapted before it ships: the project's tokens instead of its colours and radii, all states (CM-04), the project's icon set (CM-10), real copy. Logos come from the brand's real marks (a logo search tool, the brand's own files), never redrawn. With a design system such as Astryx, start each page from one of its templates, read a component's props before using it, and before delivering, reread every file and replace any raw `div` or `span`, imported stylesheet, hard coded hex or px value with the system's component or token. Deliver the build, not a description of it.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0, 10 December 2026
+
+- Mapped four more sources with Atlas Mapper and rechecked 21st-dev/magic-mcp, which now ships nine skills; added only what the Atlas lacked: pmndrs/react-three-fiber, rdev/liquid-glass-react, ruucm/shadergradient and collidingScopes/liquid-logo.
+- New rules: SG-10 material effects (glass, shader gradients, liquid marks) only when a reference asks, and how to build each; FL-24 the budget for canvas, WebGL and shader scenes; CO-09 colour through a 3D renderer; CT-10 3D, shader and glass libraries.
+- Extended: choosing from a catalog by evidence (CM-12); new patterns in the use layer need references (SG-05); after a rejection, go back to the user's words (RP-10); proof kept apart from taste in reviews (RV-06); `21st review` as a detector (CT-05); 21st's own skills defer to this skill's process (CT-09); product and launch videos out of scope (CT-07); cross references from DQ-14 and SG-04 to SG-10.
+- Routing for 3D, shader, glass and animated logo work in `SKILL.md`.
+- Licenses and notices for the four sources. Sources map redrawn with seventeen sources and three new concepts; all three plates redrawn, and the hero plate now counts its rules from the module files.
+
 ## 0.5.1, 6 December 2026
 
 - `sources-map/`: the Atlas Mapper map of the thirteen source repositories (chart, overlap, families), moved here from the Atlas Mapper repo, where it did not belong. Redrawn with a newer Atlas Mapper that no longer counts license files as content.

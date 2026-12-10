@@ -45,7 +45,7 @@ People recognise human making by controlled irregularity. Give every identity su
 - **Made marks:** a drawing, lettering, a stamp, a scan, a photograph taken by a person for this subject. One per page is enough.
 - **Asymmetry with an anchor:** compositions that lean, held by a strong grid line, rather than centred blocks.
 
-Machine signs to avoid unless the subject is literally about them: glowing particle networks, perfect gradient orbs, uniform hairline grids, symmetrical centred stacks, glass blur, and evenly spaced dots.
+Machine signs to avoid unless the subject is literally about them: glowing particle networks, perfect gradient orbs, uniform hairline grids, symmetrical centred stacks, glass blur, and evenly spaced dots. When a reference point asks for glass or a moving gradient, SG-10 says how to earn it.
 
 ## SG-05 Spend originality where it is felt, keep convention where it is used
 
@@ -55,6 +55,8 @@ Machine signs to avoid unless the subject is literally about them: glowing parti
 | Use: navigation, forms, buttons, tables, states, error messages, focus | Conventional. Originality here costs the user time (08, 10). |
 
 A page that is original everywhere is tiring; a page that is original nowhere is invisible. Within the identity layer, put the richness into one or two moments of content (a rendered object, a chart drawn with care, a scene from the subject's world) and keep the chrome around them quiet, so the moment reads at once.
+
+In the use layer, do not invent. A pattern the project does not have yet (a coloured block, a badge style, a new navigation) needs real references that already do it, and three that agree; a pattern only one has is an opinion. The identity layer is where nothing needs a precedent.
 
 ## SG-06 Separation by composition, not by rules
 
@@ -71,3 +73,13 @@ Write the signature as the first section of `DESIGN.md`: what it is, the data or
 ## SG-09 The designer question
 
 Before committing, ask: what would a designer who loves this trade do here that a model would not? Look for the specific, the local, the slightly odd. If the answer is "nothing", the direction is not finished.
+
+## SG-10 Material effects, only when a reference asks
+
+Glass, moving shader gradients and liquid metal marks are machine signs by default (SG-04, DQ-14). They are earned only when a reference point names the material, or when the platform the product lives on already speaks it (an app that sits beside Apple's Liquid Glass controls). Then build the real thing, once, on the surface the reference points to:
+
+- **Glass refracts.** Real glass bends what is behind it: a displacement map with a slight colour split, over a light backdrop blur. Blur alone is frosting, the decorative version. Put it where something with detail sits behind it, on one or two surfaces (a navigation bar, a control dock), never on every card. Over a light ground add a dark tint and a deeper shadow so text stays readable, and check contrast against the busiest part of what shows through (FL-01). Safari and Firefox show only the blur, so the frosted fallback must look intended on its own.
+- **A shader gradient comes from the palette.** Take its colours from the colour tokens, keep the speed slow, turn grain on so the surface is not a perfect orb (SG-04), and let it be the page's one effect (MD-03). Save its settings as one string (shadergradient writes them as a URL) in `DESIGN.md`, so the same gradient can be rebuilt.
+- **A liquid mark starts from the real logo.** Animate the brand's own file (DR-12), clean and high in contrast, and keep the still mark for small sizes, the favicon and reduced motion. Where live WebGL is too heavy or cannot run (social images, email, a video header), export the animation as video or a still and ship that.
+
+Build each one alone first (RP-07) and give it the budget in FL-24.

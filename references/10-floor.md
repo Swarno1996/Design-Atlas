@@ -63,3 +63,15 @@ Owner of: accessibility, keyboard, touch, performance, browser surfaces, i18n an
 - **FL-21** Grid tracks that hold images use `minmax(0, 1fr)`; display headings carry `overflow-wrap: break-word; min-width: 0` so a long word never pushes the page wide.
 - **FL-22** The container is capped and centred: on a 1920px screen the gutters grow while the measure and the grids keep their size.
 - **FL-23** Content is visible with scripting off and before any reveal runs: an entrance animates from a visible state, or is applied only after script has run.
+
+## Canvas, WebGL and shader scenes
+
+- **FL-24** A canvas or 3D scene is a guest on the page, budgeted like an image:
+  - Render on demand when the scene can come to rest (react-three-fiber `frameloop="demand"`, a new frame only when something changes); ambient scenes follow "loops sleep" (MO-16).
+  - Cap the pixel ratio at 2 (`dpr={[1, 2]}`), and lower it or drop heavy effects while the device struggles or the scene moves (a performance monitor, movement regression).
+  - Keep draw calls to a few hundred: reuse geometries and materials, instance repeated objects, show less detail far from the camera.
+  - Load a light version first and the full one after. To hide a scene, toggle its visibility; mounting it again recompiles everything.
+  - Move things by frame time (`delta`), never by a fixed step per frame, so the speed is the same on a 60Hz and a 120Hz screen.
+  - A decorative canvas is `aria-hidden`, ignores the pointer unless it is the interface, and unmounts off screen to free the GPU.
+  - The server renders a still fallback (the palette colour or an image of the scene) in the same box, so the layout holds before WebGL starts and where it never does (FL-23). Keep the rest of the page server rendered.
+  - Under reduced motion it freezes, and an ambient scene that runs longer than 5 seconds has a pause control (FL-11).

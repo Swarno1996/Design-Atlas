@@ -1,5 +1,10 @@
-"""The Design Atlas drawn as a chart: fifteen modules as territories, the working loop as a voyage."""
+"""The Design Atlas drawn as a chart: the modules as territories, the working loop as a voyage.
+
+usage: python3 atlas_map.py out.svg [repo root]   (the scale counts the rules in references/)
+"""
 import math
+import os
+import re
 import sys
 import numpy as np
 from scipy.spatial import Voronoi
@@ -255,7 +260,12 @@ out.append(text(x0, y0 - 18, "Scale of rules", "italic", 21, INK, "start"))
 for k in range(8):
     fill = INK if k % 2 == 0 else PAPER
     out.append('<rect x="%s" y="%s" width="40" height="9" fill="%s" stroke="%s" stroke-width="1.2"/>' % (x0 + k * 40, y0, fill, INK))
-for k, lab in [(0, "0"), (4, "102"), (8, "203")]:
+ROOT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+NRULES = 0
+for f in sorted(os.listdir(os.path.join(ROOT, "references"))):
+    if re.match(r"\d\d-.*\.md$", f):
+        NRULES += len(re.findall(r"^(?:#+\s+|-\s+\*\*)[A-Z]{2}-\d\d\b", open(os.path.join(ROOT, "references", f)).read(), re.M))
+for k, lab in [(0, "0"), (4, str(round(NRULES / 2))), (8, str(NRULES))]:
     out.append(text(x0 + k * 40, y0 + 34, lab, "roman", 20, INK, "middle"))
 
 # cartouche
