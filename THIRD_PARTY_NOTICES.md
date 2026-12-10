@@ -21,6 +21,7 @@ Design Atlas is an original synthesis. Its rules are rewritten in its own words 
 | rdev/liquid-glass-react | Copyright 2025 Max Rovensky | MIT | `licenses/liquid-glass-react.MIT.txt` |
 | ruucm/shadergradient | ruucm, stone-skipper | MIT (stated in its README and package files) | upstream repository |
 | collidingScopes/liquid-logo | Copyright (c) 2025 Alan Ang | MIT | `licenses/liquid-logo.MIT.txt` |
+| Motionsites-AI/claude-skill (MotionSites web builder; instructions and references only, not its examples or media) | Copyright (c) 2026 MotionSites | MIT for instructions, references and scripts; examples and media are not redistributable | `licenses/motionsites.MIT-and-restricted.txt` |
 
 `sources-map/atlas.html` and `sources-map/atlas.json` quote short sample lines from the projects above, unchanged, to show where each concept appears.
 

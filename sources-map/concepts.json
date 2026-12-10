@@ -167,6 +167,9 @@
   ],
   "moving-gradients": [
    "re:shader ?gradient|moving gradient|mesh gradient|gradient orbs?"
+  ],
+  "background-video": [
+   "re:background video|hero video|muted autoplay|autoplay muted|playsinline|\\bfootage\\b|\\bposter\\b"
   ]
  }
 }

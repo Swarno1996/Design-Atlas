@@ -32,7 +32,7 @@ Every block sits on the container lines or the grid's columns; left and right co
 
 ## LY-08 Sections on marketing pages
 
-- The hero owns the first viewport alone, with the main action inside it. Its headline, one sentence and primary action are all visible at 1280 by 800 without scrolling. One idea per screen: each section is one or two screens tall at 1440 by 900, and no neighbouring heading peeks into its screen.
+- The hero owns the first viewport alone, with the main action inside it. Its headline, one sentence and primary action are all visible at 1280 by 800 without scrolling; height queries (around `max-height: 850px` and `720px`) keep a one screen hero whole on short laptops. One idea per screen: each section is one or two screens tall at 1440 by 900, and no neighbouring heading peeks into its screen.
 - A section is one idea, with its heading first. A long page alternates compositions; never the same structure twice in a row.
 - No section is half empty or sparse. Rough guide: 60 to 80 words per screen outside product mockups.
 - Numbered markers (01, 02, 03) only when the content is a real sequence.
@@ -66,3 +66,15 @@ Name what a visitor comes to do (subscribe, book, visit, attend, buy, try, sign 
 ## LY-15 Page invariants
 
 One primary button style, one container width, one column gap below the hero, one radius per nesting level, and never more centred heading groups than left aligned ones. A second value for any of these needs a reason written in `DESIGN.md`.
+
+## LY-16 Footage and photographs behind text
+
+When a picture or a clip sits behind the words, compose the two together:
+
+- **Choose for the layout.** One subject, one continuous shot with nothing entering or leaving, a calm empty zone where the copy will sit for the whole loop, edges that fall off to one flat colour, and no text, logos or watermark inside the footage.
+- **The page takes the footage's edge colour,** so it needs no overlay and no seam.
+- **Text and subject never collide.** Move the picture first (`object-position`, oversize to 110 to 120 percent, an offset) before shrinking or moving the text.
+- **Protect text without a wash.** In order: put the copy over the calm area, fade the footage into the page colour with a long eased gradient (two stops band), a light blur band or a soft text shadow behind small text. A flat 50 percent black layer over the whole clip is a default to question. Contrast is checked at the busiest frame (FL-01).
+- **On phones,** re-aim the crop for portrait, or move the clip below the copy in a square frame.
+
+Pictures still follow the share in LY-08; the technical floor is FL-25.

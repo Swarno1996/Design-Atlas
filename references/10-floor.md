@@ -75,3 +75,18 @@ Owner of: accessibility, keyboard, touch, performance, browser surfaces, i18n an
   - A decorative canvas is `aria-hidden`, ignores the pointer unless it is the interface, and unmounts off screen to free the GPU.
   - The server renders a still fallback (the palette colour or an image of the scene) in the same box, so the layout holds before WebGL starts and where it never does (FL-23). Keep the rest of the page server rendered.
   - Under reduced motion it freezes, and an ambient scene that runs longer than 5 seconds has a pause control (FL-11).
+
+## Background video
+
+- **FL-25** Video behind or inside a section (composition in LY-16):
+  - `muted autoplay loop playsinline` together, and `video.muted = true` set in script as well, or iOS will not autoplay it. A `poster` from its first frame.
+  - The first CSS rule sets the page colour on `html` and `body`, and the section behind the video has the footage's edge colour, so nothing flashes white before the first frame. The video fades in on `loadeddata`, never animated with CSS transitions after that.
+  - Pause it when it leaves the screen (IntersectionObserver). Under reduced motion it shows the poster and stays still; a clip that runs longer than 5 seconds has a pause control (FL-11).
+  - Encode for the web: H.264 MP4, about 1920 wide at 24fps, no audio track, fast start, a smaller version for phones. Streamed (HLS) video is capped to the player's size so a phone never pulls 4K.
+  - A clip with a visible jump at its loop point is hidden with a fade, a crossfade or a forward and back loop, or replaced.
+  - Video scrubbed by scroll or pointer: one seek at a time (set the next only after `seeked`), short keyframe intervals so seeks land, desktop with a fine pointer only, autoplay or a still on touch. It counts as one of the page's moments (MO-13).
+  - Check every media URL loads before relying on it; never invent one.
+
+## Third party code
+
+- **FL-26 BAN** No unchecked third party code. Every package, CDN script, font loader, plugin, MCP server or skill added to a project is checked first: pinned to an exact version, audited against an advisory database (npm audit, OSV, GitHub advisories) with no known high or critical advisory open, taken from the official publisher (watch for look-alike names), and free of install scripts that fetch or run more code. CDN scripts carry an `integrity` hash with `crossorigin`, or are served from the project. Never pipe a downloaded script into a shell. Commit the lockfile.

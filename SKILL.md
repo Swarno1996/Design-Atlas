@@ -50,6 +50,8 @@ Classify on three axes, then load only the modules the route names.
 | Review, critique, audit | 12, plus the modules its findings touch |
 | Copy and microcopy | 09 |
 | Design system or tokens | 03, 04, 05, 13 (to persist it) |
+| Background or hero video | 02 (MD-03: the kind decides the imagery), 06 (LY-16), 10 (FL-25) |
+| Adding a package, CDN script, plugin, MCP server or new source | 10 (FL-26), 13 (LN-06) before anything else |
 | 3D scene, shader gradient, glass or an animated logo | 00 (a reference must ask for it), 15 (SG-10), RP-07 to build it alone, 05 (CO-09), 10 (FL-24), 14 (CT-10) |
 | "It looks generic", "like every other site" | 00 to get a reference point, then 15, then 11 |
 | "Make it better" with no detail | 12 first to find what is actually wrong, then route by finding |
@@ -69,11 +71,11 @@ Each concept is owned by one module. Other modules may point to it but never res
 | Token layers, spacing unit, radius scale, depth strategy, dark mode mechanics | 03-system |
 | Typeface choice, type scale, measure, line height, numerals | 04-typography |
 | Palette strategy, color roles, OKLCH, contrast tuning, colour through 3D renderers | 05-color |
-| Hierarchy, focal point, composition, density, rhythm, sections, the visitor's job and the category's anatomy, page invariants | 06-layout |
+| Hierarchy, focal point, composition, density, rhythm, sections, the visitor's job and the category's anatomy, page invariants, footage and photographs behind text | 06-layout |
 | Whether to animate, easing, duration, springs, gestures, stagger, pointer reactive figures, motion performance | 07-motion |
 | Native vs primitive vs custom, libraries, states, forms, overlays | 08-components |
 | Interface writing, labels, errors, empty states, case | 09-copy |
-| Accessibility, keyboard, touch, performance, browser surfaces, layout safety, canvas and WebGL scenes, i18n, hard bans | 10-floor |
+| Accessibility, keyboard, touch, performance, browser surfaces, layout safety, canvas and WebGL scenes, background video, third party code, i18n, hard bans | 10-floor |
 | Recognized AI defaults and how to question them | 11-defaults-to-question |
 | Critique, audit, worst-case data, browser verification, finish gate, fresh reviewer, verification budget, refinement pass order, review format | 12-review |
 | DESIGN.md, TASTE.md, capturing corrections, adding new sources | 13-learning |

@@ -74,7 +74,7 @@ Canvas, WebGL, generative art and heavy motion are built first as a standalone c
 
 ## RP-08 Build through a draft
 
-Build in a draft, branch or preview, never straight to production. When the build runs through an AI app builder (Lovable, v0, Bolt), each message costs credits: send finished component files to be pasted exactly, keep instructions numbered and small, and fix with one targeted change after a diagnosis rather than a broad "improve it". Wait until the preview actually shows the new commit before reviewing it.
+Build in a draft, branch or preview, never straight to production. When the build runs through an AI app builder (Lovable, v0, Bolt), each message costs credits: send finished component files to be pasted exactly, keep instructions numbered and small, and fix with one targeted change after a diagnosis rather than a broad "improve it". Wait until the preview actually shows the new commit before reviewing it. When the deliverable is a prompt for a builder rather than code, open with the stack line that builder expects (Lovable: React, Vite, TypeScript, Tailwind, shadcn/ui, tokens as HSL variables in `index.css`), spell out every line of copy and every media URL, give values instead of adjectives, and end with the "Do not add" constraints.
 
 ## RP-09 Review against the references and the purpose
 
