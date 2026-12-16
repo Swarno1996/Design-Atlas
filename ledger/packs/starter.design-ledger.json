@@ -1,0 +1,2338 @@
+{
+ "format": "ai-blueprint",
+ "version": "1.0",
+ "id": "bp_design_ledger_20261216",
+ "created": "2026-12-16T19:14:29Z",
+ "title": "starter",
+ "ledger_pack": {
+  "version": 1,
+  "type": "design-ledger",
+  "name": "starter",
+  "for": "others",
+  "ledger_id": "dl_designatlas",
+  "licence": "Apache-2.0",
+  "note": "Seventeen public sites and templates, read on 15 December 2026, and fourteen rules. Facts and notes only: no pictures, code or text of those sites.",
+  "checksum": "63011e6bc4b651b3f694cba5dff995523477bca4a15232b828cda531727de201"
+ },
+ "source": {
+  "system": "design-ledger",
+  "account_label": "starter",
+  "surfaces": [
+   "ledger"
+  ]
+ },
+ "scope": {
+  "included": [
+   "design-ledger/*"
+  ],
+  "excluded": [],
+  "gaps": []
+ },
+ "nodes": [
+  {
+   "id": "k_f2fccdd86f90",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "spacex.com",
+   "body": "SpaceX, space launch company. Tags: dark, film, launch, rocket, space, technology. picture: film, full screen film of the rocket.  title: din sans, D-DIN, 3.65vw, weight 400, lines 1.06, 3 words.  text: din sans, D-DIN, 0.83vw, weight 400.  motion: film plays, the rocket.  colour: dark, colour in the picture.  place: low left, low left, nothing else on the screen.  buttons: one plain, one small white rectangle, black text. Why: The rocket is the drama. The headline is a caption to it.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "spacex",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "SpaceX",
+    "url": "https://www.spacex.com",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "space launch company",
+    "tags": [
+     "dark",
+     "film",
+     "launch",
+     "rocket",
+     "space",
+     "technology"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "film",
+      "is": "full screen film of the rocket"
+     },
+     "title": {
+      "kind": "din sans",
+      "is": "D-DIN",
+      "px": 70,
+      "vw": 3.65,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.06,
+      "words": 3,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "din sans",
+      "is": "D-DIN",
+      "px": 16,
+      "vw": 0.83,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.2,
+      "case": "sentence"
+     },
+     "motion": {
+      "kind": "film plays",
+      "is": "the rocket"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "low left",
+      "is": "low left, nothing else on the screen"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one small white rectangle, black text"
+     }
+    },
+    "why": "The rocket is the drama. The headline is a caption to it.",
+    "type": "reference",
+    "key": "spacex"
+   }
+  },
+  {
+   "id": "k_d0acb4c926a5",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "axiomspace.com",
+   "body": "Axiom Space, space station builder. Tags: 3d, dark, earth, planet, space, station, window. picture: 3d world, a station over the curve of the Earth.  title: neutral sans, Public Sans, 3.75vw, weight 300, lines 1.1, 4 words.  text: neutral sans, Public Sans, 0.83vw, weight 400.  colour: dark, colour in the picture.  place: left, left, in the empty part of the sky.  buttons: none, none in the hero. Why: Light type leaves the thin bright line of the atmosphere as the sharpest thing on the page.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "axiom",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Axiom Space",
+    "url": "https://www.axiomspace.com",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "space station builder",
+    "tags": [
+     "3d",
+     "dark",
+     "earth",
+     "planet",
+     "space",
+     "station",
+     "window"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d world",
+      "is": "a station over the curve of the Earth"
+     },
+     "title": {
+      "kind": "neutral sans",
+      "is": "Public Sans",
+      "px": 72,
+      "vw": 3.75,
+      "weight": 300,
+      "track_em": 0,
+      "line_height": 1.1,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neutral sans",
+      "is": "Public Sans",
+      "px": 16,
+      "vw": 0.83,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.5,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "left",
+      "is": "left, in the empty part of the sky"
+     },
+     "buttons": {
+      "kind": "none",
+      "is": "none in the hero"
+     }
+    },
+    "why": "Light type leaves the thin bright line of the atmosphere as the sharpest thing on the page.",
+    "type": "reference",
+    "key": "axiom"
+   }
+  },
+  {
+   "id": "k_754572c4ac77",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "vastspace.com",
+   "body": "Vast, space station builder. Tags: hatch, photograph, rocket, space, station, technology. picture: photograph, full screen photograph of a station hatch.  title: neo grotesque, Owners, 4vw, weight 500, spacing -0.03em, lines 1, 4 words.  text: neo grotesque, Owners Text, 0.73vw, weight 400.  place: low left.  buttons: none, none in the hero. Why: The round hatch fills the screen; the words take one corner.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "vast",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Vast",
+    "url": "https://www.vastspace.com",
+    "seen": "face measured, size by eye",
+    "date": "2026-12-15",
+    "subject": "space station builder",
+    "tags": [
+     "hatch",
+     "photograph",
+     "rocket",
+     "space",
+     "station",
+     "technology"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "photograph",
+      "is": "full screen photograph of a station hatch"
+     },
+     "title": {
+      "kind": "neo grotesque",
+      "is": "Owners",
+      "vw": 4.0,
+      "weight": 500,
+      "track_em": -0.03,
+      "line_height": 1.0,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neo grotesque",
+      "is": "Owners Text",
+      "px": 14,
+      "vw": 0.73,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.3,
+      "case": "sentence"
+     },
+     "place": {
+      "kind": "low left",
+      "is": "low left"
+     },
+     "buttons": {
+      "kind": "none",
+      "is": "none in the hero"
+     }
+    },
+    "why": "The round hatch fills the screen; the words take one corner.",
+    "type": "reference",
+    "key": "vast"
+   }
+  },
+  {
+   "id": "k_7aa489454385",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "neuralink.com",
+   "body": "Neuralink, brain interface. Tags: ai, brain, dark, film, medical, neural, technology. picture: film, full screen film of people.  title: neutral sans, Untitled Sans, 4.58vw, weight 300, spacing -0.04em, lines 1, 6 words.  text: neutral sans, Untitled Sans, 0.78vw, weight 400.  motion: film plays, people.  colour: dark, colour in the picture.  place: low left, low left, two lines.  buttons: one plain, one white pill, black text. Why: Large but light: size gives presence, the 300 weight and tight spacing keep it calm.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "neuralink",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Neuralink",
+    "url": "https://neuralink.com",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "brain interface",
+    "tags": [
+     "ai",
+     "brain",
+     "dark",
+     "film",
+     "medical",
+     "neural",
+     "technology"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "film",
+      "is": "full screen film of people"
+     },
+     "title": {
+      "kind": "neutral sans",
+      "is": "Untitled Sans",
+      "px": 88,
+      "vw": 4.58,
+      "weight": 300,
+      "track_em": -0.04,
+      "line_height": 1.0,
+      "words": 6,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neutral sans",
+      "is": "Untitled Sans",
+      "px": 15,
+      "vw": 0.78,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.5,
+      "case": "sentence"
+     },
+     "motion": {
+      "kind": "film plays",
+      "is": "people"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "low left",
+      "is": "low left, two lines"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one white pill, black text"
+     }
+    },
+    "why": "Large but light: size gives presence, the 300 weight and tight spacing keep it calm.",
+    "type": "reference",
+    "key": "neuralink"
+   }
+  },
+  {
+   "id": "k_22adb23612a7",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "peachweb.io",
+   "body": "Peachweb, 3D website builder. Tags: 3d, builder, colour, software, webgl, world. picture: 3d world, a full screen 3D landscape.  title: neo grotesque, Neue Haas Display Roman, 5vw, weight 400, spacing -0.016em, lines 1, 4 words.  text: neo grotesque, Neue Haas Display Roman, 0.94vw, weight 400.  place: low left.  buttons: plain and outlined, one white, one outlined, both small. Why: A plain face over a rich world. One single word further down is set in an italic serif, and only one.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "peachweb",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Peachweb",
+    "url": "https://peachweb.io",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "3D website builder",
+    "tags": [
+     "3d",
+     "builder",
+     "colour",
+     "software",
+     "webgl",
+     "world"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d world",
+      "is": "a full screen 3D landscape"
+     },
+     "title": {
+      "kind": "neo grotesque",
+      "is": "Neue Haas Display Roman",
+      "px": 96,
+      "vw": 5.0,
+      "weight": 400,
+      "track_em": -0.016,
+      "line_height": 1.0,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neo grotesque",
+      "is": "Neue Haas Display Roman",
+      "px": 18,
+      "vw": 0.94,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.33,
+      "case": "sentence"
+     },
+     "place": {
+      "kind": "low left",
+      "is": "low left"
+     },
+     "buttons": {
+      "kind": "plain and outlined",
+      "is": "one white, one outlined, both small"
+     }
+    },
+    "why": "A plain face over a rich world. One single word further down is set in an italic serif, and only one.",
+    "type": "reference",
+    "key": "peachweb"
+   }
+  },
+  {
+   "id": "k_ae70e4d41ae0",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "lusion.co",
+   "body": "Lusion, 3D web studio. Tags: 3d, agency, light, portfolio, studio, webgl. picture: 3d world, a 3D scene, then white space.  title: neo grotesque, Aeonik, 10vw, weight 400, spacing -0.02em, lines 1, 2 words.  text: neo grotesque, Aeonik, 0.99vw, weight 400.  colour: light, plain.  place: alone on its screen, alone on its own screen. Why: It goes this big only where there is no picture beside it and only two words to say.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "lusion",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Lusion",
+    "url": "https://lusion.co",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "3D web studio",
+    "tags": [
+     "3d",
+     "agency",
+     "light",
+     "portfolio",
+     "studio",
+     "webgl"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d world",
+      "is": "a 3D scene, then white space"
+     },
+     "title": {
+      "kind": "neo grotesque",
+      "is": "Aeonik",
+      "px": 192,
+      "vw": 10.0,
+      "weight": 400,
+      "track_em": -0.02,
+      "line_height": 1.0,
+      "words": 2,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neo grotesque",
+      "is": "Aeonik",
+      "px": 19,
+      "vw": 0.99,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.2,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "light, plain"
+     },
+     "place": {
+      "kind": "alone on its screen",
+      "is": "alone on its own screen"
+     }
+    },
+    "why": "It goes this big only where there is no picture beside it and only two words to say.",
+    "type": "reference",
+    "key": "lusion"
+   }
+  },
+  {
+   "id": "k_4c4f6d66660c",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "linear.app",
+   "body": "Linear, software for product teams. Tags: app, dark, dashboard, saas, software, tool. picture: product screen, the product's own screen.  title: neutral sans, Inter Variable, 2.29vw, weight 590, spacing -0.01em, lines 1, 9 words.  text: neutral sans, Inter Variable, 0.68vw, weight 400, spacing -0.01em.  colour: dark, plain.  place: left, left, above the product.  buttons: one plain, one white pill, one dark pill. Why: A tool shows itself; the type is the same size as a good heading, not a poster.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "linear",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Linear",
+    "url": "https://linear.app",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "software for product teams",
+    "tags": [
+     "app",
+     "dark",
+     "dashboard",
+     "saas",
+     "software",
+     "tool"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "product screen",
+      "is": "the product's own screen"
+     },
+     "title": {
+      "kind": "neutral sans",
+      "is": "Inter Variable",
+      "px": 44,
+      "vw": 2.29,
+      "weight": 590,
+      "track_em": -0.01,
+      "line_height": 1.0,
+      "words": 9,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neutral sans",
+      "is": "Inter Variable",
+      "px": 13,
+      "vw": 0.68,
+      "weight": 400,
+      "track_em": -0.01,
+      "line_height": 1.23,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "dark, plain"
+     },
+     "place": {
+      "kind": "left",
+      "is": "left, above the product"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one white pill, one dark pill"
+     }
+    },
+    "why": "A tool shows itself; the type is the same size as a good heading, not a poster.",
+    "type": "reference",
+    "key": "linear"
+   }
+  },
+  {
+   "id": "k_253771079be8",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/templates",
+   "body": "GetLayers, website template gallery. Tags: dark, gallery, library, software, templates. picture: gallery, rows of template previews.  title: neutral sans, General Sans, 2.5vw, weight 300, spacing -0.03em, lines 1.06, 3 words.  text: neutral sans, Onest, 0.78vw, weight 400.  colour: dark, colour in the picture.  place: top left.  buttons: glass, dark glass pills, one lit edge. Why: The previews are loud, so the frame around them whispers.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "getlayers",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "GetLayers",
+    "url": "https://www.getlayers.ai/templates",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "website template gallery",
+    "tags": [
+     "dark",
+     "gallery",
+     "library",
+     "software",
+     "templates"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "gallery",
+      "is": "rows of template previews"
+     },
+     "title": {
+      "kind": "neutral sans",
+      "is": "General Sans",
+      "px": 48,
+      "vw": 2.5,
+      "weight": 300,
+      "track_em": -0.03,
+      "line_height": 1.06,
+      "words": 3,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neutral sans",
+      "is": "Onest",
+      "px": 15,
+      "vw": 0.78,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.4,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "top left",
+      "is": "top left"
+     },
+     "buttons": {
+      "kind": "glass",
+      "is": "dark glass pills, one lit edge"
+     }
+    },
+    "why": "The previews are loud, so the frame around them whispers.",
+    "type": "reference",
+    "key": "getlayers"
+   }
+  },
+  {
+   "id": "k_58b2a3182e85",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "textura.agency",
+   "body": "Textura, creative studio. Tags: agency, art, dark, portfolio, studio. picture: plain ground, black with fine grain.  title: classical serif, Gilda Display, 4.17vw, weight 400, lines 1.2, 2 words.  text: humanist sans, Lato, 0.83vw, weight 300.  colour: dark, plain.  place: centred.  buttons: one plain, one soft pill. Why: A fine serif for short titles, a light sans for everything else. The serif never carries a paragraph.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "textura",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Textura",
+    "url": "https://textura.agency",
+    "seen": "measured",
+    "date": "2026-12-15",
+    "subject": "creative studio",
+    "tags": [
+     "agency",
+     "art",
+     "dark",
+     "portfolio",
+     "studio"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "plain ground",
+      "is": "black with fine grain"
+     },
+     "title": {
+      "kind": "classical serif",
+      "is": "Gilda Display",
+      "px": 80,
+      "vw": 4.17,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.2,
+      "words": 2,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "humanist sans",
+      "is": "Lato",
+      "px": 16,
+      "vw": 0.83,
+      "weight": 300,
+      "track_em": 0,
+      "line_height": 1.3,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "dark, plain"
+     },
+     "place": {
+      "kind": "centred",
+      "is": "centred"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one soft pill"
+     }
+    },
+    "why": "A fine serif for short titles, a light sans for everything else. The serif never carries a paragraph.",
+    "type": "reference",
+    "key": "textura"
+   }
+  },
+  {
+   "id": "k_e2f05a4b0fd3",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/laocoon",
+   "body": "Laocoon (GetLayers), sculpture showcase. Tags: 3d, art, dark, glow, museum, portfolio, sculpture, space, stars. picture: 3d object, one bronze sculpture turning in the dark, with glowing waves of light and stars.  title: flared display, a thin flared display, looks like Italiana, 8.8vw, weight 400, lines 1.05, 2 words.  text: geometric sans, a light geometric sans, looks like Outfit, 1.2vw, weight 300.  motion: slow turn, the sculpture turns in the dark, waves of light pass it.  colour: dark, colour in the picture.  place: low left, low left, beside the sculpture.  buttons: one plain, one small white pill. Why: The strokes swell and thin like the light on the bronze. Two or three words only; the moment there is a sentence it changes to the sans.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "laocoon",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Laocoon (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/laocoon",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "sculpture showcase",
+    "tags": [
+     "3d",
+     "art",
+     "dark",
+     "glow",
+     "museum",
+     "portfolio",
+     "sculpture",
+     "space",
+     "stars"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d object",
+      "is": "one bronze sculpture turning in the dark, with glowing waves of light and stars"
+     },
+     "title": {
+      "kind": "flared display",
+      "is": "a thin flared display, looks like Italiana",
+      "vw": 8.8,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.05,
+      "words": 2,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "geometric sans",
+      "is": "a light geometric sans, looks like Outfit",
+      "vw": 1.2,
+      "weight": 300,
+      "track_em": 0,
+      "line_height": 1.6,
+      "case": "sentence"
+     },
+     "motion": {
+      "kind": "slow turn",
+      "is": "the sculpture turns in the dark, waves of light pass it"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "low left",
+      "is": "low left, beside the sculpture"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one small white pill"
+     }
+    },
+    "why": "The strokes swell and thin like the light on the bronze. Two or three words only; the moment there is a sentence it changes to the sans.",
+    "type": "reference",
+    "key": "laocoon"
+   }
+  },
+  {
+   "id": "k_79f5af4e3728",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/vesper",
+   "body": "Vesper (GetLayers), AI interface studio. Tags: 3d, ai, brain, dark, galaxy, glow, neural, orb, particles, planet, space. picture: particles, a breathing orb of particles that becomes a galaxy, then a brain.  title: geometric sans, a light geometric sans, 5.5vw, weight 300, spacing -0.02em, lines 1, 4 words.  text: geometric sans, the same light sans, 1.2vw, weight 400.  motion: shape change, a breathing orb becomes a galaxy, then a brain.  colour: dark, colour in the picture.  place: top left, top left, small notes in the corners, the orb alone in the middle.  buttons: one plain, one white rectangle. Why: The orb carries all the colour. Every word is white and thin.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "vesper",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Vesper (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/vesper",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "AI interface studio",
+    "tags": [
+     "3d",
+     "ai",
+     "brain",
+     "dark",
+     "galaxy",
+     "glow",
+     "neural",
+     "orb",
+     "particles",
+     "planet",
+     "space"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "particles",
+      "is": "a breathing orb of particles that becomes a galaxy, then a brain"
+     },
+     "title": {
+      "kind": "geometric sans",
+      "is": "a light geometric sans",
+      "vw": 5.5,
+      "weight": 300,
+      "track_em": -0.02,
+      "line_height": 1.0,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "geometric sans",
+      "is": "the same light sans",
+      "vw": 1.2,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.2,
+      "case": "sentence"
+     },
+     "motion": {
+      "kind": "shape change",
+      "is": "a breathing orb becomes a galaxy, then a brain"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "top left",
+      "is": "top left, small notes in the corners, the orb alone in the middle"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one white rectangle"
+     }
+    },
+    "why": "The orb carries all the colour. Every word is white and thin.",
+    "type": "reference",
+    "key": "vesper"
+   }
+  },
+  {
+   "id": "k_654c024b60af",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/ai-studio",
+   "body": "AI Studio (GetLayers), AI studio. Tags: 3d, ai, dark, neural, particles, software, violet. picture: 3d object, chrome star, violet light, particle sphere.  title: neo grotesque, a neo grotesque, 6vw, weight 500, spacing -0.04em, lines 1, 4 words.  text: neo grotesque, the same neo grotesque, 1.3vw, weight 400.  colour: dark, colour in the picture.  place: left, left, second line in a dimmer tone.  buttons: one plain, one white rectangle. Why: Emphasis comes from dimming a line, not from a second colour.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "ai-studio",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "AI Studio (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/ai-studio",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "AI studio",
+    "tags": [
+     "3d",
+     "ai",
+     "dark",
+     "neural",
+     "particles",
+     "software",
+     "violet"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d object",
+      "is": "chrome star, violet light, particle sphere"
+     },
+     "title": {
+      "kind": "neo grotesque",
+      "is": "a neo grotesque",
+      "vw": 6.0,
+      "weight": 500,
+      "track_em": -0.04,
+      "line_height": 1.0,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neo grotesque",
+      "is": "the same neo grotesque",
+      "vw": 1.3,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.4,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "dark, colour in the picture"
+     },
+     "place": {
+      "kind": "left",
+      "is": "left, second line in a dimmer tone"
+     },
+     "buttons": {
+      "kind": "one plain",
+      "is": "one white rectangle"
+     }
+    },
+    "why": "Emphasis comes from dimming a line, not from a second colour.",
+    "type": "reference",
+    "key": "ai-studio"
+   }
+  },
+  {
+   "id": "k_e3e14f0913ff",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/lumi-re",
+   "body": "Lumiere (GetLayers), jewellery shop. Tags: fashion, jewellery, light, luxury, photograph, product, shop. picture: photograph, a pendant in a ring of photographs on cream.  title: high contrast serif, a narrow high contrast serif with an italic first letter, 5vw, weight 400, spacing -0.02em, lines 1, 4 words.  text: neutral sans, a light sans, 1.1vw, weight 400.  colour: light, plain.  place: left, left, level with the pendant. Why: Thin joins and round drops like the jewellery itself.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "lumiere",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Lumiere (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/lumi-re",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "jewellery shop",
+    "tags": [
+     "fashion",
+     "jewellery",
+     "light",
+     "luxury",
+     "photograph",
+     "product",
+     "shop"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "photograph",
+      "is": "a pendant in a ring of photographs on cream"
+     },
+     "title": {
+      "kind": "high contrast serif",
+      "is": "a narrow high contrast serif with an italic first letter",
+      "vw": 5.0,
+      "weight": 400,
+      "track_em": -0.02,
+      "line_height": 1.0,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neutral sans",
+      "is": "a light sans",
+      "vw": 1.1,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.4,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "light, plain"
+     },
+     "place": {
+      "kind": "left",
+      "is": "left, level with the pendant"
+     }
+    },
+    "why": "Thin joins and round drops like the jewellery itself.",
+    "type": "reference",
+    "key": "lumiere"
+   }
+  },
+  {
+   "id": "k_4a56eb9603a3",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/soda",
+   "body": "Soda (GetLayers), soft drink. Tags: 3d, colour, drink, food, playful, product. picture: 3d object, one can with fruit flying round it.  title: brush script, a heavy brush script, 9vw, weight 700, lines 0.9, 2 words.  text: neutral sans, a light sans, 1.1vw, weight 400.  motion: carousel turn, fruit flies round the can.  place: corners, two corners, over and behind the can. Why: The lettering belongs on the can: it is the product's own voice.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "soda",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Soda (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/soda",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "soft drink",
+    "tags": [
+     "3d",
+     "colour",
+     "drink",
+     "food",
+     "playful",
+     "product"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d object",
+      "is": "one can with fruit flying round it"
+     },
+     "title": {
+      "kind": "brush script",
+      "is": "a heavy brush script",
+      "vw": 9.0,
+      "weight": 700,
+      "track_em": 0,
+      "line_height": 0.9,
+      "words": 2,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neutral sans",
+      "is": "a light sans",
+      "vw": 1.1,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.4,
+      "case": "sentence"
+     },
+     "motion": {
+      "kind": "carousel turn",
+      "is": "fruit flies round the can"
+     },
+     "place": {
+      "kind": "corners",
+      "is": "two corners, over and behind the can"
+     }
+    },
+    "why": "The lettering belongs on the can: it is the product's own voice.",
+    "type": "reference",
+    "key": "soda"
+   }
+  },
+  {
+   "id": "k_e5407f1545bb",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/leeward",
+   "body": "Leeward (GetLayers), wind energy. Tags: energy, landscape, light, nature, photograph. picture: photograph, a wide landscape photograph.  title: neo grotesque, a neo grotesque, 9.5vw, weight 400, spacing -0.05em, lines 0.9, 1 words.  text: neo grotesque, the same neo grotesque, 1.3vw, weight 400.  colour: light, colour in the picture.  place: low left, low left on the photograph. Why: One word may be large because it is one word.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "leeward",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Leeward (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/leeward",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "wind energy",
+    "tags": [
+     "energy",
+     "landscape",
+     "light",
+     "nature",
+     "photograph"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "photograph",
+      "is": "a wide landscape photograph"
+     },
+     "title": {
+      "kind": "neo grotesque",
+      "is": "a neo grotesque",
+      "vw": 9.5,
+      "weight": 400,
+      "track_em": -0.05,
+      "line_height": 0.9,
+      "words": 1,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "neo grotesque",
+      "is": "the same neo grotesque",
+      "vw": 1.3,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.4,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "light, colour in the picture"
+     },
+     "place": {
+      "kind": "low left",
+      "is": "low left on the photograph"
+     }
+    },
+    "why": "One word may be large because it is one word.",
+    "type": "reference",
+    "key": "leeward"
+   }
+  },
+  {
+   "id": "k_bd850723eaf8",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/artefakt",
+   "body": "Artefakt (GetLayers), technical jacket. Tags: 3d, dark, fashion, grid, product, technical. picture: 3d object, the layers of the cloth, floating apart.  title: machine face, a dotted machine face, 3.4vw, weight 400, spacing 0.02em, lines 1.15, 4 words.  text: machine face, the same machine face, 1.2vw, weight 400, spacing 0.04em.  motion: parts float apart, the layers of the cloth float apart.  colour: dark, plain.  place: top left.  buttons: outlined, outlined, tiny. Why: A machine face works here because the page is a lattice of squares, and because it stays small.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "artefakt",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Artefakt (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/artefakt",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "technical jacket",
+    "tags": [
+     "3d",
+     "dark",
+     "fashion",
+     "grid",
+     "product",
+     "technical"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "3d object",
+      "is": "the layers of the cloth, floating apart"
+     },
+     "title": {
+      "kind": "machine face",
+      "is": "a dotted machine face",
+      "vw": 3.4,
+      "weight": 400,
+      "track_em": 0.02,
+      "line_height": 1.15,
+      "words": 4,
+      "case": "caps"
+     },
+     "text": {
+      "kind": "machine face",
+      "is": "the same machine face",
+      "vw": 1.2,
+      "weight": 400,
+      "track_em": 0.04,
+      "line_height": 1.4,
+      "case": "caps"
+     },
+     "motion": {
+      "kind": "parts float apart",
+      "is": "the layers of the cloth float apart"
+     },
+     "colour": {
+      "kind": "dark, plain"
+     },
+     "place": {
+      "kind": "top left",
+      "is": "top left"
+     },
+     "buttons": {
+      "kind": "outlined",
+      "is": "outlined, tiny"
+     }
+    },
+    "why": "A machine face works here because the page is a lattice of squares, and because it stays small.",
+    "type": "reference",
+    "key": "artefakt"
+   }
+  },
+  {
+   "id": "k_e9a513b517af",
+   "kind": "fact",
+   "domain": "design-ledger/reference",
+   "title": "getlayers.ai/layer/hale-hone",
+   "body": "Hale & Hone (GetLayers), barber. Tags: barber, dark, photograph, place, service, shop. picture: photograph, black and white photographs of the shop.  title: neo grotesque, a neo grotesque with handwriting beside it, 4.5vw, weight 600, spacing -0.04em, lines 1, 4 words.  text: handwriting, a neutral sans and a pen script, 1.4vw, weight 400.  colour: dark, plain.  place: left. Why: The pen script is only where the barber himself would write: a time, a name, a price.",
+   "confidence": "observed",
+   "sensitivity": "public",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "hale-hone",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "name": "Hale & Hone (GetLayers)",
+    "url": "https://www.getlayers.ai/layer/hale-hone",
+    "seen": "by eye",
+    "date": "2026-12-15",
+    "subject": "barber",
+    "tags": [
+     "barber",
+     "dark",
+     "photograph",
+     "place",
+     "service",
+     "shop"
+    ],
+    "parts": {
+     "picture": {
+      "kind": "photograph",
+      "is": "black and white photographs of the shop"
+     },
+     "title": {
+      "kind": "neo grotesque",
+      "is": "a neo grotesque with handwriting beside it",
+      "vw": 4.5,
+      "weight": 600,
+      "track_em": -0.04,
+      "line_height": 1.0,
+      "words": 4,
+      "case": "sentence"
+     },
+     "text": {
+      "kind": "handwriting",
+      "is": "a neutral sans and a pen script",
+      "vw": 1.4,
+      "weight": 400,
+      "track_em": 0,
+      "line_height": 1.4,
+      "case": "sentence"
+     },
+     "colour": {
+      "kind": "dark, plain"
+     },
+     "place": {
+      "kind": "left",
+      "is": "left"
+     }
+    },
+    "why": "The pen script is only where the barber himself would write: a time, a name, a price.",
+    "type": "reference",
+    "key": "hale-hone"
+   }
+  },
+  {
+   "id": "k_a9d67d6a578a",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "When the picture leads, the headline is a caption to it: 3.6 to 5.5 percent of the screen's width, weight 300 to 400, spacing from 0 to -0.04 em, lines at 1.0 to 1.1.",
+   "body": "When the picture leads, the headline is a caption to it: 3.6 to 5.5 percent of the screen's width, weight 300 to 400, spacing from 0 to -0.04 em, lines at 1.0 to 1.1. Applies to: 3d, film, space, dark, neural, world, planet.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T1",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "When the picture leads, the headline is a caption to it: 3.6 to 5.5 percent of the screen's width, weight 300 to 400, spacing from 0 to -0.04 em, lines at 1.0 to 1.1.",
+    "applies": [
+     "3d",
+     "film",
+     "space",
+     "dark",
+     "neural",
+     "world",
+     "planet"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "title.vw",
+      "min": 2.2,
+      "max": 5.6,
+      "when": [
+       {
+        "path": "title.kind",
+        "none_of": [
+         "serif",
+         "script",
+         "flared",
+         "handwriting",
+         "machine",
+         "pixel",
+         "techno",
+         "blackletter"
+        ]
+       },
+       {
+        "path": "title.words",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "path": "title.weight",
+      "min": 300,
+      "max": 500,
+      "when": [
+       {
+        "path": "title.kind",
+        "none_of": [
+         "serif",
+         "script",
+         "flared",
+         "handwriting",
+         "machine",
+         "pixel",
+         "techno",
+         "blackletter"
+        ]
+       }
+      ]
+     },
+     {
+      "path": "title.track_em",
+      "min": -0.045,
+      "max": 0.02,
+      "when": [
+       {
+        "path": "title.kind",
+        "none_of": [
+         "serif",
+         "script",
+         "flared",
+         "handwriting",
+         "machine",
+         "pixel",
+         "techno",
+         "blackletter"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "rule",
+    "key": "T1"
+   }
+  },
+  {
+   "id": "k_0a75efb0bed0",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "An expressive face carries at most four words, and it must share something visible with the picture (a curve, a material, a tool). Everything longer goes to a light sans.",
+   "body": "An expressive face carries at most four words, and it must share something visible with the picture (a curve, a material, a tool). Everything longer goes to a light sans. Applies to: art, sculpture, jewellery, product, glow, space, stars, planet.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T2",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "An expressive face carries at most four words, and it must share something visible with the picture (a curve, a material, a tool). Everything longer goes to a light sans.",
+    "applies": [
+     "art",
+     "sculpture",
+     "jewellery",
+     "product",
+     "glow",
+     "space",
+     "stars",
+     "planet"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "title.words",
+      "max": 4,
+      "when": [
+       {
+        "path": "title.kind",
+        "one_of": [
+         "serif",
+         "script",
+         "flared",
+         "handwriting",
+         "machine",
+         "pixel",
+         "techno",
+         "blackletter"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "rule",
+    "key": "T2"
+   }
+  },
+  {
+   "id": "k_53455dace444",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Do not dress the subject in costume letters. Companies that fly to space use plain DIN and neutral sans faces, not square techno faces.",
+   "body": "Do not dress the subject in costume letters. Companies that fly to space use plain DIN and neutral sans faces, not square techno faces. Applies to: space, rocket, technology, ai, neural.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T3",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Do not dress the subject in costume letters. Companies that fly to space use plain DIN and neutral sans faces, not square techno faces.",
+    "applies": [
+     "space",
+     "rocket",
+     "technology",
+     "ai",
+     "neural"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "title.kind",
+      "none_of": [
+       "techno",
+       "pixel",
+       "machine"
+      ],
+      "when": [
+       {
+        "path": "tags",
+        "none_of": [
+         "grid"
+        ]
+       }
+      ]
+     }
+    ],
+    "type": "rule",
+    "key": "T3"
+   }
+  },
+  {
+   "id": "k_d367e2481bcc",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Never stretch or squeeze letters to fill a measure. Use the width the face was drawn at.",
+   "body": "Never stretch or squeeze letters to fill a measure. Use the width the face was drawn at. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T4",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Never stretch or squeeze letters to fill a measure. Use the width the face was drawn at.",
+    "applies": [
+     "*"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "title.stretch",
+      "min": 95,
+      "max": 112
+     }
+    ],
+    "type": "rule",
+    "key": "T4"
+   }
+  },
+  {
+   "id": "k_e13de12f5b50",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Type goes very large (over 7 percent of the width) only with one or two words, or on a screen with no picture.",
+   "body": "Type goes very large (over 7 percent of the width) only with one or two words, or on a screen with no picture. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T5",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Type goes very large (over 7 percent of the width) only with one or two words, or on a screen with no picture.",
+    "applies": [
+     "*"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "title.vw",
+      "max": 7,
+      "when": [
+       {
+        "path": "title.words",
+        "min": 3
+       }
+      ]
+     }
+    ],
+    "type": "rule",
+    "key": "T5"
+   }
+  },
+  {
+   "id": "k_575069a77641",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "One family, or a display face plus one sans. Never three voices.",
+   "body": "One family, or a display face plus one sans. Never three voices. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T6",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "One family, or a display face plus one sans. Never three voices.",
+    "applies": [
+     "*"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "families",
+      "max": 2
+     }
+    ],
+    "type": "rule",
+    "key": "T6"
+   }
+  },
+  {
+   "id": "k_3686ba7c6464",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Words are one colour, near white on dark. Colour stays in the picture. To stress a line, dim the others.",
+   "body": "Words are one colour, near white on dark. Colour stays in the picture. To stress a line, dim the others. Applies to: dark, 3d, space, neural.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T7",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Words are one colour, near white on dark. Colour stays in the picture. To stress a line, dim the others.",
+    "applies": [
+     "dark",
+     "3d",
+     "space",
+     "neural"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "text_colours",
+      "max": 1
+     }
+    ],
+    "type": "rule",
+    "key": "T7"
+   }
+  },
+  {
+   "id": "k_12b2caf860ea",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "The headline sits low left or in the empty part of the picture, never across its brightest part.",
+   "body": "The headline sits low left or in the empty part of the picture, never across its brightest part. Applies to: 3d, film, photograph, space.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "T8",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "The headline sits low left or in the empty part of the picture, never across its brightest part.",
+    "applies": [
+     "3d",
+     "film",
+     "photograph",
+     "space"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "place.kind",
+      "none_of": [
+       "across the picture"
+      ]
+     }
+    ],
+    "type": "rule",
+    "key": "T8"
+   }
+  },
+  {
+   "id": "k_f7adfef23607",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Buttons are plain and small: one white shape with dark text, the second one outlined or only words. No bevels, no metal, no glow.",
+   "body": "Buttons are plain and small: one white shape with dark text, the second one outlined or only words. No bevels, no metal, no glow. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "B1",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Buttons are plain and small: one white shape with dark text, the second one outlined or only words. No bevels, no metal, no glow.",
+    "applies": [
+     "*"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "buttons.kind",
+      "none_of": [
+       "metal or glow"
+      ]
+     }
+    ],
+    "type": "rule",
+    "key": "B1"
+   }
+  },
+  {
+   "id": "k_913d505bbf1f",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Everything on the screen must be able to exist in that place. Ask of each effect: would it be there? Rain outside a shop, yes; water on a window in space, no.",
+   "body": "Everything on the screen must be able to exist in that place. Ask of each effect: would it be there? Rain outside a shop, yes; water on a window in space, no. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "S1",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Everything on the screen must be able to exist in that place. Ask of each effect: would it be there? Rain outside a shop, yes; water on a window in space, no.",
+    "applies": [
+     "*"
+    ],
+    "basis": "practice: shown by private builds",
+    "tests": [
+     {
+      "path": "belongs",
+      "has": true,
+      "each": "effects"
+     }
+    ],
+    "type": "rule",
+    "key": "S1"
+   }
+  },
+  {
+   "id": "k_c456d2de1f8b",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Keep what was liked as it is and change only the rest. A liked picture is moved to a better place, not redrawn smaller.",
+   "body": "Keep what was liked as it is and change only the rest. A liked picture is moved to a better place, not redrawn smaller. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "S2",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Keep what was liked as it is and change only the rest. A liked picture is moved to a better place, not redrawn smaller.",
+    "applies": [
+     "*"
+    ],
+    "basis": "practice: shown by private builds",
+    "type": "rule",
+    "key": "S2"
+   }
+  },
+  {
+   "id": "k_70b9e0c89701",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "The idea never outranks the eye. A reason for a typeface (its story, its name) does not count until it looks right over the real picture beside the references.",
+   "body": "The idea never outranks the eye. A reason for a typeface (its story, its name) does not count until it looks right over the real picture beside the references. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "S3",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "The idea never outranks the eye. A reason for a typeface (its story, its name) does not count until it looks right over the real picture beside the references.",
+    "applies": [
+     "*"
+    ],
+    "basis": "measured references",
+    "tests": [
+     {
+      "path": "seen_beside",
+      "has": true
+     }
+    ],
+    "type": "rule",
+    "key": "S3"
+   }
+  },
+  {
+   "id": "k_0fcee07b97b2",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Keep the words readable by quieting the picture, not by covering it: lower its own lights where the words stand, and put no dark box behind them.",
+   "body": "Keep the words readable by quieting the picture, not by covering it: lower its own lights where the words stand, and put no dark box behind them. Applies to: 3d, webgl, space, planet, particles, film.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "S4",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Keep the words readable by quieting the picture, not by covering it: lower its own lights where the words stand, and put no dark box behind them.",
+    "applies": [
+     "3d",
+     "webgl",
+     "space",
+     "planet",
+     "particles",
+     "film"
+    ],
+    "basis": "practice: shown by private builds",
+    "type": "rule",
+    "key": "S4"
+   }
+  },
+  {
+   "id": "k_054ac48c77f0",
+   "kind": "directive",
+   "domain": "design-ledger/rule",
+   "title": "Over a strong picture, show the person two or three typefaces on the real page and let them choose. Do not choose the expressive one for them.",
+   "body": "Over a strong picture, show the person two or three typefaces on the real page and let them choose. Do not choose the expressive one for them. Applies to: *.",
+   "confidence": "stated",
+   "sensitivity": "internal",
+   "provenance": [
+    {
+     "type": "session",
+     "ref": "design-ledger dl_designatlas",
+     "date": "2026-12"
+    }
+   ],
+   "author": "dl_designatlas",
+   "local": "S5",
+   "updated": "2026-12-16T19:14:29Z",
+   "data": {
+    "rule": "Over a strong picture, show the person two or three typefaces on the real page and let them choose. Do not choose the expressive one for them.",
+    "applies": [
+     "*"
+    ],
+    "basis": "practice: shown by private builds",
+    "tests": [
+     {
+      "path": "faces_shown",
+      "min": 2
+     }
+    ],
+    "type": "rule",
+    "key": "S5"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "k_a9d67d6a578a",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_a9d67d6a578a",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_a9d67d6a578a",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_a9d67d6a578a",
+   "to": "k_22adb23612a7",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_a9d67d6a578a",
+   "to": "k_79f5af4e3728",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_0a75efb0bed0",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_0a75efb0bed0",
+   "to": "k_e3e14f0913ff",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_0a75efb0bed0",
+   "to": "k_4a56eb9603a3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_0a75efb0bed0",
+   "to": "k_58b2a3182e85",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_53455dace444",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_53455dace444",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_53455dace444",
+   "to": "k_754572c4ac77",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_53455dace444",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_d367e2481bcc",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_d367e2481bcc",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_d367e2481bcc",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_d367e2481bcc",
+   "to": "k_22adb23612a7",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_d367e2481bcc",
+   "to": "k_4c4f6d66660c",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_e13de12f5b50",
+   "to": "k_ae70e4d41ae0",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_e13de12f5b50",
+   "to": "k_e5407f1545bb",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_e13de12f5b50",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_575069a77641",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_575069a77641",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_575069a77641",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_575069a77641",
+   "to": "k_58b2a3182e85",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_575069a77641",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_3686ba7c6464",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_3686ba7c6464",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_3686ba7c6464",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_3686ba7c6464",
+   "to": "k_79f5af4e3728",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_3686ba7c6464",
+   "to": "k_654c024b60af",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_3686ba7c6464",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_12b2caf860ea",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_12b2caf860ea",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_12b2caf860ea",
+   "to": "k_754572c4ac77",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_12b2caf860ea",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_12b2caf860ea",
+   "to": "k_22adb23612a7",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_12b2caf860ea",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_f7adfef23607",
+   "to": "k_f2fccdd86f90",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_f7adfef23607",
+   "to": "k_7aa489454385",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_f7adfef23607",
+   "to": "k_22adb23612a7",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_f7adfef23607",
+   "to": "k_4c4f6d66660c",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_f7adfef23607",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_f7adfef23607",
+   "to": "k_79f5af4e3728",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_70b9e0c89701",
+   "to": "k_e2f05a4b0fd3",
+   "rel": "depends_on"
+  },
+  {
+   "from": "k_70b9e0c89701",
+   "to": "k_d0acb4c926a5",
+   "rel": "depends_on"
+  }
+ ],
+ "ledger": [
+  {
+   "seq": 1,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_f2fccdd86f90",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 2,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_d0acb4c926a5",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 3,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_754572c4ac77",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 4,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_7aa489454385",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 5,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_22adb23612a7",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 6,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_ae70e4d41ae0",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 7,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_4c4f6d66660c",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 8,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_253771079be8",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 9,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_58b2a3182e85",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 10,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_e2f05a4b0fd3",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 11,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_79f5af4e3728",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 12,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_654c024b60af",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 13,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_e3e14f0913ff",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 14,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_4a56eb9603a3",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 15,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_e5407f1545bb",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 16,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_bd850723eaf8",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 17,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_e9a513b517af",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 18,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_a9d67d6a578a",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 19,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_0a75efb0bed0",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 20,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_53455dace444",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 21,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_d367e2481bcc",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 22,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_e13de12f5b50",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 23,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_575069a77641",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 24,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_3686ba7c6464",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 25,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_12b2caf860ea",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 26,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_f7adfef23607",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 27,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_913d505bbf1f",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 28,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_c456d2de1f8b",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 29,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_70b9e0c89701",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 30,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_0fcee07b97b2",
+   "note": "design-ledger"
+  },
+  {
+   "seq": 31,
+   "at": "2026-12-16T19:14:29Z",
+   "op": "add",
+   "node": "k_054ac48c77f0",
+   "note": "design-ledger"
+  }
+ ],
+ "attachments": []
+}

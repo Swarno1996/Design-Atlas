@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0, 16 December 2026
+
+- New: the design ledger, part of the skill. `scripts/ledger.py` remembers studied sites, builds with the verdict they got part by part, and rules, and answers a brief with what held, what failed and which rules apply. It began as a folder in Design Atlas Templates, where the skill could not reach it.
+- `match` shows which faces, pictures, motion and colours go together, with the evidence. `mix` joins parts that held in different designs into combinations nobody has tried and names the bet. `check` reads its limits from the rules themselves, so a new or imported rule is checked without new code.
+- Sharing: `share` writes one pack file for your own next account or for others, `import` shows a plan first. Known entries are added once, newer versions update, near duplicates and contradictions wait for one decision, other ledger types are left alone, and hostile entries are refused. Private builds, quoted words and listed names stay behind in a pack for others. Packs are ai-blueprint files, so Atlas Mapper reads them as they are.
+- The ledger starts empty. A starter pack holds seventeen public references and fourteen rules. "Fill my design ledger from our past work" goes through past chats, memory and project files with you (LN-10).
+- New rules LN-08 to LN-12 in module 13; the ledger is in the working loop, the routing table and the precedence ladder of `SKILL.md`; TY-01 points to it.
+
 ## 0.7.0, 10 December 2026
 
 - Security first: LN-06 now starts by checking a new source is safe before it is read as material (scripts read, manifests checked for hooks and servers, text scanned for hidden characters and prompt injection, images checked, every package and CDN version audited against an advisory database, license read). New FL-26: no unchecked third party code in a build (exact versions, audited, official publisher, no fetching install scripts, integrity hashes on CDN scripts, lockfile committed). CT-09, CT-10 and CT-05 point to it.

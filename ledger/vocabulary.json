@@ -1,0 +1,93 @@
+{
+ "about": "One word for each kind of thing, so entries from different people can be counted together. The key is the word the ledger uses; the list holds other ways people say it. Weight and size are kept as numbers, so 'light' is not part of a typeface's kind.",
+ "face": {
+  "neutral sans": ["light neutral sans", "plain sans", "neutral sans serif", "interface sans"],
+  "neo grotesque": ["neo-grotesque", "neo grotesk", "grotesk", "grotesque", "geometric neo grotesque", "swiss sans"],
+  "geometric sans": ["light geometric sans", "geometric sans serif"],
+  "humanist sans": ["light humanist sans", "humanist sans serif"],
+  "din sans": ["plain DIN sans", "DIN"],
+  "techno sans": ["square techno sans", "square sans", "wide techno sans", "sci-fi sans"],
+  "condensed sans": ["narrow sans", "compressed sans"],
+  "classical serif": ["classical serif display", "old style serif", "book serif"],
+  "text serif": ["reading serif", "light serif", "transitional serif"],
+  "high contrast serif": ["narrow high contrast serif", "didone", "modern serif", "fashion serif"],
+  "slab serif": ["egyptian", "slab"],
+  "flared display": ["thin flared display", "flared sans", "flared serif"],
+  "brush script": ["heavy brush script", "brush lettering"],
+  "handwriting": ["pen script", "hand lettering", "handwritten"],
+  "blackletter": ["gothic script", "fraktur"],
+  "machine face": ["monospace", "mono", "typewriter", "dotted machine face"],
+  "pixel face": ["bitmap face", "pixel font"]
+ },
+ "picture": {
+  "film": ["video", "footage", "full screen film"],
+  "photograph": ["photo", "photographs", "photography"],
+  "3d object": ["single 3d object", "product render", "3d product", "sculpture in 3d"],
+  "3d world": ["3d scene", "3d landscape", "webgl world", "3d environment"],
+  "particles": ["particle cloud", "point cloud"],
+  "product screen": ["the product's own screen", "app screenshot", "ui screenshot"],
+  "gallery": ["wall of previews", "grid of work", "thumbnails"],
+  "plain ground": ["no picture", "empty ground", "grain"],
+  "drawing": ["illustration", "engraving", "map"],
+  "painting": ["artwork", "public domain painting"]
+ },
+ "motion": {
+  "still": ["no motion", "static"],
+  "film plays": ["video loop", "background video"],
+  "slow turn": ["turning object", "slow rotation"],
+  "scroll travel": ["camera moves with scroll", "scroll flies through"],
+  "carousel turn": ["pages turn round a centre", "orbit"],
+  "shape change": ["morph", "morph on scroll", "re-forms"],
+  "scatter and return": ["particles spring back", "explode and return"],
+  "wipe clear": ["reveal by wiping", "scratch to reveal"],
+  "rise from surface": ["relief rises", "swells out"],
+  "signals travel": ["pulses along lines", "light travels"],
+  "parts float apart": ["exploded view", "layers drift"],
+  "breathing": ["slow pulse", "idle movement"]
+ },
+ "motion_fits": {
+  "about": "Which pictures a motion can happen to. ledger.py mix offers no others. A motion that is not listed may go with anything.",
+  "film plays": ["film"],
+  "slow turn": ["3d object", "3d world", "particles"],
+  "scroll travel": ["3d world", "gallery", "drawing", "particles", "film"],
+  "carousel turn": ["3d object", "3d world", "photograph", "gallery", "product screen", "painting"],
+  "shape change": ["particles", "3d object", "drawing"],
+  "scatter and return": ["particles", "photograph", "painting"],
+  "wipe clear": ["photograph", "film", "3d world", "3d object", "painting"],
+  "rise from surface": ["3d world", "3d object", "drawing"],
+  "signals travel": ["3d world", "3d object", "particles", "drawing"],
+  "parts float apart": ["3d object", "product screen"],
+  "breathing": ["3d object", "3d world", "particles"]
+ },
+ "colour": {
+  "dark, colour in the picture": ["dark with colour only in the picture"],
+  "dark, plain": ["near black, no colour", "black and white on dark"],
+  "dark, one accent": ["dark with one accent colour"],
+  "dark, gold accent": ["near black and gold", "dark and brass"],
+  "light, plain": ["white", "cream", "linen", "paper"],
+  "light, colour in the picture": ["light with colour only in the picture"],
+  "light, one accent": ["white with one accent colour"],
+  "colour from the material": ["colours of the material"],
+  "many colours": ["multicolour", "playful colours"]
+ },
+ "place": {
+  "low left": ["bottom left"],
+  "left": ["left side", "left middle"],
+  "top left": ["upper left"],
+  "centred": ["center", "centre", "centered"],
+  "beside the picture": ["next to the picture", "split"],
+  "corners": ["in the corners"],
+  "alone on its screen": ["its own screen", "full screen words"],
+  "across the picture": ["over the middle of the picture"]
+ },
+ "buttons": {
+  "one plain": ["one white pill", "one white rectangle", "one small white rectangle", "one soft pill"],
+  "plain and outlined": ["one white, one outlined", "solid and outlined"],
+  "plain and glass": ["one white, one clear glass"],
+  "outlined": ["outlined, tiny", "ghost button"],
+  "text link": ["underlined words", "only words"],
+  "glass": ["dark glass pills"],
+  "metal or glow": ["bevelled", "metal", "glowing"],
+  "none": ["no button", "none in the hero"]
+ }
+}

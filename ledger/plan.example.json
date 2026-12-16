@@ -1,0 +1,15 @@
+{
+ "tags": ["museum", "glass", "3d", "dark"],
+ "picture": { "kind": "3d object", "is": "one twisted crystal" },
+ "title": { "kind": "classical serif", "is": "Gilda Display", "vw": 4.6, "weight": 400, "track_em": -0.02, "words": 3, "stretch": 100 },
+ "text": { "kind": "humanist sans", "is": "Work Sans" },
+ "motion": { "kind": "carousel turn", "is": "the rooms turn round the crystal" },
+ "colour": { "kind": "colour from the material" },
+ "place": { "kind": "low left" },
+ "buttons": { "kind": "one plain" },
+ "families": 2,
+ "text_colours": 1,
+ "faces_shown": 3,
+ "effects": [{ "what": "light split into colours by the crystal", "belongs": "real crystal does this" }],
+ "seen_beside": "textura and crystal-glass-spiral"
+}

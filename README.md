@@ -5,12 +5,12 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2a2018?style=flat" alt="Apache 2.0" /></a>
   &nbsp;
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.7.0-9a2a1c?style=flat" alt="Version 0.7.0" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.8.0-9a2a1c?style=flat" alt="Version 0.8.0" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/for-Claude-2a2018?style=flat" alt="A skill for Claude" />
 </p>
 
-**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion, video, 3D and shader effects, and design systems, with one rule per topic and 210 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point.
+**Design Atlas** is a web and interface design skill for Claude. It covers websites, landing pages, dashboards, app screens, components, motion, video, 3D and shader effects, and design systems, with one rule per topic and 215 rules in all, so Claude never has to choose between competing instructions. Every design starts from a reference point, and from a **design ledger** that remembers what worked before.
 
 ## Why it exists
 
@@ -27,7 +27,24 @@ Then Claude finds the **signature**: the place where a reference meets what the 
 3. **Say what to keep.** If you like the current layout, colours or first screen, say so; improving means keeping them.
 4. **Give the reference point:** three to five words (for example *underground, echo, river at night*) and a few sites or works to look at (for example lusion.co, peachweb.io).
 5. **Claude studies the references**, writes a table of what each one becomes on the page, prototypes the risky part, builds in a draft and reviews the result against your references.
-6. **Accept or reject.** Both are recorded with your reason in `TASTE.md` and `REFERENCES.md`, so the next session, or another Claude account, continues in your taste.
+6. **Accept or reject.** Both are recorded with your reason in `TASTE.md`, `REFERENCES.md` and your design ledger, so the next session, or another Claude account, continues in your taste.
+
+## The design ledger
+
+Rules tell Claude how to design. The ledger tells it what happened when it did: which typefaces held with which pictures, which motion and colour went with them, what was rejected and why. Claude searches it before a design, checks the plan against it, and records your verdict after, part by part. "The picture is right, the headline shouts" teaches it two things.
+
+| Say | What happens |
+|---|---|
+| "Set up my design ledger and fill it from our past work." | Claude goes through your past chats, memory and project files, shows you a list of designs with the verdicts you gave, and adds what you confirm. |
+| "Design a page for a ceramics studio. Start from the ledger." | The closest references and builds, what held, what failed and the rules that apply come first. |
+| "Mix me three new directions." | Parts that held in different designs are joined into combinations nobody has tried. Each names its bet: the pair that is new. |
+| "Export my ledger for my other account." | One file. Import it there and Claude starts from what it already knew. |
+| "Make a pack of our type rules for others." | Only what you approve leaves. Private builds, client names and your own quoted words stay. |
+| "Import this ledger." | You see a plan first. Known entries are added once, contradictions wait for you, and a whole pack can be taken out again. |
+
+The ledger starts empty, with an optional starter pack: seventeen public sites and templates, eight of them measured in a browser, and fourteen rules. Nobody else's taste is in it. A studio can publish a pack of its own knowledge, and anyone with this skill can import it.
+
+It works with [Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper): every pack is a file Atlas Mapper can check, query and merge, and `ledger.py atlas` turns a ledger into a chart that joins designs through the typefaces, pictures and motion they share. Lessons from [AI Observer](https://github.com/Swarno1996/AI-Observer) travel in the same format without mixing with design knowledge. Everything else is in [`ledger/README.md`](ledger/README.md).
 
 ## The territories
 
@@ -48,7 +65,7 @@ Every topic lives in exactly one module. Other modules may point to it, never re
 | 10 | The Floor | accessibility, keyboard, touch, performance, canvas, WebGL and video budgets, third party code checks, honesty: nothing overrides it |
 | 11 | Defaults | the patterns that make design look generated, and how to question them |
 | 12 | Review | real browser checks with Playwright, the finish gate, critique |
-| 13 | Learning | `DESIGN.md`, `TASTE.md`, turning your corrections into rules, checking and adding new sources |
+| 13 | Learning | `DESIGN.md`, `TASTE.md`, the design ledger, turning your corrections into rules, checking and adding new sources |
 | 14 | Catalogs | databases and tools: facts to look up, never a direction |
 | 15 | Signature | difference, non-replication, hand-made qualities, glass and gradients only when a reference earns them |
 
@@ -62,13 +79,13 @@ The plate above is counted from the skill's own files: every route is a real cro
 
 1. **Read what exists.** `DESIGN.md`, `TASTE.md`, `REFERENCES.md`, tokens, components, the live site. Decisions already made are not remade.
 2. **State the purpose and what stays.**
-3. **Get the reference point** and study it in a real browser.
+3. **Get the reference point** and study it in a real browser. Search the ledger for what held with something like it.
 4. **Name the rut.** Write down the design you would make without thinking. It stays only if a requirement earns it.
 5. **Find the signature** where a reference meets the product's function, and run the replication test on the plan.
 6. **Prototype the risky part alone**, then build in a draft on the floor, with the project's own components.
 7. **Look in a real browser** at 1440, 1024, 768, 390 and 320, in light and dark, with reduced motion and forced colours, and again after a minute.
 8. **Pass the finish gate**, then present honestly: what is unique, what is common, what was not checked.
-9. **Learn.** What you accept, reject and correct becomes rules that beat every default next time.
+9. **Learn.** What you accept, reject and correct goes into the ledger and becomes rules that beat every default next time.
 
 When two instructions collide, the higher one wins: the floor, then your own words, then the project's system, then your learned taste, then the mode, then the defaults, then the catalogs.
 
@@ -121,6 +138,7 @@ Ask for design work in your own words:
 - "Redesign the settings page; it feels cluttered."
 - "Review this dashboard in a real browser and tell me what breaks."
 - "Make a design system for this project and save it."
+- "Set up my design ledger and fill it from our past work."
 
 ## Contents
 
@@ -128,7 +146,9 @@ Ask for design work in your own words:
 SKILL.md              how Claude routes a request and works through it
 references/00 to 15   one module per territory
 templates/            DESIGN.md, TASTE.md and REFERENCES.md
-examples/             a worked case from first brief to accepted design
+ledger/               the starter pack, the vocabulary and how the ledger works
+scripts/ledger.py     search, mix, check, record, share and import (Python standard library)
+tests/                python3 -m unittest discover -s tests
 data/charts.csv       chart selection table
 sources-map/          the Atlas Mapper map of the eighteen sources
 assets/               the plates in this README, and the Python that draws them
@@ -138,8 +158,9 @@ The plates are drawn by code in `assets/source/`, deterministically from the ski
 
 ## Related
 
-[AI Account Handoff](https://github.com/Swarno1996/AI-Account-Handoff) carries your `DESIGN.md`, `TASTE.md` and `REFERENCES.md` to another Claude account or another AI, so your taste travels with you.
+[Design Atlas Templates](https://github.com/Swarno1996/Design-Atlas-Templates) holds finished pages made with this skill, and their entries as a ledger pack you can import.
 
+[AI Account Handoff](https://github.com/Swarno1996/AI-Account-Handoff) carries your `DESIGN.md`, `TASTE.md` and `REFERENCES.md` to another Claude account or another AI, so your taste travels with you.
 
 [Atlas Mapper](https://github.com/Swarno1996/Atlas-Mapper) is the skill that mapped the sources behind Design Atlas. Use it to map any set of skills, documents or knowledge files and build one knowledge base from them.
 

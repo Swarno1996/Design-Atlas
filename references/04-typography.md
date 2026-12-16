@@ -8,6 +8,7 @@ Owner of: typeface choice, type scale, measure, line height, tracking, numerals 
 - One family is often enough, especially for Operate. With two, give each a role it alone performs and make them clearly distinct.
 - Start from the subject's world (01, DR-02): its signage, its print, its era. Then confirm availability, license, weights, axes and scripts in the catalog (14, CT-02).
 - The most common families (Inter, Roboto, Poppins, Open Sans, Montserrat, system UI as a display voice) are allowed only when a requirement names them: an existing brand, a dense multilingual data UI, a platform convention. Write the requirement down.
+- Before choosing, see which faces held and which failed with a picture like this one: search the design ledger (13, LN-08). A face chosen for its story, not by looking at it over the real picture, is the fault to expect.
 - Never let the closest installed font stand in for the chosen one. Self host the real face.
 
 ## TY-02 Three levers, never size alone
