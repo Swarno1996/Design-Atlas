@@ -898,10 +898,13 @@ def to_memory(g, prefix):
     skip = {k for k, e in g["entries"].items() if e.get("from") in here and not e.get("edited")}
     for k, e in g["entries"].items():
         if k not in skip:
-            out.append(line(e["kind"], {f: v for f, v in e.items() if f != "kind"}))
+            usual = {"author": g["id"], "local": k}          # left out when it is what anyone would assume
+            out.append(line(e["kind"], {f: v for f, v in e.items() if f != "kind" and usual.get(f) != v}))
+    links = {}
     for x in g["edges"]:
         if x.get("from") not in here:
-            out.append(line("edge", x))
+            links.setdefault((x["rule"], x.get("from", "")), {}).setdefault(x["rel"], []).append(x["entry"])
+    out += [line("links", dict({"rule": k[0]}, **dict(v, **({"from": k[1]} if k[1] else {})))) for k, v in links.items()]
     out += [line("open", x) for x in g["review"]]
     return "\n".join(out) + "\n"
 
@@ -926,11 +929,14 @@ def from_memory(text):
     for r in rows:
         kind = next(iter(r))
         if kind in FIELDS:
-            e = dict(r[kind], kind=kind)
-            g["entries"][e["key"]] = e
+            e = dict({"author": g["id"], "local": r[kind]["key"]}, **r[kind])
+            g["entries"][e["key"]] = dict(e, kind=kind)
     for r in rows:
-        if "edge" in r and r["edge"]["rule"] in g["entries"] and r["edge"]["entry"] in g["entries"]:
-            g["edges"].append(r["edge"])
+        x = r.get("links", {})
+        for rel in ("shown_by", "broken_by"):
+            for entry in x.get(rel, []):
+                if x["rule"] in g["entries"] and entry in g["entries"]:
+                    g["edges"].append(dict({"rule": x["rule"], "rel": rel, "entry": entry}, **({"from": x["from"]} if x.get("from") else {})))
         if "open" in r:
             g["review"].append(r["open"])
     return g
