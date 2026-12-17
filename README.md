@@ -5,7 +5,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2a2018?style=flat" alt="Apache 2.0" /></a>
   &nbsp;
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.8.0-9a2a1c?style=flat" alt="Version 0.8.0" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.8.1-9a2a1c?style=flat" alt="Version 0.8.1" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/for-Claude-2a2018?style=flat" alt="A skill for Claude" />
 </p>

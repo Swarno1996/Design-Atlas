@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1, 17 December 2026
+
+- The examples in module 00, module 15 and the README are now one invented project, a walking tour that follows a city's buried river, so the words, the translation table, the anchor and the signature can be read as one case.
+
 ## 0.8.0, 16 December 2026
 
 - New: the design ledger, part of the skill. `scripts/ledger.py` remembers studied sites, builds with the verdict they got part by part, and rules, and answers a brief with what held, what failed and which rules apply. It began as a folder in Design Atlas Templates, where the skill could not reach it.
